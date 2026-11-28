@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-11-28T09:40:35.098267+00:00",
-  "total_available": 2721,
+  "last_updated": "2026-11-28T17:48:17.297218+00:00",
+  "total_available": 2711,
   "shop_status": {
     "Goldsboro Books": "12 items",
     "Rare Mags": "1 items",
     "Porty Books": "15 items",
     "Backstory London (Signed & Dedicated)": "48 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "282 items",
+    "British Library Shop": "279 items",
     "Cleeve Bookshop": "126 items",
-    "Ivybridge Bookshop": "155 items",
+    "Ivybridge Bookshop": "152 items",
     "Perkology Books": "32 items",
     "Bookstation (Ireland)": "5 items",
     "Biggles Stones": "3 items",
     "London Review Bookshop": "37 items",
-    "Little Apple Bookshop": "39 items",
+    "Little Apple Bookshop": "36 items",
     "Hewson Books": "46 items",
     "Station Books": "0 items",
-    "Booka Bookshop": "285 items",
-    "Coles Books": "12 items",
-    "West End Lane Books": "1032 items",
+    "Booka Bookshop": "284 items",
+    "Coles Books": "ERROR: 403 Client Error: Forbidden for url: https://coles-books.co.uk/signed/books?product_list_order=created_at",
+    "West End Lane Books": "1033 items",
     "Linghams": "224 items via feed (as of 2026-11-28T03:11:50.172934+00:00)",
     "Hatchards": "108 items via feed (as of 2026-11-28T03:11:50.172934+00:00)",
-    "Waterstones": "122 items via feed (as of 2026-11-28T03:11:50.172934+00:00)",
+    "Waterstones": "121 items via feed (as of 2026-11-28T15:12:15.700279+00:00)",
     "Foyles": "137 items via feed (as of 2026-11-28T07:11:48.402669+00:00)"
   },
   "books": [
@@ -695,7 +695,7 @@
       "price": "\u00a325.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/my-story/valentino-rossi/9781408740316",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/4087/9781408740316.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9781/4087/9781408740316.jpg",
       "vip": false,
       "listed_at": "2026-11-21T06:00:40.289266+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -1390,19 +1390,6 @@
       "vip": false,
       "listed_at": "2026-11-19T11:45:47.164743+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/miss-lambert-steps-aboard-danger/kazuo-ishiguro/9780571409778",
-      "title": "Miss Lambert Steps Aboard Danger",
-      "author": "Kazuo Ishiguro",
-      "price": "\u00a318.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/miss-lambert-steps-aboard-danger/kazuo-ishiguro/9780571409778",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9780/5714/9780571409778.jpg",
-      "vip": true,
-      "listed_at": "2026-11-19T10:15:59.688431+00:00",
-      "discovered_at": "2026-11-28T09:40:35.098267+00:00",
       "est": "pos"
     },
     {
@@ -5105,7 +5092,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/london-falling/patrick-radden-keefe/2928377401795",
-      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3774/2928377401795.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377401795.jpg",
       "vip": false,
       "listed_at": "2026-11-09T20:15:25.850763+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -6895,7 +6882,7 @@
       "price": "\u00a320.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/on-the-equality-of-all-things/carlo-rovelli/simon-carnell/2928377384524",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377384524.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3773/2928377384524.jpg",
       "vip": false,
       "listed_at": "2026-11-04T22:26:20.396218+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -7970,7 +7957,7 @@
       "price": "\u00a312.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/one-christmas-eve/nick-butterworth/9780008842949",
-      "image": "https://cdn.waterstones.com/override/v2/medium/9780/0088/9780008842949.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008842949.jpg",
       "vip": false,
       "listed_at": "2026-11-01T21:40:08.203704+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -8035,7 +8022,7 @@
       "price": "\u00a316.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-river-she-became/emily-varga/2928377360818",
-      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3773/2928377360818.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377360818.jpg",
       "vip": false,
       "listed_at": "2026-11-01T18:12:13.337394+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -8690,7 +8677,7 @@
       "price": "\u00a314.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-case-of-the-christmas-card/elly-griffiths/julie-maisey/9781529455625",
-      "image": "https://cdn.waterstones.com/override/v2/medium/9781/5294/9781529455625.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/5294/9781529455625.jpg",
       "vip": false,
       "listed_at": "2026-10-30T21:09:20.075362+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -8768,7 +8755,7 @@
       "price": "\u00a316.99",
       "shop": "Little Apple Bookshop",
       "url": "https://www.littleapplebookshop.co.uk/product-page/john-cooper-clarke-have-it-signed-copy-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_48635768977c4f25a90ecc443cad731d~mv2.jpg",
+      "image": "https://static.wixstatic.com/media/01f334_770dac3464824c3d954542f7224d0529~mv2.jpg",
       "vip": true,
       "listed_at": "2026-10-30T16:16:20.009977+00:00",
       "discovered_at": "2026-10-30T16:16:20.009977+00:00",
@@ -9006,6 +8993,19 @@
       "vip": false,
       "listed_at": "2026-10-29T23:58:38.593315+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/owning-it/andy-carroll/2928377397890",
+      "title": "Owning It",
+      "author": "Andy Carroll",
+      "price": "\u00a322.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/owning-it/andy-carroll/2928377397890",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377397890.jpg",
+      "vip": false,
+      "listed_at": "2026-10-29T23:09:36.636061+00:00",
+      "discovered_at": "2026-11-28T17:48:17.297218+00:00",
       "est": "pos"
     },
     {
@@ -10354,19 +10354,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/almost-life/kiran-millwood-hargrave/2928377360542",
-      "title": "Almost Life",
-      "author": "Kiran Millwood Hargrave",
-      "price": "\u00a316.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/almost-life/kiran-millwood-hargrave/2928377360542",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377360542.jpg",
-      "vip": false,
-      "listed_at": "2026-10-26T09:36:44.060476+00:00",
-      "discovered_at": "2026-11-24T22:52:18.867106+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/signed-pre-order-the-cocktail-diaries-sam-heughan/",
       "title": "SIGNED The Cocktail Diaries \u2013 Sam Heughan",
       "author": "Sam Heughan",
@@ -10825,18 +10812,6 @@
       "vip": false,
       "listed_at": "2026-10-21T14:31:53+00:00",
       "discovered_at": "2026-10-21T16:03:22.544737+00:00"
-    },
-    {
-      "id": "Ivybridge Bookshop::9780241822197",
-      "title": "Decline and Falling Over - Signed First Edition - Jo Brand (Hardback) 05-11-2026",
-      "author": "Jo Brand",
-      "price": "\u00a322.00",
-      "shop": "Ivybridge Bookshop",
-      "url": "https://www.ivybridgebookshop.com/products/9780241822197",
-      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780241822197.jpg?v=1792593113",
-      "vip": false,
-      "listed_at": "2026-10-21T14:31:51+00:00",
-      "discovered_at": "2026-11-09T22:09:10.409203+00:00"
     },
     {
       "id": "Ivybridge Bookshop::9781807840020",
@@ -11596,18 +11571,6 @@
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
-      "id": "British Library Shop::letters-to-our-sons-signed-edition",
-      "title": "Letters to Our Sons (Signed Edition)",
-      "author": "",
-      "price": "\u00a322.00",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/letters-to-our-sons-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/LetterstoOurSons_9781037204043.png?v=1791987187",
-      "vip": false,
-      "listed_at": "2026-10-14T14:13:21+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
       "id": "British Library Shop::what-a-time-to-be-alive-scenes-from-a-strange-age-signed-edition",
       "title": "What a Time to Be Alive!: Scenes from a Strange Age (Signed Edition)",
       "author": "",
@@ -12012,19 +11975,6 @@
       "est": "pos"
     },
     {
-      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/ken-caillat-making-rumours-signed-bookplate-edition-hardback",
-      "title": "Ken Caillat - Making Rumours (SIGNED BOOKPLATE EDITION) (HARDBACK)",
-      "author": "Making Rumours",
-      "price": "\u00a325.00",
-      "shop": "Little Apple Bookshop",
-      "url": "https://www.littleapplebookshop.co.uk/product-page/ken-caillat-making-rumours-signed-bookplate-edition-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_770dac3464824c3d954542f7224d0529~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-10-12T17:33:07.923767+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00",
-      "est": "pos"
-    },
-    {
       "id": "British Library Shop::adventuremice-mini-mice-mayhem-from-bestselling-creative-dream-team-reeve-and-mcintyre",
       "title": "Adventuremice: Mini Mice Mayhem (Signed Edition)",
       "author": "",
@@ -12355,19 +12305,6 @@
       "est": "pos"
     },
     {
-      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/katherine-rundell-the-neverfear-signed-copy-age-9-hardback",
-      "title": "Katherine Rundell - The Neverfear (SIGNED COPY) (AGE 9+) (HARDBACK)",
-      "author": "Katherine Rundell",
-      "price": "\u00a316.99",
-      "shop": "Little Apple Bookshop",
-      "url": "https://www.littleapplebookshop.co.uk/product-page/katherine-rundell-the-neverfear-signed-copy-age-9-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_acbd32cc26974d3e948dd3a9916bc529~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-10-08T23:33:07.923767+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/mouse-goes-to-the-mountains-signed-copy/",
       "title": "Mouse Goes to the Mountains \u2013 Signed Copy",
       "author": "",
@@ -12506,7 +12443,7 @@
       "price": "\u00a316.99",
       "shop": "Little Apple Bookshop",
       "url": "https://www.littleapplebookshop.co.uk/product-page/frances-hardinge-traitors-nest-signed-copy-age-12-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_189e9461845f4d3bbb4669d1a8e6ae96~mv2.jpg",
+      "image": "https://static.wixstatic.com/media/01f334_acbd32cc26974d3e948dd3a9916bc529~mv2.jpg",
       "vip": false,
       "listed_at": "2026-10-08T05:33:07.923767+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00",
@@ -13355,18 +13292,6 @@
       "vip": false,
       "listed_at": "2026-09-30T14:53:28+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
-      "id": "Ivybridge Bookshop::9780008765941",
-      "title": "Percy the Park Keeper  One Christmas Eve (Percy the Park Keeper) - Signed First Edition (Bookplate) - Nick Butterworth (Hardback) 08-10-2026",
-      "author": "Nick Butterworth",
-      "price": "\u00a312.99",
-      "shop": "Ivybridge Bookshop",
-      "url": "https://www.ivybridgebookshop.com/products/9780008765941",
-      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780008765941.jpg?v=1790779990",
-      "vip": false,
-      "listed_at": "2026-09-30T14:53:08+00:00",
-      "discovered_at": "2026-11-11T20:05:34.496106+00:00"
     },
     {
       "id": "Ivybridge Bookshop::9781398726802",
@@ -14539,18 +14464,6 @@
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
-      "id": "British Library Shop::arthur-signed-edition",
-      "title": "Arthur (Signed Edition)",
-      "author": "",
-      "price": "\u00a330.00",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/arthur-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/Arthurnew_9781529431681.png?v=1787924265",
-      "vip": false,
-      "listed_at": "2026-09-22T09:30:27+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
       "id": "British Library Shop::lightfall-the-girl-the-galdurian-deluxe-edition-a-graphic-novel-signed-deluxe-edition",
       "title": "Lightfall: The Girl & the Galdurian Deluxe Edition: A Graphic Novel (Signed, Deluxe Edition)",
       "author": "",
@@ -14597,19 +14510,6 @@
       "vip": false,
       "listed_at": "2026-09-22T07:41:17+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
-      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/budgie-the-absence-memoirs-of-a-banshee-drummer-signed-copy-hardback",
-      "title": "Budgie - The Absence : Memoirs Of A Banshee Drummer (SIGNED COPY) (HARDBACK)",
-      "author": "",
-      "price": "\u00a325.00",
-      "shop": "Little Apple Bookshop",
-      "url": "https://www.littleapplebookshop.co.uk/product-page/budgie-the-absence-memoirs-of-a-banshee-drummer-signed-copy-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_d341085216b0403b8e7a5dfb7028a06f~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-09-21T17:33:07.923767+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00",
-      "est": "pos"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/rise-align-by-clarisse-monahan-signed",
@@ -14762,7 +14662,7 @@
       "price": "\u00a325.00",
       "shop": "Little Apple Bookshop",
       "url": "https://www.littleapplebookshop.co.uk/product-page/edward-tudor-pole-the-pen-is-mightier-signed-copy-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_dfbbe515cedf427d81608bb7a5303d74~mv2.jpg",
+      "image": "https://static.wixstatic.com/media/01f334_d341085216b0403b8e7a5dfb7028a06f~mv2.jpg",
       "vip": false,
       "listed_at": "2026-09-20T23:33:07.923767+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00",
@@ -14853,18 +14753,6 @@
       "vip": false,
       "listed_at": "2026-09-18T12:13:00+00:00",
       "discovered_at": "2026-10-29T15:30:23.570123+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/what-took-you-so-long-dmc-signed",
-      "title": "What Took You So Long by Daisy May Cooper (Signed)",
-      "author": "Daisy May Cooper",
-      "price": "\u00a320.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/what-took-you-so-long-dmc-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/61554ee7-2058-48c1-83c8-e1ea0e5a575d/We+are+hiring%21+%2817%29.jpg",
-      "vip": false,
-      "listed_at": "2026-09-18T08:00:27.961000+00:00",
-      "discovered_at": "2026-10-18T15:33:34.246579+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/the-rouse-signed-copy/",
@@ -17408,18 +17296,6 @@
       "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/08/Last-Breath.jpg",
       "vip": false,
       "listed_at": "2026-08-08T16:56:38+00:00",
-      "discovered_at": "2026-10-19T02:24:08.500074+00:00"
-    },
-    {
-      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/death-writ-large-signed-copy/",
-      "title": "Death Writ Large \u2013 Signed Copy",
-      "author": "",
-      "price": "\u00a320.00",
-      "shop": "Booka Bookshop",
-      "url": "https://www.bookabookshop.co.uk/shop/death-writ-large-signed-copy/",
-      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/08/Death-Writ-Large.jpg",
-      "vip": false,
-      "listed_at": "2026-08-08T11:32:47+00:00",
       "discovered_at": "2026-10-19T02:24:08.500074+00:00"
     },
     {
@@ -23723,18 +23599,6 @@
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
-      "id": "British Library Shop::thirst-twelve-drinks-that-changed-my-life-signed-edition",
-      "title": "Thirst: Twelve Drinks That Changed My Life (Signed Edition)",
-      "author": "",
-      "price": "\u00a320.00",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/thirst-twelve-drinks-that-changed-my-life-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/thirst.png?v=1779377304",
-      "vip": false,
-      "listed_at": "2026-05-21T15:29:17+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
       "id": "British Library Shop::the-ministry-of-manners-signed-sprayed-edge-edition",
       "title": "The Ministry of Manners (Signed, Sprayed Edge Edition)",
       "author": "",
@@ -25737,18 +25601,6 @@
       "vip": false,
       "listed_at": "2026-04-17T09:36:11.288000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
-      "id": "Cleeve Bookshop::9781529988604",
-      "title": "Pea Green Boat - Signed First Edition",
-      "author": "",
-      "price": "\u00a316.99",
-      "shop": "Cleeve Bookshop",
-      "url": "https://thecleevebookshop.co.uk/products/9781529988604",
-      "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/pea-green-boat-signed-first-edition-3345136.jpg?v=1787362302",
-      "vip": false,
-      "listed_at": "2026-04-16T08:05:54+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/death-and-other-occupational-hazards-by-veronika-dapunt-signed",
@@ -28091,18 +27943,6 @@
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
-      "id": "Ivybridge Bookshop::9781399637107",
-      "title": "A Carol and a Killing - Signed First Edition - Rev. Richard Coles (Hardback) 22-10-2026",
-      "author": "",
-      "price": "\u00a314.99",
-      "shop": "Ivybridge Bookshop",
-      "url": "https://www.ivybridgebookshop.com/products/9781399637107",
-      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781399637107.png?v=1773142006",
-      "vip": false,
-      "listed_at": "2026-03-09T20:23:06+00:00",
-      "discovered_at": "2026-10-28T10:39:10.790078+00:00"
-    },
-    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/witch-trial-signed-copy/",
       "title": "Witch Trial \u2013 Signed Copy",
       "author": "",
@@ -28209,6 +28049,18 @@
       "vip": false,
       "listed_at": "2026-03-06T12:36:58+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
+    },
+    {
+      "id": "Cleeve Bookshop::red-dwarf-titan",
+      "title": "Red Dwarf: Titan - Signed First Edition",
+      "author": "",
+      "price": "\u00a323.00",
+      "shop": "Cleeve Bookshop",
+      "url": "https://thecleevebookshop.co.uk/products/red-dwarf-titan",
+      "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/red-dwarf-titan-signed-first-edition-9660937.jpg?v=1787534855",
+      "vip": false,
+      "listed_at": "2026-03-06T11:18:32+00:00",
+      "discovered_at": "2026-11-28T17:48:17.297218+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/brawler-signed-copy/",
@@ -31499,6 +31351,18 @@
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/look-what-you-made-me-do-by-john-lanchester-signed",
+      "title": "Look What You Made Me Do by John Lanchester (Signed)",
+      "author": "John Lanchester",
+      "price": "\u00a320.00",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/look-what-you-made-me-do-by-john-lanchester-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/30cfdf99-c330-4b9b-ad82-2b4a6e0417f8/Copy+of+Product+Template+-+Book+-+2026-01-21T154910.392.jpg",
+      "vip": false,
+      "listed_at": "2026-01-21T15:51:19.241000+00:00",
+      "discovered_at": "2026-11-28T17:48:17.297218+00:00"
+    },
+    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-protest-by-rob-rinder-signed",
       "title": "The Protest by Rob Rinder (Signed)",
       "author": "Rob Rinder",
@@ -32361,6 +32225,18 @@
       "vip": false,
       "listed_at": "2026-01-08T18:02:59.403000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/flesh-by-david-szalay-signed",
+      "title": "Flesh by David Szalay (Signed)",
+      "author": "David Szalay",
+      "price": "\u00a39.99",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/flesh-by-david-szalay-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/58eec442-3acf-4925-b6e0-95ee411059a2/Copy+of+Product+Template+-+Book+-+2026-01-08T175904.806.jpg",
+      "vip": false,
+      "listed_at": "2026-01-08T18:00:42.446000+00:00",
+      "discovered_at": "2026-11-28T17:48:17.297218+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/minor-black-figures-by-brandon-taylor-signed",
