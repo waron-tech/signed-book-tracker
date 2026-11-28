@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T17:48:17.297218+00:00",
-  "total_available": 2711,
+  "last_updated": "2026-11-28T23:07:50.059564+00:00",
+  "total_available": 2701,
   "shop_status": {
     "Goldsboro Books": "12 items",
     "Rare Mags": "1 items",
@@ -8,24 +8,50 @@
     "Backstory London (Signed & Dedicated)": "48 items",
     "Backstory London (Exclusives)": "0 items",
     "British Library Shop": "279 items",
-    "Cleeve Bookshop": "126 items",
+    "Cleeve Bookshop": "125 items",
     "Ivybridge Bookshop": "152 items",
     "Perkology Books": "32 items",
     "Bookstation (Ireland)": "5 items",
     "Biggles Stones": "3 items",
     "London Review Bookshop": "37 items",
-    "Little Apple Bookshop": "36 items",
+    "Little Apple Bookshop": "35 items",
     "Hewson Books": "46 items",
     "Station Books": "0 items",
-    "Booka Bookshop": "284 items",
-    "Coles Books": "ERROR: 403 Client Error: Forbidden for url: https://coles-books.co.uk/signed/books?product_list_order=created_at",
-    "West End Lane Books": "1033 items",
+    "Booka Bookshop": "283 items",
+    "Coles Books": "7 items",
+    "West End Lane Books": "1032 items",
     "Linghams": "224 items via feed (as of 2026-11-28T03:11:50.172934+00:00)",
     "Hatchards": "108 items via feed (as of 2026-11-28T03:11:50.172934+00:00)",
-    "Waterstones": "121 items via feed (as of 2026-11-28T15:12:15.700279+00:00)",
+    "Waterstones": "120 items via feed (as of 2026-11-28T19:12:20.030492+00:00)",
     "Foyles": "137 items via feed (as of 2026-11-28T07:11:48.402669+00:00)"
   },
   "books": [
+    {
+      "id": "Coles Books::https://coles-books.co.uk/island-of-the-dead-by-peter-may-signed-edition",
+      "title": "Island of the Dead by Peter May - Signed Edition",
+      "author": "Peter May",
+      "price": "\u00a322.00",
+      "shop": "Coles Books",
+      "url": "https://coles-books.co.uk/island-of-the-dead-by-peter-may-signed-edition",
+      "image": "https://cdn.coles-books.co.uk/media/catalog/product/p/e/peter_may_island_of_the_dead_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
+      "vip": false,
+      "listed_at": "2026-11-28T23:07:50.059564+00:00",
+      "discovered_at": "2026-11-28T23:07:50.059564+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Coles Books::https://coles-books.co.uk/the-starving-bride-by-catherine-chidgey-signed-edition",
+      "title": "The Starving Bride by Catherine Chidgey - Signed Edition",
+      "author": "Catherine Chidgey",
+      "price": "\u00a322.00",
+      "shop": "Coles Books",
+      "url": "https://coles-books.co.uk/the-starving-bride-by-catherine-chidgey-signed-edition",
+      "image": "https://cdn.coles-books.co.uk/media/catalog/product/c/a/catherine_chidgey_the_starving_bride_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
+      "vip": false,
+      "listed_at": "2026-11-28T23:07:50.059564+00:00",
+      "discovered_at": "2026-11-28T23:07:50.059564+00:00",
+      "est": "seen"
+    },
     {
       "id": "Coles Books::https://coles-books.co.uk/sons-of-the-reich-by-simon-scarrow-signed-edition",
       "title": "Sons of The Reich by Simon Scarrow - Signed Edition",
@@ -73,19 +99,6 @@
       "shop": "Coles Books",
       "url": "https://coles-books.co.uk/the-book-of-birds-by-robert-macfarlane-jackie-morris-signed-bookplate-edition",
       "image": "https://cdn.coles-books.co.uk/media/catalog/product/r/o/robert_macfarlane_jackie_morris_the_book_of_birds_coles_signed_edition1_1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-11-27T19:05:55.630974+00:00",
-      "discovered_at": "2026-11-27T19:05:55.630974+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Coles Books::https://coles-books.co.uk/how-does-it-feel-slade-and-beyond-by-jim-lea-signed-edition",
-      "title": "How Does it Feel? Slade and Beyond by Jim Lea - Signed Edition",
-      "author": "Jim Lea",
-      "price": "\u00a325.00",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/how-does-it-feel-slade-and-beyond-by-jim-lea-signed-edition",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/j/i/jim_lea_how_does_it_feel_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
       "vip": false,
       "listed_at": "2026-11-27T19:05:55.630974+00:00",
       "discovered_at": "2026-11-27T19:05:55.630974+00:00",
@@ -261,71 +274,6 @@
       "discovered_at": "2026-11-26T16:38:41.239283+00:00"
     },
     {
-      "id": "Coles Books::https://coles-books.co.uk/the-storyteller-s-secret-by-lucy-diamond-signed-edition",
-      "title": "The Storyteller's Secret by Lucy Diamond - Signed Edition",
-      "author": "Lucy Diamond",
-      "price": "\u00a318.99",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/the-storyteller-s-secret-by-lucy-diamond-signed-edition",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/l/u/lucy_diamond_the_storyteller_s_secret_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-11-25T23:46:51.740903+00:00",
-      "discovered_at": "2026-11-25T23:46:51.740903+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Coles Books::https://coles-books.co.uk/milk-bread-teeth-by-amy-twigg-signed-edition",
-      "title": "Milk, Bread, Teeth by Amy Twigg - Signed Edition",
-      "author": "Amy Twigg",
-      "price": "\u00a318.99",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/milk-bread-teeth-by-amy-twigg-signed-edition",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/m/i/milk_bread_teeth_amy_twigg_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-11-25T23:46:51.740903+00:00",
-      "discovered_at": "2026-11-25T23:46:51.740903+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Coles Books::https://coles-books.co.uk/growing-everything-from-seed-by-jekka-mcvicar-signed-edition",
-      "title": "Growing Everything From Seed by Jekka McVicar - Signed Edition",
-      "author": "Jekka McVicar",
-      "price": "\u00a322.00",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/growing-everything-from-seed-by-jekka-mcvicar-signed-edition",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/j/e/jekka_mcvicar_growing_everything-from_seed_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-11-25T23:46:51.740903+00:00",
-      "discovered_at": "2026-11-25T23:46:51.740903+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Coles Books::https://coles-books.co.uk/drowned-in-the-name-of-love-by-rut-s-diaz",
-      "title": "Drowned in the Name of Love by Rut S. Diaz - Signed Edition",
-      "author": "Rut S. Diaz",
-      "price": "\u00a39.99",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/drowned-in-the-name-of-love-by-rut-s-diaz",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/r/u/rut_s._diaz_drowned_in_the_name_of_love_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-11-25T23:46:51.740903+00:00",
-      "discovered_at": "2026-11-25T23:46:51.740903+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Coles Books::https://coles-books.co.uk/hear-me-out-by-mishal-husain-signed-edition",
-      "title": "Hear Me Out by Mishal Husain - Signed Edition",
-      "author": "Mishal Husain",
-      "price": "\u00a316.99",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/hear-me-out-by-mishal-husain-signed-edition",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/m/i/mishal_husain_hear_me_out_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-11-25T23:46:51.740903+00:00",
-      "discovered_at": "2026-11-25T23:46:51.740903+00:00",
-      "est": "seen"
-    },
-    {
       "id": "Rare Mags::a-plane-a-crane-a-train",
       "title": "A Plane, A Crane, A Train",
       "author": "Maia Judith",
@@ -348,19 +296,6 @@
       "vip": false,
       "listed_at": "2026-11-25T17:23:17.242000+00:00",
       "discovered_at": "2026-11-25T23:46:51.740903+00:00"
-    },
-    {
-      "id": "Coles Books::https://coles-books.co.uk/britain-s-weird-and-wonderful-country-side-by-hannah-roe-signed-edition",
-      "title": "Britain's Weird and Wonderful Country Side by Hannah Roe - Signed Edition",
-      "author": "Hannah Roe",
-      "price": "\u00a320.00",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/britain-s-weird-and-wonderful-country-side-by-hannah-roe-signed-edition",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/h/a/hannah_roe_britain_s_weird_and_wonderful_countryside_coles_signed_edition1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-11-25T15:32:29.617049+00:00",
-      "discovered_at": "2026-11-25T15:32:29.617049+00:00",
-      "est": "seen"
     },
     {
       "id": "Perkology Books::treats-an-our-super-adventure-comic-collection",
@@ -4395,19 +4330,6 @@
       "est": "seen"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/from-the-world-of-percy-jackson-the-rite-of-aphrodite/rick-riordan/kyle-lukoff/9780241876015",
-      "title": "From the World of Percy Jackson: The Rite of Aphrodite",
-      "author": "Rick Riordan, Kyle Lukoff",
-      "price": "\u00a316.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/from-the-world-of-percy-jackson-the-rite-of-aphrodite/rick-riordan/kyle-lukoff/9780241876015",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9780/2418/9780241876015.jpg",
-      "vip": false,
-      "listed_at": "2026-11-11T16:21:53.786792+00:00",
-      "discovered_at": "2026-11-28T09:40:35.098267+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/where-theres-a-will-signed-pre-order/",
       "title": "Where There\u2019s a Will *SIGNED* pre-order",
       "author": "Will Mellor",
@@ -6522,18 +6444,6 @@
       "est": "pos"
     },
     {
-      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/my-pressures-the-bizarrely-true-story-of-andy-serkis-signed-copy/",
-      "title": "My Pressures: The Bizarrely True Story of Andy Serkis \u2013 Signed Copy",
-      "author": "",
-      "price": "\u00a322.00",
-      "shop": "Booka Bookshop",
-      "url": "https://www.bookabookshop.co.uk/shop/my-pressures-the-bizarrely-true-story-of-andy-serkis-signed-copy/",
-      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/05/My-Pressures.jpg",
-      "vip": false,
-      "listed_at": "2026-11-05T17:32:31+00:00",
-      "discovered_at": "2026-10-19T02:24:08.500074+00:00"
-    },
-    {
       "id": "British Library Shop::decline-and-falling-over",
       "title": "Decline and Falling Over",
       "author": "",
@@ -6952,18 +6862,6 @@
       "listed_at": "2026-11-04T18:50:04.307600+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
       "est": "pos"
-    },
-    {
-      "id": "Cleeve Bookshop::9781037206122",
-      "title": "Mestra - Signed Bookplate Edition",
-      "author": "",
-      "price": "\u00a39.99",
-      "shop": "Cleeve Bookshop",
-      "url": "https://thecleevebookshop.co.uk/products/9781037206122",
-      "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/mestra-3255225.jpg?v=1795309907",
-      "vip": false,
-      "listed_at": "2026-11-04T15:58:41+00:00",
-      "discovered_at": "2026-11-24T22:52:18.867106+00:00"
     },
     {
       "id": "Linghams::https://linghams.co.uk/product/welcome-to-your-life-signed/",
@@ -12191,19 +12089,6 @@
       "discovered_at": "2026-10-18T16:36:05.456626+00:00"
     },
     {
-      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/roland-orzabal-welcome-to-your-life-signed-copy-hardback-1",
-      "title": "Roland Orzabal - Welcome To Your Life (SIGNED COPY) (HARDBACK)",
-      "author": "Roland Orzabal",
-      "price": "\u00a325.00",
-      "shop": "Little Apple Bookshop",
-      "url": "https://www.littleapplebookshop.co.uk/product-page/roland-orzabal-welcome-to-your-life-signed-copy-hardback-1",
-      "image": "https://static.wixstatic.com/media/01f334_75e2af9b624d440ba61b870b32253e73~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-10-10T11:33:07.923767+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Hewson Books::https://www.hewsonbooks.co.uk/product-page/sleepers-in-the-snow-by-joanne-harris",
       "title": "Sleepers in the Snow ***signed*** by Joanne Harris",
       "author": "Joanne Harris",
@@ -14185,18 +14070,6 @@
       "vip": false,
       "listed_at": "2026-09-22T15:05:43+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-worst-thing-that-could-possibly-happen-by-guy-bass-and-david-roberts-signed",
-      "title": "The Worst Thing That Could Possibly Happen by Guy Bass and David Roberts (Signed)",
-      "author": "Guy Bass and David Roberts",
-      "price": "\u00a316.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/the-worst-thing-that-could-possibly-happen-by-guy-bass-and-david-roberts-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/21cee43f-23b4-4583-9832-4c7ef39aaa04/We+are+hiring%21+%2831%29.jpg",
-      "vip": false,
-      "listed_at": "2026-09-22T13:44:51.493000+00:00",
-      "discovered_at": "2026-11-26T16:38:41.239283+00:00"
     },
     {
       "id": "British Library Shop::cold-sunset-signed-edition",
