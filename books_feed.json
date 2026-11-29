@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T23:07:50.059564+00:00",
-  "total_available": 2701,
+  "last_updated": "2026-11-29T03:42:18.839414+00:00",
+  "total_available": 2700,
   "shop_status": {
     "Goldsboro Books": "12 items",
     "Rare Mags": "1 items",
@@ -20,8 +20,8 @@
     "Booka Bookshop": "283 items",
     "Coles Books": "7 items",
     "West End Lane Books": "1032 items",
-    "Linghams": "224 items via feed (as of 2026-11-28T03:11:50.172934+00:00)",
-    "Hatchards": "108 items via feed (as of 2026-11-28T03:11:50.172934+00:00)",
+    "Linghams": "224 items via feed (as of 2026-11-29T03:13:29.729191+00:00)",
+    "Hatchards": "107 items via feed (as of 2026-11-28T23:12:33.426071+00:00)",
     "Waterstones": "120 items via feed (as of 2026-11-28T19:12:20.030492+00:00)",
     "Foyles": "137 items via feed (as of 2026-11-28T07:11:48.402669+00:00)"
   },
@@ -370,19 +370,6 @@
       "listed_at": "2026-11-24T22:52:18.867106+00:00",
       "discovered_at": "2026-11-24T22:52:18.867106+00:00",
       "est": "seen"
-    },
-    {
-      "id": "Hatchards::https://www.hatchards.co.uk/book/the-most-magnificent-moose/rachel-bright/9781408380673",
-      "title": "The Most Magnificent Moose by Rachel Bright",
-      "author": "Rachel Bright",
-      "price": "\u00a312.99",
-      "shop": "Hatchards",
-      "url": "https://www.hatchards.co.uk/book/the-most-magnificent-moose/rachel-bright/9781408380673",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
-      "vip": false,
-      "listed_at": "2026-11-24T15:40:35.098267+00:00",
-      "discovered_at": "2026-11-28T09:40:35.098267+00:00",
-      "est": "pos"
     },
     {
       "id": "Waterstones::https://www.waterstones.com/book/bad-idea/elle-kennedy/9780349452463",
@@ -3681,7 +3668,7 @@
       "price": "\u00a320.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/on-the-equality-of-all-things-hatchards-signed-edition/carlo-rovelli/2001797015428",
-      "image": "https://cdn.hatchards.co.uk/override/v1/large/2001/7970/2001797015428_2.jpg",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
       "vip": false,
       "listed_at": "2026-11-12T18:56:30.021886+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
