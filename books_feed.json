@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T20:53:24.202363+00:00",
+  "last_updated": "2026-11-30T02:20:14.904857+00:00",
   "total_available": 2713,
   "shop_status": {
     "Goldsboro Books": "12 items",
@@ -17,12 +17,12 @@
     "Little Apple Bookshop": "35 items",
     "Hewson Books": "46 items",
     "Station Books": "0 items",
-    "Booka Bookshop": "286 items",
-    "Coles Books": "7 items",
+    "Booka Bookshop": "285 items",
+    "Coles Books": "ERROR: HTTPSConnectionPool(host='coles-books.co.uk', port=443): Read timed out. (read timeout=15)",
     "West End Lane Books": "1029 items",
     "Linghams": "224 items via feed (as of 2026-11-29T03:13:29.729191+00:00)",
-    "Hatchards": "107 items via feed (as of 2026-11-28T23:12:33.426071+00:00)",
-    "Waterstones": "135 items via feed (as of 2026-11-29T19:13:51.503976+00:00)",
+    "Hatchards": "107 items via feed (as of 2026-11-29T23:13:58.621991+00:00)",
+    "Waterstones": "136 items via feed (as of 2026-11-29T23:13:58.621991+00:00)",
     "Foyles": "137 items via feed (as of 2026-11-29T07:12:47.099399+00:00)"
   },
   "books": [
@@ -4340,6 +4340,19 @@
       "vip": false,
       "listed_at": "2026-11-12T00:24:21.450457+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/from-the-world-of-percy-jackson-the-rite-of-aphrodite/rick-riordan/kyle-lukoff/9780241876015",
+      "title": "From the World of Percy Jackson: The Rite of Aphrodite",
+      "author": "Rick Riordan, Kyle Lukoff",
+      "price": "\u00a316.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/from-the-world-of-percy-jackson-the-rite-of-aphrodite/rick-riordan/kyle-lukoff/9780241876015",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/2418/9780241876015.jpg",
+      "vip": false,
+      "listed_at": "2026-11-12T00:13:11.375445+00:00",
+      "discovered_at": "2026-11-30T02:20:14.904857+00:00",
       "est": "pos"
     },
     {
@@ -30132,18 +30145,6 @@
       "vip": false,
       "listed_at": "2026-01-29T16:59:42.296000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
-      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/love-poems-rupi-kaur-signed-copy/",
-      "title": "Love Poems \u2013 Signed Copy",
-      "author": "",
-      "price": "\u00a315.99",
-      "shop": "Booka Bookshop",
-      "url": "https://www.bookabookshop.co.uk/shop/love-poems-rupi-kaur-signed-copy/",
-      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2025/12/Love-Poems.jpg",
-      "vip": false,
-      "listed_at": "2026-01-29T15:25:50+00:00",
-      "discovered_at": "2026-11-27T19:05:55.630974+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/chosen-family-signed-copy/",
