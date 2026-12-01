@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-11-30T11:58:28.564818+00:00",
-  "total_available": 2717,
+  "last_updated": "2026-12-01T01:11:47.614289+00:00",
+  "total_available": 2745,
   "shop_status": {
-    "Goldsboro Books": "12 items",
+    "Goldsboro Books": "13 items",
     "Rare Mags": "1 items",
     "Porty Books": "15 items",
     "Backstory London (Signed & Dedicated)": "49 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "277 items",
+    "British Library Shop": "275 items",
     "Cleeve Bookshop": "125 items",
-    "Ivybridge Bookshop": "151 items",
+    "Ivybridge Bookshop": "168 items",
     "Perkology Books": "32 items",
     "Bookstation (Ireland)": "5 items",
     "Biggles Stones": "3 items",
@@ -17,15 +17,490 @@
     "Little Apple Bookshop": "35 items",
     "Hewson Books": "46 items",
     "Station Books": "0 items",
-    "Booka Bookshop": "285 items",
+    "Booka Bookshop": "291 items",
     "Coles Books": "11 items",
     "West End Lane Books": "1028 items",
-    "Waterstones": "135 items via feed (as of 2026-11-30T03:14:42.099888+00:00)",
+    "Waterstones": "142 items via feed (as of 2026-11-30T23:14:06.771251+00:00)",
     "Linghams": "224 items via feed (as of 2026-11-30T03:14:42.099888+00:00)",
-    "Hatchards": "109 items via feed (as of 2026-11-30T11:16:04.910597+00:00)",
+    "Hatchards": "108 items via feed (as of 2026-11-30T23:14:06.771251+00:00)",
     "Foyles": "137 items via feed (as of 2026-11-30T07:14:56.034951+00:00)"
   },
   "books": [
+    {
+      "id": "Coles Books::https://coles-books.co.uk/orpheus-by-m-r-carey-signed-edition",
+      "title": "Orpheus by M. R. Carey - Signed Edition",
+      "author": "M. R. Carey",
+      "price": "\u00a322.00",
+      "shop": "Coles Books",
+      "url": "https://coles-books.co.uk/orpheus-by-m-r-carey-signed-edition",
+      "image": "https://cdn.coles-books.co.uk/media/catalog/product/m/r/mr_carey_orpheus_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Coles Books::https://coles-books.co.uk/champagne-problems-by-hannah-grace-signed-edition",
+      "title": "Champagne Problems by Hannah Grace - Signed Edition",
+      "author": "Hannah Grace",
+      "price": "\u00a310.99",
+      "shop": "Coles Books",
+      "url": "https://coles-books.co.uk/champagne-problems-by-hannah-grace-signed-edition",
+      "image": "https://cdn.coles-books.co.uk/media/catalog/product/h/a/hannah_grace_champagne_problems_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Coles Books::https://coles-books.co.uk/the-night-watchman-by-elly-griffiths-signed-edition",
+      "title": "The Night Watchman by Elly Griffiths - Signed Edition",
+      "author": "Elly Griffiths",
+      "price": "\u00a322.00",
+      "shop": "Coles Books",
+      "url": "https://coles-books.co.uk/the-night-watchman-by-elly-griffiths-signed-edition",
+      "image": "https://cdn.coles-books.co.uk/media/catalog/product/e/l/elly_griffiths_the_night_watchamn_coles_signed_edition_1_1.jpg?width=240&height=300&store=default&image-type=small_image",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/only-in-summer/carley-fortune/2928377418205",
+      "title": "Only in Summer",
+      "author": "Carley Fortune",
+      "price": "\u00a316.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/only-in-summer/carley-fortune/2928377418205",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377418205.jpg",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/paradox-inc/forrest-brazeal/2928377408275",
+      "title": "Paradox Inc.",
+      "author": "Forrest Brazeal",
+      "price": "\u00a320.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/paradox-inc/forrest-brazeal/2928377408275",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377408275.jpg",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/trunks-and-tiaras-hatchards-signed-edition/anne-glenconner/2001797015558",
+      "title": "Trunks & Tiaras: Hatchards Signed Edition by Anne Glenconner",
+      "author": "Anne Glenconner",
+      "price": "\u00a320.00",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/trunks-and-tiaras-hatchards-signed-edition/anne-glenconner/2001797015558",
+      "image": "https://cdn.hatchards.co.uk/override/v1/large/2001/7970/2001797015558_2.jpg",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/the-elegant-hustler-hatchards-signed-edition/celia-imrie/2001797015527",
+      "title": "The Elegant Hustler: Hatchards Signed Edition by Celia Imrie",
+      "author": "Celia Imrie",
+      "price": "\u00a325.00",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/the-elegant-hustler-hatchards-signed-edition/celia-imrie/2001797015527",
+      "image": "https://cdn.hatchards.co.uk/override/v1/large/2001/7970/2001797015527_2.jpg",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/paddingtons-london-collection/michael-bond/9780008846589",
+      "title": "Paddington's London Collection, Available to pre-order",
+      "author": "Michael Bond",
+      "price": "\u00a384.95",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/paddingtons-london-collection/michael-bond/9780008846589",
+      "image": "https://cdn.hatchards.co.uk/images/00562823-988x764.jpeg",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/dodge-city-hatchards-signed-edition/patrick-dewitt/2001797015848",
+      "title": "Dodge City: Hatchards Signed Edition by Patrick deWitt",
+      "author": "Patrick deWitt",
+      "price": "\u00a318.99",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/dodge-city-hatchards-signed-edition/patrick-dewitt/2001797015848",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/strangers-hatchards-signed-edition/belle-burden/2001797015855",
+      "title": "Strangers: Hatchards Signed Edition by Belle Burden",
+      "author": "Belle Burden",
+      "price": "\u00a318.99",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/strangers-hatchards-signed-edition/belle-burden/2001797015855",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/lazar-hatchards-signed-edition/nelio-biedermann/2001797015589",
+      "title": "Lazar: Hatchards Signed Edition by Nelio Biedermann",
+      "author": "Nelio Biedermann",
+      "price": "\u00a316.99",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/lazar-hatchards-signed-edition/nelio-biedermann/2001797015589",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/ottolenghi-simple-too-hatchards-signed-edition/yotam-ottolenghi/2001797015503",
+      "title": "Ottolenghi Simple Too: Hatchards Signed Edition by Yotam Ottolenghi",
+      "author": "Yotam Ottolenghi",
+      "price": "\u00a330.00",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/ottolenghi-simple-too-hatchards-signed-edition/yotam-ottolenghi/2001797015503",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/seasons-hatchards-signed-edition/lord-ian-botham/2001797015480",
+      "title": "Seasons: Hatchards Signed Edition by Ian Botham",
+      "author": "Ian Botham",
+      "price": "\u00a322.00",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/seasons-hatchards-signed-edition/lord-ian-botham/2001797015480",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/in-one-brief-moment-all-eternity-hatchards-signed-edition/elif-shafak/2001797015329",
+      "title": "In One Brief Moment All Eternity: Hatchards Signed Edition by Elif Shafak",
+      "author": "Elif Shafak",
+      "price": "\u00a320.00",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/in-one-brief-moment-all-eternity-hatchards-signed-edition/elif-shafak/2001797015329",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": true,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/the-bayeux-tapestry-collectors-edition-hatchards-signed-edition/sue-brunning/2001797015534",
+      "title": "The Bayeux Tapestry: Collectors' Edition: Hatchards Signed Edition by Sue Brunning",
+      "author": "Sue Brunning",
+      "price": "\u00a3200",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/the-bayeux-tapestry-collectors-edition-hatchards-signed-edition/sue-brunning/2001797015534",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/the-great-dictator-hatchards-signed-edition/matthew-sweet/2001797015350",
+      "title": "The Great Dictator: Hatchards Signed Edition by Matthew Sweet",
+      "author": "Matthew Sweet",
+      "price": "\u00a325.00",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/the-great-dictator-hatchards-signed-edition/matthew-sweet/2001797015350",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/the-golden-hours-hatchards-signed-edition/louisa-young/2001797015367",
+      "title": "The Golden Hours: Hatchards Signed Edition by Louisa Young",
+      "author": "Louisa Young",
+      "price": "\u00a320.00",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/the-golden-hours-hatchards-signed-edition/louisa-young/2001797015367",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/death-writ-large-hatchards-signed-edition/susie-dent/2001797015442",
+      "title": "Death Writ Large: Hatchards Signed Edition by Susie Dent",
+      "author": "Susie Dent",
+      "price": "\u00a320.00",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/death-writ-large-hatchards-signed-edition/susie-dent/2001797015442",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.hatchards.co.uk/book/on-the-equality-of-all-things-hatchards-signed-edition/carlo-rovelli/2001797015428",
+      "title": "On the Equality of All Things: Hatchards Signed Edition by Carlo Rovelli",
+      "author": "Carlo Rovelli",
+      "price": "\u00a320.00",
+      "shop": "Waterstones",
+      "url": "https://www.hatchards.co.uk/book/on-the-equality-of-all-things-hatchards-signed-edition/carlo-rovelli/2001797015428",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-01T01:11:47.614289+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/moral-revolution-how-to-end-an-age-of-corruption-signed-copy/",
+      "title": "Moral Revolution: How to End an Age of Corruption \u2013 Signed Copy",
+      "author": "",
+      "price": "\u00a312.99",
+      "shop": "Booka Bookshop",
+      "url": "https://www.bookabookshop.co.uk/shop/moral-revolution-how-to-end-an-age-of-corruption-signed-copy/",
+      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/11/Moral-Revolution.jpg",
+      "vip": false,
+      "listed_at": "2026-11-30T23:09:39+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/project-hail-mary-signed-deluxe-edition/",
+      "title": "Project Hail Mary \u2013 Signed Deluxe Edition",
+      "author": "",
+      "price": "\u00a329.99",
+      "shop": "Booka Bookshop",
+      "url": "https://www.bookabookshop.co.uk/shop/project-hail-mary-signed-deluxe-edition/",
+      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/11/Project-Hail-Mary-Deluxe-Edition.jpg",
+      "vip": false,
+      "listed_at": "2026-11-30T21:53:54+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/sleuth-hound-the-case-of-the-real-sherlock-holmes-signed-copy/",
+      "title": "Sleuth-Hound: The Case of the Real Sherlock Holmes \u2013 Signed Copy",
+      "author": "",
+      "price": "\u00a325.00",
+      "shop": "Booka Bookshop",
+      "url": "https://www.bookabookshop.co.uk/shop/sleuth-hound-the-case-of-the-real-sherlock-holmes-signed-copy/",
+      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/11/Sleuth-Hound.jpg",
+      "vip": false,
+      "listed_at": "2026-11-30T21:20:14+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Backstory London (Signed & Dedicated)::role-play",
+      "title": "Role Play",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "Backstory London (Signed & Dedicated)",
+      "url": "https://backstory.london/products/role-play",
+      "image": "https://cdn.shopify.com/s/files/1/0612/7193/3106/files/9781399610513.jpg?v=1796054355",
+      "vip": false,
+      "listed_at": "2026-11-30T16:00:48+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9780241730706",
+      "title": "Three Sisters - (Pre Order) Signed First Edition - Jojo Moyes (Hardback) 11-02-2027",
+      "author": "Jojo Moyes",
+      "price": "\u00a322.00",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9780241730706",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780241730706.jpg?v=1796040572",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:30+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781529978810",
+      "title": "The DCI Ryan Met Years  Time of Death - (Pre Order) Signed First Edition - LJ Ross (Hardback) 25-02-2027",
+      "author": "",
+      "price": "\u00a316.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781529978810",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781529978810.jpg?v=1796040571",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:29+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781529154689",
+      "title": "Masterpiece - (Pre Order) Signed Independent Edition with sprayed edge and endpapers- Hannah Rothschild (Hardback) 04-02-2027",
+      "author": "Hannah Rothschild",
+      "price": "\u00a318.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781529154689",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781529154689.jpg?v=1796040569",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:27+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9780241771068",
+      "title": "Worship - (Pre Order) Signed First Edition - Alice Winn (Hardback) 30-03-2027",
+      "author": "Alice Winn",
+      "price": "\u00a318.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9780241771068",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780241771068.jpg?v=1796040567",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:26+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9780241728123",
+      "title": "Wildlands: Into the Storm - (Pre Order) Independent Edition with sprayed edge - Brogen Murphy; Tom Clohosy Cole (Paperback) 04-02-2027",
+      "author": "",
+      "price": "\u00a38.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9780241728123",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780241728123_6a22c3cb-ad10-450e-87a2-e44d2607ab8c.jpg?v=1796042471",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:24+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9780349444406",
+      "title": "Champagne Problems - (Pre Order) Signed First Edition - Hannah Grace (Paperback) 16-02-2027",
+      "author": "Hannah Grace",
+      "price": "\u00a310.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9780349444406",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780349444406.jpg?v=1796040564",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:22+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781529449464",
+      "title": "The Ali Dawson Mysteries  The Night Watchman - (Pre Order) Signed First Edition - Elly Griffiths (Hardback) 11-02-2027",
+      "author": "Elly Griffiths",
+      "price": "\u00a322.00",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781529449464",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781529449464.jpg?v=1796040562",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:21+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781786541499",
+      "title": "Tree Thing - (Pre Order) Signed First Edition - Piers Torday; Matthew Taylor Wilson (Paperback) 21-01-2027",
+      "author": "",
+      "price": "\u00a38.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781786541499",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781786541499.jpg?v=1796040561",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:19+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781035009329",
+      "title": "The Stars Look Like Home - (Pre Order) Signed First Edition - TJ Klune (Hardback) 14-01-2027",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781035009329",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781035009329.jpg?v=1796040559",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:17+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781035033997",
+      "title": "Last One Out - (Pre Order) Signed First Edition - Jane Harper (Paperback) 28-01-2027",
+      "author": "Jane Harper",
+      "price": "\u00a39.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781035033997",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781035033997.jpg?v=1796040557",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:16+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9780008860707",
+      "title": "Between Tides & Thunder - (Pre Order) Independent Edition with character art endpapers, foil on board, digital sprayed edge, and an exclusive bonus chapter - Leena Kazak (Hardback) 05-01-2027",
+      "author": "Leena Kazak",
+      "price": "\u00a320.00",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9780008860707",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780008860707_b2d87a7a-148b-496e-a023-7df74931181b.jpg?v=1796042473",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:14+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781399621519",
+      "title": "The Unwelcome Guest - (Pre Order) Signed First Edition - Reverend Richard Coles (Hardback) 03-06-2027",
+      "author": "Reverend Richard Coles",
+      "price": "\u00a322.00",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781399621519",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781399621519.jpg?v=1796040554",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:12+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781398547568",
+      "title": "Deathbringer - (Pre Order) Signed Independent Edition with sprayed edge - Sonia Tagliareni (Paperback) 14-01-2027",
+      "author": "Sonia Tagliareni",
+      "price": "\u00a39.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781398547568",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781398547568_c6346dba-b583-4ed0-8b0e-2127ae9fdf0e.jpg?v=1796042474",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:10+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781837262496",
+      "title": "The Tangles: Adventures in Seaweed - (Pre Order) Signed Independent Edition with sprayed edge - Amy Liptrot (Hardback) 11-02-2027",
+      "author": "Amy Liptrot",
+      "price": "\u00a318.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781837262496",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781837269082.webp?v=1796042470",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:09+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781035071517",
+      "title": "The Fire - (Pre Order) Signed Independent Edition with sprayed edge - Kristin Hannah (Hardback) 04-05-2027",
+      "author": "Kristin Hannah",
+      "price": "\u00a325.00",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781035071517",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781035071517_905e91c0-ed7d-42b5-995e-2f9257b9a04d.jpg?v=1796042472",
+      "vip": false,
+      "listed_at": "2026-11-30T12:09:06+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
     {
       "id": "Coles Books::https://coles-books.co.uk/the-book-of-nanas-by-jenny-eclair-judith-holder-signed-edition",
       "title": "The Book of Nanas by Jenny Eclair & Judith Holder - Signed Edition",
@@ -228,45 +703,6 @@
       "shop": "Coles Books",
       "url": "https://coles-books.co.uk/sons-of-the-reich-by-simon-scarrow-signed-edition",
       "image": "https://cdn.coles-books.co.uk/media/catalog/product/s/i/simon_scarrow_sons_of_the_reich_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-11-27T19:05:55.630974+00:00",
-      "discovered_at": "2026-11-27T19:05:55.630974+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Coles Books::https://coles-books.co.uk/battle-by-iain-macgregor-signed-ediiton",
-      "title": "Battle by Iain MacGregor - Signed Ediiton",
-      "author": "Iain MacGregor",
-      "price": "\u00a325.00",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/battle-by-iain-macgregor-signed-ediiton",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/i/a/iain_macgregor_battle_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-11-27T19:05:55.630974+00:00",
-      "discovered_at": "2026-11-27T19:05:55.630974+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Coles Books::https://coles-books.co.uk/notes-on-an-obsession-by-c-l-taylor-signed-edition",
-      "title": "Notes on an Obsession by C. L. Taylor - Signed Edition",
-      "author": "C. L. Taylor",
-      "price": "\u00a316.99",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/notes-on-an-obsession-by-c-l-taylor-signed-edition",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/c/l/cl_taylor_notes_on_an_obsession_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-11-27T19:05:55.630974+00:00",
-      "discovered_at": "2026-11-27T19:05:55.630974+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Coles Books::https://coles-books.co.uk/the-book-of-birds-by-robert-macfarlane-jackie-morris-signed-bookplate-edition",
-      "title": "The Book of Birds by Robert Macfarlane & Jackie Morris - Signed Bookplate Edition",
-      "author": "Robert Macfarlane & Jackie Morris",
-      "price": "\u00a335.00",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/the-book-of-birds-by-robert-macfarlane-jackie-morris-signed-bookplate-edition",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/r/o/robert_macfarlane_jackie_morris_the_book_of_birds_coles_signed_edition1_1.jpg?width=240&height=300&store=default&image-type=small_image",
       "vip": false,
       "listed_at": "2026-11-27T19:05:55.630974+00:00",
       "discovered_at": "2026-11-27T19:05:55.630974+00:00",
@@ -1651,19 +2087,6 @@
       "est": "pos"
     },
     {
-      "id": "Hatchards::https://www.hatchards.co.uk/book/how-to-begin/edmund-de-waal/2928377395599",
-      "title": "How to Begin by Edmund de Waal",
-      "author": "Edmund de Waal",
-      "price": "\u00a318.99",
-      "shop": "Hatchards",
-      "url": "https://www.hatchards.co.uk/book/how-to-begin/edmund-de-waal/2928377395599",
-      "image": "https://cdn.hatchards.co.uk/override/v1/large/2928/3773/2928377395599_2.jpg",
-      "vip": false,
-      "listed_at": "2026-11-19T00:56:30.021886+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/proper-home-cooking/",
       "title": "Proper Home Cooking SIGNED",
       "author": "Si King",
@@ -2821,19 +3244,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/redwood/ben-macintyre/2928377374747",
-      "title": "Redwood",
-      "author": "Ben Macintyre",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/redwood/ben-macintyre/2928377374747",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377374747.jpg",
-      "vip": false,
-      "listed_at": "2026-11-16T08:11:34.834720+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Hatchards::https://www.hatchards.co.uk/book/song-of-the-cedars/robert-macfarlane/2928377382155",
       "title": "Song of the Cedars",
       "author": "Robert Macfarlane",
@@ -3105,19 +3515,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/the-last-days-of-vic-and-coco/taylor-jenkins-reid/2928377396312",
-      "title": "The Last Days of Vic and Coco",
-      "author": "Taylor Jenkins Reid",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-last-days-of-vic-and-coco/taylor-jenkins-reid/2928377396312",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377396312.jpg",
-      "vip": false,
-      "listed_at": "2026-11-15T11:24:05.636859+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/an-amateurs-guide-to-staying-alive-by-scottee-signed",
       "title": "an amateur's guide to staying alive by Scottee (Signed)",
       "author": "",
@@ -3195,19 +3592,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/necromantica/ava-reid/2928377401689",
-      "title": "Necromantica",
-      "author": "Ava Reid",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/necromantica/ava-reid/2928377401689",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377401689.jpg",
-      "vip": false,
-      "listed_at": "2026-11-15T01:00:21.037929+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Hatchards::https://www.hatchards.co.uk/book/london-station/david-mccloskey/9781800757486",
       "title": "London Station",
       "author": "David Mccloskey",
@@ -3256,19 +3640,6 @@
       "image": "https://linghams.co.uk/wp-content/uploads/9781529995923-350x525.jpg.webp",
       "vip": false,
       "listed_at": "2026-11-14T21:50:04.307600+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/the-blood-plagues/anavrin-jay/9781399648837",
-      "title": "The Blood Plagues",
-      "author": "Anavrin Jay",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-blood-plagues/anavrin-jay/9781399648837",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3996/9781399648837.jpg",
-      "vip": false,
-      "listed_at": "2026-11-14T21:32:26.171619+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
       "est": "pos"
     },
@@ -3644,6 +4015,18 @@
       "listed_at": "2026-11-13T15:44:40.532835+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
       "est": "pos"
+    },
+    {
+      "id": "Goldsboro Books::the-ascended-trade-edition-signed",
+      "title": "The Ascended - Trade edition (Signed)",
+      "author": "",
+      "price": "\u00a329.99",
+      "shop": "Goldsboro Books",
+      "url": "https://goldsborobooks.com/products/the-ascended-trade-edition-signed",
+      "image": "https://cdn.shopify.com/s/files/1/0733/4900/5606/files/RMCopyofBOOKSforWEBSITEDONOTDELETE_72.png?v=1794584499",
+      "vip": false,
+      "listed_at": "2026-11-13T15:42:31+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
     },
     {
       "id": "Waterstones::https://www.waterstones.com/book/the-shadows-of-kensington-gore/ross-montgomery/2928377387440",
@@ -4759,7 +5142,7 @@
       "price": "\u00a320.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/gutterwitch/esmie-jikiemi-pearson/9781037221378",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0372/9781037221378.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9781/0372/9781037221378.jpg",
       "vip": false,
       "listed_at": "2026-11-11T03:26:39.647554+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -4849,7 +5232,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/more/gillian-anderson/9781037210532",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0372/9781037210532.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9781/0372/9781037210532.jpg",
       "vip": false,
       "listed_at": "2026-11-10T20:30:49.914934+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -5235,19 +5618,6 @@
       "image": "https://linghams.co.uk/wp-content/uploads/The-Weight-of-Angels-hbk-jacket-350x525.jpg.webp",
       "vip": false,
       "listed_at": "2026-11-09T20:20:04.307600+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/london-falling/patrick-radden-keefe/2928377401795",
-      "title": "London Falling",
-      "author": "Patrick Radden Keefe",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/london-falling/patrick-radden-keefe/2928377401795",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377401795.jpg",
-      "vip": false,
-      "listed_at": "2026-11-09T20:15:25.850763+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
       "est": "pos"
     },
@@ -6058,7 +6428,7 @@
       "price": "\u00a320.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/london-station/david-mccloskey/9781800757486",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8007/9781800757486.jpg",
+      "image": "https://cdn.waterstones.com/override/v3/medium/9781/8007/9781800757486.jpg",
       "vip": false,
       "listed_at": "2026-11-07T02:25:03.390870+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -6623,6 +6993,18 @@
       "discovered_at": "2026-11-06T16:14:49.730855+00:00"
     },
     {
+      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/steps-in-time-signed-copy/",
+      "title": "Steps in Time \u2013 Signed Copy",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "Booka Bookshop",
+      "url": "https://www.bookabookshop.co.uk/shop/steps-in-time-signed-copy/",
+      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/11/Steps-in-Time.jpg",
+      "vip": false,
+      "listed_at": "2026-11-05T22:32:00+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
       "id": "Linghams::https://linghams.co.uk/product/honey-signed-indie-edition-imani-thompson/",
       "title": "Honey *SIGNED INDIE EDITION* Imani Thompson",
       "author": "",
@@ -7119,6 +7501,18 @@
       "est": "pos"
     },
     {
+      "id": "Ivybridge Bookshop::9780571404308",
+      "title": "She Dies At Dawn - (Pre Order) Independent Edition with sprayed edge - Roxane de Rouen (Hardback) 01-06-2027",
+      "author": "Roxane de Rouen",
+      "price": "\u00a316.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9780571404308",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780571404308.webp?v=1796055314",
+      "vip": false,
+      "listed_at": "2026-11-04T18:26:47+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
       "id": "Linghams::https://linghams.co.uk/product/welcome-to-your-life-signed/",
       "title": "Welcome to Your Life *SIGNED*",
       "author": "Roland Orzabal",
@@ -7218,6 +7612,18 @@
       "listed_at": "2026-11-04T12:02:35.797287+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
       "est": "pos"
+    },
+    {
+      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/what-took-you-so-long-signed-copy/",
+      "title": "What Took You So Long \u2013 Signed Copy",
+      "author": "",
+      "price": "\u00a320.00",
+      "shop": "Booka Bookshop",
+      "url": "https://www.bookabookshop.co.uk/shop/what-took-you-so-long-signed-copy/",
+      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/10/What-Took-You-So-Long.jpg",
+      "vip": false,
+      "listed_at": "2026-11-04T11:05:54+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
     },
     {
       "id": "Backstory London (Signed & Dedicated)::we-need-to-talk-4",
@@ -7406,7 +7812,7 @@
       "price": "\u00a320.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/sophie-standing-there/meg-mason/9781037205514",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0372/9781037205514.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9781/0372/9781037205514.jpg",
       "vip": false,
       "listed_at": "2026-11-03T22:10:56.332046+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -7487,18 +7893,6 @@
       "vip": false,
       "listed_at": "2026-11-03T15:24:14+00:00",
       "discovered_at": "2026-10-19T02:24:08.500074+00:00"
-    },
-    {
-      "id": "Backstory London (Signed & Dedicated)::pre-order-the-state-of-this-a-thicky-thicky-dumb-dumbs-guide-to-british-politics-by-cody-dahler-signed-personalised-dispatches-november-26",
-      "title": "The State Of This! A Thicky Thicky Dumb Dumb's Guide To British Politics",
-      "author": "",
-      "price": "\u00a316.99",
-      "shop": "Backstory London (Signed & Dedicated)",
-      "url": "https://backstory.london/products/pre-order-the-state-of-this-a-thicky-thicky-dumb-dumbs-guide-to-british-politics-by-cody-dahler-signed-personalised-dispatches-november-26",
-      "image": "https://cdn.shopify.com/s/files/1/0612/7193/3106/files/D3606060-1298-43F6-8508-EF66A505C485.jpg?v=1785529430",
-      "vip": false,
-      "listed_at": "2026-11-03T15:19:43+00:00",
-      "discovered_at": "2026-11-03T15:24:10.480495+00:00"
     },
     {
       "id": "Waterstones::https://www.waterstones.com/book/on-jokes-or-why-everything-you-know-about-comedy-is-wrong/jimmy-carr/amanda-baker/9781529455342",
@@ -8286,19 +8680,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/the-sixth-faction/veronica-roth/9780008848859",
-      "title": "The Sixth Faction",
-      "author": "Veronica Roth",
-      "price": "\u00a318.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-sixth-faction/veronica-roth/9780008848859",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008848859.jpg",
-      "vip": false,
-      "listed_at": "2026-11-01T07:48:28.738464+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/the-heights-signed-ian-rankin-pre-order/",
       "title": "THE HEIGHTS *SIGNED* IAN RANKIN",
       "author": "Ian Rankin",
@@ -8533,19 +8914,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/the-fall-of-the-west/owen-jones/2928377379926",
-      "title": "The Fall of the West",
-      "author": "Owen Jones",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-fall-of-the-west/owen-jones/2928377379926",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377379926.jpg",
-      "vip": false,
-      "listed_at": "2026-10-31T16:05:24.202363+00:00",
-      "discovered_at": "2026-11-29T20:53:24.202363+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/high-energy-unpleasant-signed-copy/",
       "title": "High Energy Unpleasant \u2013 Signed Copy",
       "author": "",
@@ -8694,19 +9062,6 @@
       "discovered_at": "2026-10-31T13:27:40.285174+00:00"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/owning-it/andy-carroll/2928377397890",
-      "title": "Owning It",
-      "author": "Andy Carroll",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/owning-it/andy-carroll/2928377397890",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377397890.jpg",
-      "vip": false,
-      "listed_at": "2026-10-31T11:17:24.202363+00:00",
-      "discovered_at": "2026-11-29T20:53:24.202363+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Waterstones::https://www.waterstones.com/book/dreamland/olivie-blake/2928377382131",
       "title": "Dreamland",
       "author": "Olivie Blake",
@@ -8834,19 +9189,6 @@
       "vip": false,
       "listed_at": "2026-10-31T02:00:47.164743+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/survival-show/juno-dawson/9781398561908",
-      "title": "Survival Show",
-      "author": "Juno Dawson",
-      "price": "\u00a316.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/survival-show/juno-dawson/9781398561908",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3985/9781398561908.jpg",
-      "vip": false,
-      "listed_at": "2026-10-31T01:41:24.202363+00:00",
-      "discovered_at": "2026-11-29T20:53:24.202363+00:00",
       "est": "pos"
     },
     {
@@ -10142,7 +10484,7 @@
       "price": "\u00a325.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-elegant-hustler/celia-imrie/9781408738597",
-      "image": "https://cdn.waterstones.com/override/v2/medium/9781/4087/9781408738597.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/4087/9781408738597.jpg",
       "vip": false,
       "listed_at": "2026-10-27T13:27:18.150228+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -10324,7 +10666,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/hell-to-pay/kylie-lee-baker/9781399771399",
-      "image": "https://cdn.waterstones.com/override/v2/medium/9781/3997/9781399771399.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3997/9781399771399.jpg",
       "vip": false,
       "listed_at": "2026-10-26T23:35:38.684988+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -10828,6 +11170,18 @@
       "discovered_at": "2026-11-25T23:46:51.740903+00:00"
     },
     {
+      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/the-man-with-the-golden-compass-signed-indpendent-bookshop-edition/",
+      "title": "The Man with the Golden Compass \u2013 Signed Indpendent Bookshop Edition",
+      "author": "",
+      "price": "\u00a320.00",
+      "shop": "Booka Bookshop",
+      "url": "https://www.bookabookshop.co.uk/shop/the-man-with-the-golden-compass-signed-indpendent-bookshop-edition/",
+      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/11/The-Man-with-the-Golden-Compass.jpg",
+      "vip": false,
+      "listed_at": "2026-10-22T21:55:42+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/a-carol-and-a-killing-a-canon-clement-christmas-novella-richard-coles-signed-copy/",
       "title": "A Carol and a Killing \u2013 A Canon Clement Christmas Novella \u2013 Signed Copy",
       "author": "",
@@ -10886,18 +11240,6 @@
       "vip": false,
       "listed_at": "2026-10-22T10:54:51+00:00",
       "discovered_at": "2026-10-22T10:58:23.027080+00:00"
-    },
-    {
-      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/persevilience-the-word-the-world-needs-now-signed-copy/",
-      "title": "Persevilience: The Word the World Needs Now \u2013 Signed Copy",
-      "author": "",
-      "price": "\u00a314.99",
-      "shop": "Booka Bookshop",
-      "url": "https://www.bookabookshop.co.uk/shop/persevilience-the-word-the-world-needs-now-signed-copy/",
-      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/10/Persevilience.jpg",
-      "vip": false,
-      "listed_at": "2026-10-22T10:34:45+00:00",
-      "discovered_at": "2026-11-25T15:32:29.617049+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/the-shadows-of-kensington-gore-signed-copy/",
@@ -11981,6 +12323,18 @@
       "discovered_at": "2026-10-18T15:33:34.246579+00:00"
     },
     {
+      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/peck-peck-signed-independent-bookshop-edition/",
+      "title": "Peck & Peck \u2013 Signed Independent Bookshop Edition",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "Booka Bookshop",
+      "url": "https://www.bookabookshop.co.uk/shop/peck-peck-signed-independent-bookshop-edition/",
+      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/10/Peck-Peck.jpg",
+      "vip": false,
+      "listed_at": "2026-10-14T09:48:03+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
       "id": "British Library Shop::peck-peck",
       "title": "Peck & Peck (Signed, Indies Edition)",
       "author": "",
@@ -12128,6 +12482,18 @@
       "vip": false,
       "listed_at": "2026-10-13T08:34:18+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
+    },
+    {
+      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/harry-potter-and-the-half-blood-prince-illustrated-edition-levi-pinfold-signing-copy/",
+      "title": "Harry Potter and the Half Blood Prince: Illustrated Edition \u2013 Levi Pinfold Signing Copy",
+      "author": "",
+      "price": "\u00a340.00",
+      "shop": "Booka Bookshop",
+      "url": "https://www.bookabookshop.co.uk/shop/harry-potter-and-the-half-blood-prince-illustrated-edition-levi-pinfold-signing-copy/",
+      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/10/Harry-Potter-and-the-Half-Blood-Prince.jpg",
+      "vip": false,
+      "listed_at": "2026-10-13T05:53:22+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
     },
     {
       "id": "Hewson Books::https://www.hewsonbooks.co.uk/product-page/behind-enemy-lines-by-damien-lewis",
@@ -14597,18 +14963,6 @@
       "discovered_at": "2026-10-18T16:36:05.456626+00:00"
     },
     {
-      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/hollywood-ending-john-green-signed-copy/",
-      "title": "Hollywood, Ending \u2013 Signed Copy.",
-      "author": "John Green",
-      "price": "\u00a322.00",
-      "shop": "Booka Bookshop",
-      "url": "https://www.bookabookshop.co.uk/shop/hollywood-ending-john-green-signed-copy/",
-      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/06/HollywoodEnding.jpg",
-      "vip": false,
-      "listed_at": "2026-09-22T10:33:17+00:00",
-      "discovered_at": "2026-11-18T19:28:02.454600+00:00"
-    },
-    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/f1-insider-notes-from-the-pit-lane-signed-copy-2/",
       "title": "F1 Insider: Notes from the Pit Lane \u2013 Signed Copy",
       "author": "",
@@ -15065,18 +15419,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/RecoveryHouse_9781529963809.png?v=1789647268",
       "vip": false,
       "listed_at": "2026-09-17T12:14:36+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
-      "id": "British Library Shop::on-the-equality-of-all-things-signed-edition",
-      "title": "On the Equality of All Things (Signed Edition)",
-      "author": "",
-      "price": "\u00a320.00",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/on-the-equality-of-all-things-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/OntheEqualityofThings_9780241733707.png?v=1789647030",
-      "vip": false,
-      "listed_at": "2026-09-17T12:10:52+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
@@ -15570,6 +15912,18 @@
       "vip": false,
       "listed_at": "2026-09-10T09:54:58.424000+00:00",
       "discovered_at": "2026-10-18T15:33:34.246579+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/witches-of-cambridge-by-alice-hoffman-signed",
+      "title": "The Witches of Cambridge by Alice Hoffman (Signed)",
+      "author": "Alice Hoffman",
+      "price": "\u00a320.00",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/witches-of-cambridge-by-alice-hoffman-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/6b880b08-e6b1-49c6-aa32-5298c4a99b54/Copy+of+Product+Template+-+Square+Promotional+Image+-+Updated+-+2026-05-28T171036.407.jpg",
+      "vip": false,
+      "listed_at": "2026-09-10T09:44:35.781000+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/a-little-art-education-by-lynn-barber-signed",
@@ -16230,6 +16584,18 @@
       "vip": false,
       "listed_at": "2026-09-01T10:25:20.485000+00:00",
       "discovered_at": "2026-11-12T11:36:55.256934+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781398548091",
+      "title": "Michael - Signed Independent Edition with sprayed edge - Bob Mortimer (Hardback) 19-11-2026",
+      "author": "Bob Mortimer",
+      "price": "\u00a322.00",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781398548091",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781398548091_f4865012-5072-4213-8319-2b603aa4154f.png?v=1788815464",
+      "vip": false,
+      "listed_at": "2026-08-31T10:21:45+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
     },
     {
       "id": "Ivybridge Bookshop::9781529089523",
@@ -19532,18 +19898,6 @@
       "discovered_at": "2026-10-18T15:33:34.246579+00:00"
     },
     {
-      "id": "Cleeve Bookshop::9780857529497",
-      "title": "The Discworld Bestiary - Signed Bookplate First Edition",
-      "author": "",
-      "price": "\u00a327.00",
-      "shop": "Cleeve Bookshop",
-      "url": "https://thecleevebookshop.co.uk/products/9780857529497",
-      "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/the-discworld-bestiary-signed-bookplate-first-edition-8368051.jpg?v=1787188779",
-      "vip": false,
-      "listed_at": "2026-07-10T12:31:11+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
       "id": "Cleeve Bookshop::9781529943849",
       "title": "The Weight of Angels - Signed First Edition",
       "author": "",
@@ -22268,18 +22622,6 @@
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/everything-was-beautiful-and-nothing-hurt-by-ben-reeves-signed",
-      "title": "Everything was Beautiful and Nothing Hurt by Ben Reeves (Signed)",
-      "author": "Ben Reeves",
-      "price": "\u00a316.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/everything-was-beautiful-and-nothing-hurt-by-ben-reeves-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/8bdf1f72-ec82-4571-950b-f58ff05b5c20/Website+Listing+Template+-+Book+%285%29.jpg",
-      "vip": false,
-      "listed_at": "2026-06-05T15:32:57.623000+00:00",
-      "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/wild-horse-summer-by-lauren-st-john-signed",
       "title": "Wild Horse Summer by Lauren St John (Signed)",
       "author": "Lauren St John",
@@ -23960,18 +24302,6 @@
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/our-noble-selves-by-kate-atkinson-signed",
-      "title": "Our Noble Selves by Kate Atkinson (Signed)",
-      "author": "Kate Atkinson",
-      "price": "\u00a322.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/our-noble-selves-by-kate-atkinson-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/a9afe275-f3bd-4f9d-9673-6bac7eb27790/Copy+of+Product+Template+-+Square+Promotional+Image+-+Updated+%2814%29.jpg",
-      "vip": false,
-      "listed_at": "2026-05-20T08:00:34.021000+00:00",
-      "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-elegant-hustler-by-celia-imrie-signed",
       "title": "The Elegant Hustler by Celia Imrie (Signed)",
       "author": "Celia Imrie",
@@ -24186,6 +24516,18 @@
       "vip": false,
       "listed_at": "2026-05-14T15:08:41.894000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/fishbone-cinderella-by-elizabeth-lim-signed",
+      "title": "Fishbone Cinderella by Elizabeth Lim (Signed)",
+      "author": "Elizabeth Lim",
+      "price": "\u00a322.00",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/fishbone-cinderella-by-elizabeth-lim-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/ebf03a50-a553-427f-8688-b1801a564a3c/Copy+of+Product+Template+-+Square+Promotional+Image+-+Updated+%2827%29.jpg",
+      "vip": false,
+      "listed_at": "2026-05-14T15:02:24.245000+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-enchanted-life-by-sharon-blackie-signed",
@@ -25427,7 +25769,7 @@
       "id": "British Library Shop::turn-the-dial-for-death-signed-indie-exclusive-edition",
       "title": "Turn the Dial for Death (Signed, Indie Exclusive Edition)",
       "author": "",
-      "price": "\u00a320.00",
+      "price": "\u00a318.00",
       "shop": "British Library Shop",
       "url": "https://shop.bl.uk/products/turn-the-dial-for-death-signed-indie-exclusive-edition",
       "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/turnthedial.png?v=1776857474",
@@ -28604,6 +28946,18 @@
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
+      "id": "Cleeve Bookshop::the-heights-signed-first-independent-bookshop-edition",
+      "title": "The Heights - Signed First Independent Bookshop Edition with Sprayed Edge & Exclusive Endpapers",
+      "author": "",
+      "price": "\u00a323.00",
+      "shop": "Cleeve Bookshop",
+      "url": "https://thecleevebookshop.co.uk/products/the-heights-signed-first-independent-bookshop-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/the-heights-signed-first-independent-bookshop-edition-with-sprayed-edge-exclusive-endpapers-9034414.jpg?v=1787533677",
+      "vip": false,
+      "listed_at": "2026-02-27T12:59:43+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
+    },
+    {
       "id": "Ivybridge Bookshop::9780241745892",
       "title": "We Solve Murders 02  We Chase Shadows - Signed Independent Edition with sprayed edge and endpapers - Richard Osman (Hardback) 10-09-2026",
       "author": "Richard Osman",
@@ -28974,18 +29328,6 @@
       "vip": false,
       "listed_at": "2026-02-24T10:11:00+00:00",
       "discovered_at": "2026-11-27T19:05:55.630974+00:00"
-    },
-    {
-      "id": "British Library Shop::black-beauty",
-      "title": "Black Beauty",
-      "author": "",
-      "price": "\u00a316.99",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/black-beauty",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/balckbeautysigned.png?v=1772450741",
-      "vip": false,
-      "listed_at": "2026-02-23T13:34:01+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
       "id": "British Library Shop::the-barbecue-at-no-9-signed-exclusive-edition",
@@ -31604,18 +31946,6 @@
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/running-on-air-by-sophie-raworth-signed",
-      "title": "Running on Air by Sophie Raworth (Signed)",
-      "author": "Sophie Raworth",
-      "price": "\u00a320.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/running-on-air-by-sophie-raworth-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/d8ea6190-4fab-4732-a75b-fa32688cc6fb/Copy+of+Product+Template+-+Book+-+2026-01-20T113206.992.jpg",
-      "vip": false,
-      "listed_at": "2026-01-20T11:34:56.938000+00:00",
-      "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-secret-world-of-twilight-by-sally-coulthard-signed",
       "title": "The Secret World of Twilight by Sally Coulthard (Signed)",
       "author": "Sally Coulthard",
@@ -32178,6 +32508,18 @@
       "vip": false,
       "listed_at": "2026-01-12T11:38:38.399000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/a-deadly-episode-by-anthony-horowitz-signed",
+      "title": "A Deadly Episode by Anthony Horowitz (Signed)",
+      "author": "Anthony Horowitz",
+      "price": "\u00a322.00",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/a-deadly-episode-by-anthony-horowitz-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/fa7c085e-f563-457d-b782-0ce407c00a31/Copy+of+Product+Template+-+Book+-+2026-01-12T105851.177.jpg",
+      "vip": false,
+      "listed_at": "2026-01-12T11:01:11.288000+00:00",
+      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/will-i-ever-have-sex-again-by-sofie-hagen",
