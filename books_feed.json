@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-03T16:52:06.165379+00:00",
-  "total_available": 2665,
+  "last_updated": "2026-12-04T09:04:00.361877+00:00",
+  "total_available": 2663,
   "shop_status": {
-    "Goldsboro Books": "12 items",
+    "Goldsboro Books": "11 items",
     "Rare Mags": "1 items",
-    "Porty Books": "15 items via feed (as of 2026-12-03T03:19:54.210998+00:00)",
+    "Porty Books": "15 items",
     "Backstory London (Signed & Dedicated)": "50 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "272 items",
+    "British Library Shop": "271 items",
     "Cleeve Bookshop": "122 items",
-    "Ivybridge Bookshop": "165 items",
+    "Ivybridge Bookshop": "168 items",
     "Perkology Books": "33 items",
     "Bookstation (Ireland)": "5 items",
     "Biggles Stones": "2 items",
     "London Review Bookshop": "38 items",
-    "Little Apple Bookshop": "35 items",
+    "Little Apple Bookshop": "34 items",
     "Hewson Books": "46 items",
     "Station Books": "0 items",
     "Booka Bookshop": "283 items",
     "Coles Books": "ERROR: 403 Client Error: Forbidden for url: https://coles-books.co.uk/signed/books?product_list_order=created_at",
-    "West End Lane Books": "1025 items",
+    "West End Lane Books": "1022 items",
     "Foyles": "91 items via feed (as of 2026-12-03T15:18:31.027670+00:00)",
-    "Hatchards": "104 items via feed (as of 2026-12-03T11:20:12.097207+00:00)",
+    "Hatchards": "105 items via feed (as of 2026-12-03T19:23:45.896779+00:00)",
     "Waterstones": "131 items via feed (as of 2026-12-03T15:18:31.027670+00:00)",
-    "Linghams": "224 items via feed (as of 2026-12-03T03:19:54.210998+00:00)"
+    "Linghams": "224 items via feed (as of 2026-12-04T03:20:08.963302+00:00)"
   },
   "books": [
     {
@@ -1138,6 +1138,19 @@
       "vip": false,
       "listed_at": "2026-11-26T08:30:24.096000+00:00",
       "discovered_at": "2026-11-26T16:38:41.239283+00:00"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/a-history-of-britain-in-21-paintings/alice-loxton/2928377385392",
+      "title": "A History of Britain in 21 Paintings by Alice Loxton",
+      "author": "Alice Loxton",
+      "price": "\u00a325.00",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/a-history-of-britain-in-21-paintings/alice-loxton/2928377385392",
+      "image": "https://cdn.hatchards.co.uk/override/v2/large/2928/3773/2928377385392_2.jpg",
+      "vip": false,
+      "listed_at": "2026-11-25T23:28:00.361877+00:00",
+      "discovered_at": "2026-12-04T09:04:00.361877+00:00",
+      "est": "pos"
     },
     {
       "id": "Rare Mags::a-plane-a-crane-a-train",
@@ -2763,6 +2776,32 @@
       "est": "pos"
     },
     {
+      "id": "Porty Books::https://www.theportobellobookshop.com/9780571400010-sib",
+      "title": "Astralabe",
+      "author": "Daisy Lafarge",
+      "price": "\u00a316.99",
+      "shop": "Porty Books",
+      "url": "https://www.theportobellobookshop.com/9780571400010-sib",
+      "image": "https://cdn.theportobellobookshop.com/img/supplementary--10887425--main.jpg?p=search",
+      "vip": false,
+      "listed_at": "2026-11-17T21:20:06.006626+00:00",
+      "discovered_at": "2026-11-17T21:20:06.006626+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Porty Books::https://www.theportobellobookshop.com/9780349449388-s",
+      "title": "an amateur's guide to staying alive",
+      "author": "Scottee",
+      "price": "\u00a320.00",
+      "shop": "Porty Books",
+      "url": "https://www.theportobellobookshop.com/9780349449388-s",
+      "image": "https://cdn.theportobellobookshop.com/img/supplementary--10893698--main.jpg?p=search",
+      "vip": false,
+      "listed_at": "2026-11-17T21:20:06.006626+00:00",
+      "discovered_at": "2026-11-17T21:20:06.006626+00:00",
+      "est": "seen"
+    },
+    {
       "id": "London Review Bookshop::https://www.londonreviewbookshop.co.uk/stock/life-out-of-order-audrey-niffenegger",
       "title": "Life Out of Order - Audrey Niffenegger",
       "author": "Audrey Niffenegger",
@@ -2796,32 +2835,6 @@
       "shop": "London Review Bookshop",
       "url": "https://www.londonreviewbookshop.co.uk/stock/redwood-ben-macintyre",
       "image": "https://lrb-bookshop-production.s3.eu-west-2.amazonaws.com/lrb_bookshop/images/5/6/8/7/4747865-1-eng-GB/9780241754801.jpg",
-      "vip": false,
-      "listed_at": "2026-11-17T21:20:06.006626+00:00",
-      "discovered_at": "2026-11-17T21:20:06.006626+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Porty Books::https://www.theportobellobookshop.com/9780571400010-sib",
-      "title": "Astralabe",
-      "author": "Daisy Lafarge",
-      "price": "\u00a316.99",
-      "shop": "Porty Books",
-      "url": "https://www.theportobellobookshop.com/9780571400010-sib",
-      "image": "https://cdn.theportobellobookshop.com/img/supplementary--10887425--main.jpg?p=search",
-      "vip": false,
-      "listed_at": "2026-11-17T21:20:06.006626+00:00",
-      "discovered_at": "2026-11-17T21:20:06.006626+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Porty Books::https://www.theportobellobookshop.com/9780349449388-s",
-      "title": "an amateur's guide to staying alive",
-      "author": "Scottee",
-      "price": "\u00a320.00",
-      "shop": "Porty Books",
-      "url": "https://www.theportobellobookshop.com/9780349449388-s",
-      "image": "https://cdn.theportobellobookshop.com/img/supplementary--10893698--main.jpg?p=search",
       "vip": false,
       "listed_at": "2026-11-17T21:20:06.006626+00:00",
       "discovered_at": "2026-11-17T21:20:06.006626+00:00",
@@ -3559,12 +3572,12 @@
     },
     {
       "id": "Hatchards::https://www.hatchards.co.uk/book/the-earth-transformed-illustrated-edition/peter-frankopan/9781037212970",
-      "title": "The Earth Transformed - Illustrated Edition",
+      "title": "The Earth Transformed - Illustrated Edition by Peter Frankopan",
       "author": "Peter Frankopan",
       "price": "\u00a320.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/the-earth-transformed-illustrated-edition/peter-frankopan/9781037212970",
-      "image": "",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
       "vip": false,
       "listed_at": "2026-11-16T00:56:30.021886+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -10559,18 +10572,6 @@
       "discovered_at": "2026-10-22T13:17:42.297040+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-owl-carver-by-andrew-cotter-signed",
-      "title": "The Owl Carver by Andrew Cotter (Signed)",
-      "author": "Andrew Cotter",
-      "price": "\u00a320.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/the-owl-carver-by-andrew-cotter-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/c2dc70ae-f732-495b-adc9-f8e027d19e43/Website+Listing+Template+-+Book+-+2026-10-22T135435.328.jpg",
-      "vip": false,
-      "listed_at": "2026-10-22T12:56:32.013000+00:00",
-      "discovered_at": "2026-11-17T12:33:03.157901+00:00"
-    },
-    {
       "id": "Bookstation (Ireland)::blaze-emma-donoghue-2027",
       "title": "Blaze | Emma Donoghue | 2027",
       "author": "Emma Donoghue",
@@ -10716,7 +10717,7 @@
     },
     {
       "id": "Ivybridge Bookshop::9781807840020",
-      "title": "Project Hail Mary - (Pre Order) sprayed edge edition - Andy Weir (Hardback) 01-12-2026",
+      "title": "Project Hail Mary - Sprayed edge edition - Andy Weir (Hardback) 01-12-2026",
       "author": "Andy Weir",
       "price": "\u00a329.99",
       "shop": "Ivybridge Bookshop",
@@ -12600,19 +12601,6 @@
       "discovered_at": "2026-10-18T16:36:05.456626+00:00"
     },
     {
-      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/caitlin-moran-how-to-be-hopeful-signed-copy-hardback",
-      "title": "Caitlin Moran - How To Be Hopeful (SIGNED COPY) (HARDBACK)",
-      "author": "Caitlin Moran",
-      "price": "\u00a322.00",
-      "shop": "Little Apple Bookshop",
-      "url": "https://www.littleapplebookshop.co.uk/product-page/caitlin-moran-how-to-be-hopeful-signed-copy-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_2a5039a3f7eb4bea957b2dcc612bde0d~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-10-05T23:33:07.923767+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Backstory London (Signed & Dedicated)::pre-order-happy-life-by-oisin-mckenna-signed-publishes-may-2027",
       "title": "Happy Life",
       "author": "",
@@ -13168,6 +13156,18 @@
       "vip": false,
       "listed_at": "2026-09-30T14:52:45+00:00",
       "discovered_at": "2026-10-28T13:50:10.524376+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781804194294",
+      "title": "The 7 Secrets of the Hundred-Year Life - Signed First Edition - Gyles Brandreth; Finola Burrell (Hardback) 15-10-2026",
+      "author": "",
+      "price": "\u00a316.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781804194294",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781804194294.jpg?v=1790779956",
+      "vip": false,
+      "listed_at": "2026-09-30T14:52:34+00:00",
+      "discovered_at": "2026-12-04T09:04:00.361877+00:00"
     },
     {
       "id": "Ivybridge Bookshop::9781408738139",
@@ -14086,18 +14086,6 @@
       "discovered_at": "2026-10-18T15:33:34.246579+00:00"
     },
     {
-      "id": "British Library Shop::redwood-signed-edition",
-      "title": "Redwood (Signed Edition)",
-      "author": "",
-      "price": "\u00a325.00",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/redwood-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/Redwood_9780241754801.png?v=1787925982",
-      "vip": false,
-      "listed_at": "2026-09-22T13:24:38+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
       "id": "British Library Shop::diary-of-an-oxygen-thief-signed-limited-edition",
       "title": "Diary of an Oxygen Thief (Signed, Limited Edition)",
       "author": "",
@@ -14532,18 +14520,6 @@
       "vip": false,
       "listed_at": "2026-09-18T15:27:31+00:00",
       "discovered_at": "2026-10-18T16:36:05.456626+00:00"
-    },
-    {
-      "id": "Ivybridge Bookshop::9781911760764",
-      "title": "The Poison Daughter - Independent Edition with sprayed edge - Sheila Masterson (Hardback) 18-08-2026",
-      "author": "Sheila Masterson",
-      "price": "\u00a325.00",
-      "shop": "Ivybridge Bookshop",
-      "url": "https://www.ivybridgebookshop.com/products/9781911760764",
-      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/s-l1600_1f5a08a3-62ce-4185-a390-b2785c532cea.webp?v=1793286043",
-      "vip": false,
-      "listed_at": "2026-09-18T12:13:00+00:00",
-      "discovered_at": "2026-10-29T15:30:23.570123+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/the-rouse-signed-copy/",
@@ -15192,18 +15168,6 @@
       "vip": false,
       "listed_at": "2026-09-10T09:35:19.409000+00:00",
       "discovered_at": "2026-10-18T15:33:34.246579+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-pen-a-human-history-by-simon-garfield-signed",
-      "title": "The Pen : A Human History by Simon Garfield (Signed)",
-      "author": "Simon Garfield",
-      "price": "\u00a320.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/the-pen-a-human-history-by-simon-garfield-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/14129318-6f44-49a2-93b4-955fccba2668/Website+Listing+Template+-+Book+-+2026-09-10T103011.194.jpg",
-      "vip": false,
-      "listed_at": "2026-09-10T09:31:13.940000+00:00",
-      "discovered_at": "2026-11-23T15:32:27.251092+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/a-thousand-moons-by-sebastian-barry-signed",
@@ -17714,6 +17678,18 @@
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
+      "id": "Ivybridge Bookshop::9781472263988",
+      "title": "The Wine-Dark Sea - Signed First Edition- Victoria Hislop (Hardback) 24-09-2026",
+      "author": "Victoria Hislop",
+      "price": "\u00a322.00",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781472263988",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781472263988.jpg?v=1785595722",
+      "vip": false,
+      "listed_at": "2026-08-01T14:48:39+00:00",
+      "discovered_at": "2026-12-04T09:04:00.361877+00:00"
+    },
+    {
       "id": "Ivybridge Bookshop::9781529431681",
       "title": "Arthur: A New Life - Signed First Edition - Amy Jeffs (Hardback) 10-09-2026",
       "author": "Amy Jeffs",
@@ -17736,6 +17712,18 @@
       "vip": false,
       "listed_at": "2026-08-01T14:48:36+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781399746991",
+      "title": "Seasons  Autumn - Signed First Edition - Kate Mosse (Hardback) 10-09-2026",
+      "author": "Kate Mosse",
+      "price": "\u00a316.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781399746991",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781399746991.jpg?v=1785595717",
+      "vip": false,
+      "listed_at": "2026-08-01T14:48:34+00:00",
+      "discovered_at": "2026-12-04T09:04:00.361877+00:00"
     },
     {
       "id": "Ivybridge Bookshop::9781399627177",
@@ -18120,18 +18108,6 @@
       "vip": false,
       "listed_at": "2026-07-28T11:20:08.943000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-wizard-by-chris-woakes-signed",
-      "title": "The Wizard by Chris Woakes (Signed)",
-      "author": "Chris Woakes",
-      "price": "\u00a325.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/the-wizard-by-chris-woakes-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/cbd1f853-c07f-4fd7-83c5-8079a96937b3/Untitled+design+-+2026-07-28T121459.843.jpg",
-      "vip": false,
-      "listed_at": "2026-07-28T11:16:39.431000+00:00",
-      "discovered_at": "2026-12-02T14:33:04.639206+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/my-rangers-by-graeme-souness-signed",
@@ -19116,18 +19092,6 @@
       "vip": false,
       "listed_at": "2026-07-09T11:35:07+00:00",
       "discovered_at": "2026-10-19T02:24:08.500074+00:00"
-    },
-    {
-      "id": "Goldsboro Books::the-midnight-hour-signed-lined-and-dated",
-      "title": "The Midnight Hour - Signed, Lined and Dated",
-      "author": "",
-      "price": "\u00a345.00",
-      "shop": "Goldsboro Books",
-      "url": "https://goldsborobooks.com/products/the-midnight-hour-signed-lined-and-dated",
-      "image": "https://cdn.shopify.com/s/files/1/0733/4900/5606/files/5d80e68c-74b4-4b70-847d-8de3bdf7b7e2.jpg?v=1783595134",
-      "vip": false,
-      "listed_at": "2026-07-09T11:05:30+00:00",
-      "discovered_at": "2026-10-18T15:33:34.246579+00:00"
     },
     {
       "id": "Cleeve Bookshop::9781918107050",
@@ -28356,6 +28320,18 @@
       "vip": false,
       "listed_at": "2026-02-24T18:09:19.811000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
+    },
+    {
+      "id": "Ivybridge Bookshop::9781399624046",
+      "title": "The Names - Signed First Edition - Florence Knapp (Paperback) 26-03-2026",
+      "author": "Florence Knapp",
+      "price": "\u00a310.99",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9781399624046",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781399624046.jpg?v=1771954216",
+      "vip": false,
+      "listed_at": "2026-02-24T17:30:13+00:00",
+      "discovered_at": "2026-12-04T09:04:00.361877+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/being-old-and-learning-to-love-it-signed-copy/",
