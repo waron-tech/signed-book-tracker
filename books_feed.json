@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T08:10:03.952651+00:00",
-  "total_available": 2662,
+  "last_updated": "2026-12-05T17:09:08.081524+00:00",
+  "total_available": 2660,
   "shop_status": {
     "Goldsboro Books": "10 items",
     "Rare Mags": "1 items",
@@ -8,24 +8,36 @@
     "Backstory London (Signed & Dedicated)": "50 items",
     "Backstory London (Exclusives)": "0 items",
     "British Library Shop": "267 items",
-    "Cleeve Bookshop": "120 items",
-    "Ivybridge Bookshop": "167 items",
-    "Perkology Books": "34 items",
+    "Cleeve Bookshop": "118 items",
+    "Ivybridge Bookshop": "168 items",
+    "Perkology Books": "33 items",
     "Bookstation (Ireland)": "5 items",
     "Biggles Stones": "2 items",
     "London Review Bookshop": "38 items",
-    "Little Apple Bookshop": "33 items",
+    "Little Apple Bookshop": "34 items",
     "Hewson Books": "46 items",
     "Station Books": "0 items",
     "Booka Bookshop": "282 items",
     "Coles Books": "ERROR: 403 Client Error: Forbidden for url: https://coles-books.co.uk/signed/books?product_list_order=created_at",
-    "West End Lane Books": "1027 items",
-    "Foyles": "91 items via feed (as of 2026-12-04T19:22:37.197725+00:00)",
+    "West End Lane Books": "1031 items",
+    "Foyles": "91 items via feed (as of 2026-12-05T15:23:54.477681+00:00)",
     "Hatchards": "103 items via feed (as of 2026-12-04T23:21:03.048301+00:00)",
-    "Waterstones": "136 items via feed (as of 2026-12-05T07:20:29.575905+00:00)",
+    "Waterstones": "131 items via feed (as of 2026-12-05T15:23:54.477681+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-05T07:20:29.575905+00:00)"
   },
   "books": [
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/lazar-by-nelio-biedermann-signed",
+      "title": "Lazar by Nelio Biedermann (Signed)",
+      "author": "Nelio Biedermann",
+      "price": "\u00a316.99",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/lazar-by-nelio-biedermann-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/77687388-d61b-4ac6-be4e-e057af579aea/Copy+of+Product+Template+-+Book+%2838%29.jpg",
+      "vip": false,
+      "listed_at": "2026-12-05T16:37:33.703000+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00"
+    },
     {
       "id": "Hatchards::https://www.hatchards.co.uk/book/castles-hatchards-signed-edition/dan-jones/2001797015930",
       "title": "Castles: Hatchards Signed Edition by Dan Jones",
@@ -76,32 +88,6 @@
       "vip": false,
       "listed_at": "2026-12-04T18:08:31.832000+00:00",
       "discovered_at": "2026-12-05T00:23:25.435051+00:00"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/rapid-and-fatal-volume-30/patricia-cornwell/9781398575516",
-      "title": "Rapid and Fatal Volume 30",
-      "author": "Patricia Cornwell",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/rapid-and-fatal-volume-30/patricia-cornwell/9781398575516",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3985/9781398575516.jpg",
-      "vip": false,
-      "listed_at": "2026-12-04T17:54:41.940142+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/high-energy-unpleasant/fern-brady/9781846018152",
-      "title": "High Energy Unpleasant",
-      "author": "Fern Brady",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/high-energy-unpleasant/fern-brady/9781846018152",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8460/9781846018152.jpg",
-      "vip": false,
-      "listed_at": "2026-12-04T17:54:41.940142+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "seen"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/momentum-master-your-mind-move-your-body-change-your-life-by-cassia-tierney-clarke-signed",
@@ -202,19 +188,6 @@
       "est": "seen"
     },
     {
-      "id": "Foyles::https://www.foyles.co.uk/book/the-shadows-of-kensington-gore/ross-montgomery/2928377387440",
-      "title": "The Shadows of Kensington Gore",
-      "author": "Ross Montgomery",
-      "price": "\u00a318.99",
-      "shop": "Foyles",
-      "url": "https://www.foyles.co.uk/book/the-shadows-of-kensington-gore/ross-montgomery/2928377387440",
-      "image": "https://cdn.foyles.co.uk/override/v1/large/2928/3773/2928377387440_3.jpg",
-      "vip": false,
-      "listed_at": "2026-12-03T16:52:06.165379+00:00",
-      "discovered_at": "2026-12-03T16:52:06.165379+00:00",
-      "est": "seen"
-    },
-    {
       "id": "Foyles::https://www.foyles.co.uk/book/the-neverland-thieves/katie-tsang/9781398568549",
       "title": "The Neverland Thieves",
       "author": "Katie Tsang",
@@ -222,6 +195,19 @@
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/the-neverland-thieves/katie-tsang/9781398568549",
       "image": "https://cdn.foyles.co.uk/override/v1/large/9781/3985/9781398568549_3.jpg",
+      "vip": false,
+      "listed_at": "2026-12-03T16:52:06.165379+00:00",
+      "discovered_at": "2026-12-03T16:52:06.165379+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Foyles::https://www.foyles.co.uk/book/the-shadows-of-kensington-gore/ross-montgomery/2928377387440",
+      "title": "The Shadows of Kensington Gore",
+      "author": "Ross Montgomery",
+      "price": "\u00a318.99",
+      "shop": "Foyles",
+      "url": "https://www.foyles.co.uk/book/the-shadows-of-kensington-gore/ross-montgomery/2928377387440",
+      "image": "https://cdn.foyles.co.uk/override/v1/large/2928/3773/2928377387440_3.jpg",
       "vip": false,
       "listed_at": "2026-12-03T16:52:06.165379+00:00",
       "discovered_at": "2026-12-03T16:52:06.165379+00:00",
@@ -254,19 +240,6 @@
       "est": "seen"
     },
     {
-      "id": "Foyles::https://www.foyles.co.uk/book/diary-of-a-wimpy-kid-21-fight-or-flight/jeff-kinney/9780241837924",
-      "title": "Diary of a Wimpy Kid 21: Fight Or Flight",
-      "author": "Jeff Kinney",
-      "price": "\u00a314.99",
-      "shop": "Foyles",
-      "url": "https://www.foyles.co.uk/book/diary-of-a-wimpy-kid-21-fight-or-flight/jeff-kinney/9780241837924",
-      "image": "",
-      "vip": false,
-      "listed_at": "2026-12-03T16:52:06.165379+00:00",
-      "discovered_at": "2026-12-03T16:52:06.165379+00:00",
-      "est": "seen"
-    },
-    {
       "id": "Foyles::https://www.foyles.co.uk/book/on-jokes-or-why-everything-you-know-about-comedy-is-wrong/jimmy-carr/9781529455342",
       "title": "On Jokes (or, why everything you know about comedy is wrong)",
       "author": "Jimmy Carr",
@@ -280,12 +253,12 @@
       "est": "seen"
     },
     {
-      "id": "Foyles::https://www.foyles.co.uk/book/the-castle/jon-ronson/2928377365059",
-      "title": "The Castle",
-      "author": "Jon Ronson",
-      "price": "\u00a320.00",
+      "id": "Foyles::https://www.foyles.co.uk/book/diary-of-a-wimpy-kid-21-fight-or-flight/jeff-kinney/9780241837924",
+      "title": "Diary of a Wimpy Kid 21: Fight Or Flight",
+      "author": "Jeff Kinney",
+      "price": "\u00a314.99",
       "shop": "Foyles",
-      "url": "https://www.foyles.co.uk/book/the-castle/jon-ronson/2928377365059",
+      "url": "https://www.foyles.co.uk/book/diary-of-a-wimpy-kid-21-fight-or-flight/jeff-kinney/9780241837924",
       "image": "",
       "vip": false,
       "listed_at": "2026-12-03T16:52:06.165379+00:00",
@@ -299,6 +272,19 @@
       "price": "\u00a325.00",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/the-law-of-the-sublime/robert-greene/9781806494101",
+      "image": "",
+      "vip": false,
+      "listed_at": "2026-12-03T16:52:06.165379+00:00",
+      "discovered_at": "2026-12-03T16:52:06.165379+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Foyles::https://www.foyles.co.uk/book/the-castle/jon-ronson/2928377365059",
+      "title": "The Castle",
+      "author": "Jon Ronson",
+      "price": "\u00a320.00",
+      "shop": "Foyles",
+      "url": "https://www.foyles.co.uk/book/the-castle/jon-ronson/2928377365059",
       "image": "",
       "vip": false,
       "listed_at": "2026-12-03T16:52:06.165379+00:00",
@@ -683,19 +669,6 @@
       "discovered_at": "2026-12-01T17:22:02.466040+00:00"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/ill-count-to-seven/holly-bourne/9781399769655",
-      "title": "I'll Count to Seven",
-      "author": "Holly Bourne",
-      "price": "\u00a316.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/ill-count-to-seven/holly-bourne/9781399769655",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3997/9781399769655.jpg",
-      "vip": false,
-      "listed_at": "2026-12-01T04:51:52.812625+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Coles Books::https://coles-books.co.uk/orpheus-by-m-r-carey-signed-edition",
       "title": "Orpheus by M. R. Carey - Signed Edition",
       "author": "M. R. Carey",
@@ -733,19 +706,6 @@
       "listed_at": "2026-12-01T01:11:47.614289+00:00",
       "discovered_at": "2026-12-01T01:11:47.614289+00:00",
       "est": "seen"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/paradox-inc/forrest-brazeal/2928377408275",
-      "title": "Paradox Inc.",
-      "author": "Forrest Brazeal",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/paradox-inc/forrest-brazeal/2928377408275",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377408275.jpg",
-      "vip": false,
-      "listed_at": "2026-12-01T00:30:56.436786+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "pos"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/moral-revolution-how-to-end-an-age-of-corruption-signed-copy/",
@@ -1081,13 +1041,26 @@
       "est": "seen"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/blue/rachel-schneider/9781399650854",
+      "title": "Blue",
+      "author": "Rachel Schneider",
+      "price": "\u00a325.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/blue/rachel-schneider/9781399650854",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3996/9781399650854.jpg",
+      "vip": false,
+      "listed_at": "2026-11-29T19:54:01.211295+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Waterstones::https://www.waterstones.com/book/only-children/ottessa-moshfegh/2928377417185",
       "title": "Only Children",
       "author": "Ottessa Moshfegh",
       "price": "\u00a318.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/only-children/ottessa-moshfegh/2928377417185",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377417185.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3774/2928377417185.jpg",
       "vip": true,
       "listed_at": "2026-11-29T12:36:42.488014+00:00",
       "discovered_at": "2026-11-29T12:36:42.488014+00:00",
@@ -1105,19 +1078,6 @@
       "listed_at": "2026-11-29T12:36:42.488014+00:00",
       "discovered_at": "2026-11-29T12:36:42.488014+00:00",
       "est": "seen"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/the-other-mother/claire-douglas/2928377414450",
-      "title": "The Other Mother",
-      "author": "Claire Douglas",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-other-mother/claire-douglas/2928377414450",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377414450.jpg",
-      "vip": false,
-      "listed_at": "2026-11-29T11:11:20.363852+00:00",
-      "discovered_at": "2026-12-03T16:52:06.165379+00:00",
-      "est": "pos"
     },
     {
       "id": "Coles Books::https://coles-books.co.uk/island-of-the-dead-by-peter-may-signed-edition",
@@ -1152,7 +1112,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-perfect-lie/lisa-jewell/2928377414511",
-      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3774/2928377414511.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377414511.jpg",
       "vip": false,
       "listed_at": "2026-11-28T05:30:34.562326+00:00",
       "discovered_at": "2026-12-03T16:52:06.165379+00:00",
@@ -1243,19 +1203,6 @@
       "discovered_at": "2026-11-27T19:05:55.630974+00:00"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/late-light/richard-powers/2928377414443",
-      "title": "Late Light",
-      "author": "Richard Powers",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/late-light/richard-powers/2928377414443",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377414443.jpg",
-      "vip": false,
-      "listed_at": "2026-11-27T13:53:05.295847+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/role-play-signed-independent-bookshop-exclusive-edition/",
       "title": "Role Play \u2013 Signed Independent Bookshop Exclusive Edition",
       "author": "Jessies Burton",
@@ -1316,16 +1263,16 @@
       "discovered_at": "2026-11-27T19:05:55.630974+00:00"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/song-of-the-cedars/robert-macfarlane/cosmo-sheldrake/2928377382155",
-      "title": "Song of the Cedars",
-      "author": "Robert Macfarlane, Cosmo Sheldrake",
-      "price": "\u00a314.99",
+      "id": "Waterstones::https://www.waterstones.com/book/starfall/jamie-cass/9781399772853",
+      "title": "Starfall",
+      "author": "Jamie Cass",
+      "price": "\u00a322.00",
       "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/song-of-the-cedars/robert-macfarlane/cosmo-sheldrake/2928377382155",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377382155.jpg",
+      "url": "https://www.waterstones.com/book/starfall/jamie-cass/9781399772853",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3997/9781399772853.jpg",
       "vip": false,
-      "listed_at": "2026-11-26T16:08:23.416652+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
+      "listed_at": "2026-11-26T17:42:06.707478+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
       "est": "pos"
     },
     {
@@ -1515,6 +1462,32 @@
       "discovered_at": "2026-11-24T12:56:30.021886+00:00"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/redwood/ben-macintyre/2928377374747",
+      "title": "Redwood",
+      "author": "Ben Macintyre",
+      "price": "\u00a325.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/redwood/ben-macintyre/2928377374747",
+      "image": "https://cdn.waterstones.com/override/v3/medium/2928/3773/2928377374747.jpg",
+      "vip": false,
+      "listed_at": "2026-11-24T01:23:47.470837+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/drive/christian-horner/2928377396831",
+      "title": "Drive",
+      "author": "Christian Horner",
+      "price": "\u00a325.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/drive/christian-horner/2928377396831",
+      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3773/2928377396831.jpg",
+      "vip": false,
+      "listed_at": "2026-11-23T20:26:59.837249+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/my-story-by-valentino-rossi-signed",
       "title": "My Story by Valentino Rossi (Signed)",
       "author": "Valentino Rossi",
@@ -1564,6 +1537,19 @@
       "discovered_at": "2026-11-24T02:34:45.283364+00:00"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/gutterwitch/esmie-jikiemi-pearson/9781037221378",
+      "title": "Gutterwitch",
+      "author": "Esmie Jikiemi Pearson",
+      "price": "\u00a320.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/gutterwitch/esmie-jikiemi-pearson/9781037221378",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0372/9781037221378.jpg",
+      "vip": false,
+      "listed_at": "2026-11-23T15:30:12.203661+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/and-a-partridge-in-a-pear-tree-by-fay-evans-and-jono-ganz-signed",
       "title": "...And a Partridge in a Pear Tree by Fay Evans and Jono Ganz (Signed)",
       "author": "Fay Evans and Jono Ganz",
@@ -1600,6 +1586,19 @@
       "discovered_at": "2026-11-23T15:32:27.251092+00:00"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/the-heretics/joe-abercrombie/9781399646994",
+      "title": "The Heretics",
+      "author": "Joe Abercrombie",
+      "price": "\u00a325.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/the-heretics/joe-abercrombie/9781399646994",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3996/9781399646994.jpg",
+      "vip": false,
+      "listed_at": "2026-11-23T10:33:24.570074+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/valentino-rossi-my-story-signed-copy/",
       "title": "Valentino Rossi: My Story \u2013 Signed Copy",
       "author": "",
@@ -1625,6 +1624,45 @@
       "est": "pos"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/yesteryear/caro-claire-burke/9780008866310",
+      "title": "Yesteryear",
+      "author": "Caro Claire Burke",
+      "price": "\u00a316.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/yesteryear/caro-claire-burke/9780008866310",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008866310.jpg",
+      "vip": false,
+      "listed_at": "2026-11-23T05:36:36.936486+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/modern-classic/emily-henry/2928377407346",
+      "title": "Modern Classic",
+      "author": "Emily Henry",
+      "price": "\u00a320.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/modern-classic/emily-henry/2928377407346",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377407346.jpg",
+      "vip": false,
+      "listed_at": "2026-11-23T00:39:49.302898+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/the-words-that-weave-the-dark/tessonja-odette/9781806178926",
+      "title": "The Words That Weave the Dark",
+      "author": "Tessonja Odette",
+      "price": "\u00a320.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/the-words-that-weave-the-dark/tessonja-odette/9781806178926",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8061/9781806178926.jpg",
+      "vip": false,
+      "listed_at": "2026-11-22T19:43:01.669310+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/roland-orzabal-welcome-to-your-life-signed-copy-hardback-1",
       "title": "Roland Orzabal - Welcome To Your Life (SIGNED COPY) (HARDBACK)",
       "author": "Roland Orzabal",
@@ -1638,6 +1676,45 @@
       "est": "pos"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/timeless/a-f-steadman/9781398537422",
+      "title": "TimeLess",
+      "author": "A F Steadman",
+      "price": "\u00a322.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/timeless/a-f-steadman/9781398537422",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3985/9781398537422.jpg",
+      "vip": false,
+      "listed_at": "2026-11-22T14:46:14.035722+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/journey-across-japan/chris-broad/2928377380410",
+      "title": "Journey Across Japan",
+      "author": "Chris Broad",
+      "price": "\u00a322.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/journey-across-japan/chris-broad/2928377380410",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377380410.jpg",
+      "vip": false,
+      "listed_at": "2026-11-22T09:49:26.402135+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/the-last-testimony/veronica-roth/9780008863234",
+      "title": "The Last Testimony",
+      "author": "Veronica Roth",
+      "price": "\u00a318.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/the-last-testimony/veronica-roth/9780008863234",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008863234.jpg",
+      "vip": false,
+      "listed_at": "2026-11-22T04:52:38.768547+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/clint-boon-the-manchester-chronicles-signed-copy-hardback",
       "title": "Clint Boon - The Manchester Chronicles (SIGNED COPY) (HARDBACK)",
       "author": "Clint Boon",
@@ -1648,6 +1725,19 @@
       "vip": false,
       "listed_at": "2026-11-21T22:55:34.232434+00:00",
       "discovered_at": "2026-11-25T15:32:29.617049+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/cardinal-rule/liz-tomforde/9781399764025",
+      "title": "Cardinal Rule",
+      "author": "Liz Tomforde",
+      "price": "\u00a39.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/cardinal-rule/liz-tomforde/9781399764025",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3997/9781399764025.jpg",
+      "vip": false,
+      "listed_at": "2026-11-21T18:59:03.501371+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
       "est": "pos"
     },
     {
@@ -1943,7 +2033,7 @@
       "price": "\u00a322.00",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/kill-shot/jo-nesbo/2928377374730",
-      "image": "",
+      "image": "https://cdn.foyles.co.uk/override/v3/large/2928/3773/2928377374730_3.jpg",
       "vip": false,
       "listed_at": "2026-11-20T18:01:19.072981+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -2144,7 +2234,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/necromantica/ava-reid/2928377401689",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377401689.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3774/2928377401689.jpg",
       "vip": false,
       "listed_at": "2026-11-20T09:36:28.631454+00:00",
       "discovered_at": "2026-12-01T17:22:02.466040+00:00",
@@ -2278,6 +2368,19 @@
       "vip": false,
       "listed_at": "2026-11-20T00:56:30.021886+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/caitlin-moran-how-to-be-hopeful-signed-copy-hardback",
+      "title": "Caitlin Moran - How To Be Hopeful (SIGNED COPY) (HARDBACK)",
+      "author": "Caitlin Moran",
+      "price": "\u00a322.00",
+      "shop": "Little Apple Bookshop",
+      "url": "https://www.littleapplebookshop.co.uk/product-page/caitlin-moran-how-to-be-hopeful-signed-copy-hardback",
+      "image": "https://static.wixstatic.com/media/01f334_2a5039a3f7eb4bea957b2dcc612bde0d~mv2.jpg",
+      "vip": false,
+      "listed_at": "2026-11-20T00:12:39.846230+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
       "est": "pos"
     },
     {
@@ -2485,19 +2588,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/the-return-trip-is-shorter/anne-tyler/2928377411343",
-      "title": "The Return Trip is Shorter",
-      "author": "Anne Tyler",
-      "price": "\u00a314.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-return-trip-is-shorter/anne-tyler/2928377411343",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377411343.jpg",
-      "vip": false,
-      "listed_at": "2026-11-19T08:57:47.027234+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Foyles::https://www.foyles.co.uk/book/stormside/alex-aster/9781037213144",
       "title": "Stormside",
       "author": "Alex Aster",
@@ -2608,7 +2698,7 @@
       "price": "\u00a320.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/skulduggery-pleasant-20th-anniversary-edition/derek-landy/9780008878535",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008878535.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9780/0088/9780008878535.jpg",
       "vip": false,
       "listed_at": "2026-11-18T22:34:02.428303+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -3061,7 +3151,7 @@
       "price": "\u00a320.00",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/high-energy-unpleasant/fern-brady/9781846018152",
-      "image": "https://cdn.foyles.co.uk/override/v2/large/9781/8460/9781846018152_3.jpg",
+      "image": "",
       "vip": false,
       "listed_at": "2026-11-17T18:35:17.522963+00:00",
       "discovered_at": "2026-12-05T00:23:25.435051+00:00",
@@ -3689,7 +3779,7 @@
       "price": "\u00a318.99",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/worship/alice-winn/2928377396046",
-      "image": "",
+      "image": "https://cdn.foyles.co.uk/override/v1/large/2928/3773/2928377396046_3.jpg",
       "vip": false,
       "listed_at": "2026-11-16T09:57:48.854003+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -3932,7 +4022,7 @@
       "price": "\u00a320.00",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/serious-music/percival-everett/2928377392697",
-      "image": "",
+      "image": "https://cdn.foyles.co.uk/override/v1/large/2928/3773/2928377392697_3.jpg",
       "vip": false,
       "listed_at": "2026-11-15T10:18:50.167871+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -4201,7 +4291,7 @@
       "price": "\u00a314.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-neverland-thieves/katie-tsang/kevin-tsang/9781398568549",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3985/9781398568549.jpg",
+      "image": "https://cdn.waterstones.com/override/v3/medium/9781/3985/9781398568549.jpg",
       "vip": false,
       "listed_at": "2026-11-14T04:12:51.840068+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -4903,6 +4993,19 @@
       "est": "pos"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/the-sixth-faction/veronica-roth/9780008848859",
+      "title": "The Sixth Faction",
+      "author": "Veronica Roth",
+      "price": "\u00a318.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/the-sixth-faction/veronica-roth/9780008848859",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008848859.jpg",
+      "vip": false,
+      "listed_at": "2026-11-12T07:26:32.356333+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Hatchards::https://www.hatchards.co.uk/book/serious-music/percival-everett/2928377392697",
       "title": "Serious Music by Percival Everett",
       "author": "Percival Everett",
@@ -5481,7 +5584,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/taipei-story/rebecca-f-kuang/9780008841928",
-      "image": "https://cdn.waterstones.com/override/v2/medium/9780/0088/9780008841928.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008841928.jpg",
       "vip": false,
       "listed_at": "2026-11-10T10:07:05.316004+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -5790,7 +5893,7 @@
       "price": "\u00a320.00",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/michael-palin-in-the-philippines/michael-palin/2928377382605",
-      "image": "https://cdn.foyles.co.uk/override/v2/large/2928/3773/2928377382605_3.jpg",
+      "image": "",
       "vip": false,
       "listed_at": "2026-11-09T02:57:22.576631+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -6074,7 +6177,7 @@
       "price": "\u00a322.00",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/the-dying-light/ann-cleeves/2928377394448",
-      "image": "https://cdn.foyles.co.uk/override/v1/large/2928/3773/2928377394448_3.jpg",
+      "image": "",
       "vip": false,
       "listed_at": "2026-11-07T23:35:57.083403+00:00",
       "discovered_at": "2026-12-05T00:23:25.435051+00:00",
@@ -6334,7 +6437,7 @@
       "price": "\u00a320.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/london-station/david-mccloskey/9781800757486",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8007/9781800757486.jpg",
+      "image": "https://cdn.waterstones.com/override/v3/medium/9781/8007/9781800757486.jpg",
       "vip": false,
       "listed_at": "2026-11-07T02:25:03.390870+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -6471,19 +6574,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/owning-it/andy-carroll/2928377397890",
-      "title": "Owning It",
-      "author": "Andy Carroll",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/owning-it/andy-carroll/2928377397890",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377397890.jpg",
-      "vip": false,
-      "listed_at": "2026-11-06T17:45:02.074370+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/before-i-knew-i-loved-you-signed/",
       "title": "Before I Knew I Loved You *SIGNED*",
       "author": "Toshikazu Kawaguchi",
@@ -6594,19 +6684,6 @@
       "vip": false,
       "listed_at": "2026-11-06T13:24:11+00:00",
       "discovered_at": "2026-11-06T13:49:14.845306+00:00"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/rowley-jefferson-s-awesome-friendly-spooky-stories-2/jeff-kinney/9780241824788",
-      "title": "Rowley Jefferson\u2019s Awesome Friendly Spooky Stories 2",
-      "author": "Jeff Kinney",
-      "price": "\u00a314.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/rowley-jefferson-s-awesome-friendly-spooky-stories-2/jeff-kinney/9780241824788",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9780/2418/9780241824788.jpg",
-      "vip": false,
-      "listed_at": "2026-11-06T13:24:05.698531+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "pos"
     },
     {
       "id": "British Library Shop::minihorror-signed-edition",
@@ -6734,19 +6811,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/vigilauntie/meera-syal/9781399645713",
-      "title": "Vigilauntie",
-      "author": "Meera Syal",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/vigilauntie/meera-syal/9781399645713",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3996/9781399645713.jpg",
-      "vip": false,
-      "listed_at": "2026-11-06T09:03:09.322692+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/dissection-of-a-murder-signed-indie-edition/",
       "title": "Dissection of a Murder *SIGNED INDIE EDITION*",
       "author": "Jo Murray",
@@ -6812,19 +6876,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/nights-out-in-the-kitchen/jay-rayner/2928377381547",
-      "title": "Nights Out in the Kitchen",
-      "author": "Jay Rayner",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/nights-out-in-the-kitchen/jay-rayner/2928377381547",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377381547.jpg",
-      "vip": false,
-      "listed_at": "2026-11-06T04:42:12.946853+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Hewson Books::https://www.hewsonbooks.co.uk/product-page/emily-wilde-s-history-of-dark-faerie-by-heather-fawcett",
       "title": "Emily Wilde's History of Dark Faerie ***signed*** by Heather Fawcett",
       "author": "Heather Fawcett",
@@ -6874,19 +6925,6 @@
       "vip": false,
       "listed_at": "2026-11-06T00:56:30.021886+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/kitchening/jeremy-lee/9780008846039",
-      "title": "Kitchening",
-      "author": "Jeremy Lee",
-      "price": "\u00a330.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/kitchening/jeremy-lee/9780008846039",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008846039.jpg",
-      "vip": false,
-      "listed_at": "2026-11-06T00:21:16.571014+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
       "est": "pos"
     },
     {
@@ -6963,19 +7001,6 @@
       "vip": false,
       "listed_at": "2026-11-05T20:52:12.879029+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/survival-show/juno-dawson/9781398561908",
-      "title": "Survival Show",
-      "author": "Juno Dawson",
-      "price": "\u00a316.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/survival-show/juno-dawson/9781398561908",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3985/9781398561908.jpg",
-      "vip": false,
-      "listed_at": "2026-11-05T20:00:20.195176+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
       "est": "pos"
     },
     {
@@ -7076,19 +7101,6 @@
       "vip": false,
       "listed_at": "2026-11-05T15:45:54.727768+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/the-fall-of-the-west/owen-jones/2928377379926",
-      "title": "The Fall of the West",
-      "author": "Owen Jones",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-fall-of-the-west/owen-jones/2928377379926",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377379926.jpg",
-      "vip": false,
-      "listed_at": "2026-11-05T15:39:23.819337+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
       "est": "pos"
     },
     {
@@ -7194,19 +7206,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/under-story/chloe-benjamin/9781035448029",
-      "title": "Under Story",
-      "author": "Chloe Benjamin",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/under-story/chloe-benjamin/9781035448029",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0354/9781035448029.jpg",
-      "vip": false,
-      "listed_at": "2026-11-05T11:18:27.443498+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/the-sword-of-rome-signed-copy/",
       "title": "The Sword of Rome \u2013 Signed Copy",
       "author": "",
@@ -7279,19 +7278,6 @@
       "vip": false,
       "listed_at": "2026-11-05T07:30:40.599886+00:00",
       "discovered_at": "2026-12-05T00:23:25.435051+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/ply/hernan-diaz/2928377379711",
-      "title": "Ply",
-      "author": "Hernan Diaz",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/ply/hernan-diaz/2928377379711",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377379711.jpg",
-      "vip": false,
-      "listed_at": "2026-11-05T06:57:31.067659+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
       "est": "pos"
     },
     {
@@ -7372,19 +7358,6 @@
       "discovered_at": "2026-11-05T03:29:09.026515+00:00"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/a-planet-called-happy/riley-august/2928377355562",
-      "title": "A Planet Called Happy",
-      "author": "Riley August",
-      "price": "\u00a318.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/a-planet-called-happy/riley-august/2928377355562",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377355562.jpg",
-      "vip": false,
-      "listed_at": "2026-11-05T02:36:34.691820+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Hatchards::https://www.hatchards.co.uk/book/how-to-art/kate-bryan/2928377330002",
       "title": "How To Art",
       "author": "Kate Bryan",
@@ -7417,23 +7390,10 @@
       "price": "\u00a320.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/on-the-equality-of-all-things/carlo-rovelli/simon-carnell/2928377384524",
-      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3773/2928377384524.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377384524.jpg",
       "vip": false,
       "listed_at": "2026-11-04T22:26:20.396218+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/the-corrections/jonathan-franzen/9780008858797",
-      "title": "The Corrections",
-      "author": "Jonathan Franzen",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-corrections/jonathan-franzen/9780008858797",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008858797.jpg",
-      "vip": true,
-      "listed_at": "2026-11-04T22:15:38.315981+00:00",
-      "discovered_at": "2026-12-04T17:54:41.940142+00:00",
       "est": "pos"
     },
     {
@@ -7749,7 +7709,7 @@
       "price": "\u00a320.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/sophie-standing-there/meg-mason/9781037205514",
-      "image": "https://cdn.waterstones.com/override/v2/medium/9781/0372/9781037205514.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0372/9781037205514.jpg",
       "vip": false,
       "listed_at": "2026-11-03T22:10:56.332046+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -7964,7 +7924,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/firstborn-daughter/katherine-ryan/9781806176403",
-      "image": "https://cdn.waterstones.com/override/v2/medium/9781/8061/9781806176403.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8061/9781806176403.jpg",
       "vip": false,
       "listed_at": "2026-11-03T08:19:16.866806+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -8054,7 +8014,7 @@
       "price": "\u00a314.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-ravens-gift/kiran-millwood-hargrave/tom-de-freston/9781510114838",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/5101/9781510114838.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9781/5101/9781510114838.jpg",
       "vip": false,
       "listed_at": "2026-11-03T01:23:27.134185+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -8492,7 +8452,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-hollow/michael-connelly/9781398731202",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3987/9781398731202.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9781/3987/9781398731202.jpg",
       "vip": false,
       "listed_at": "2026-11-01T11:16:23.604774+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -9030,7 +8990,7 @@
       "price": "\u00a314.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/zeno-and-the-dragon-riders/a-f-steadman/9781398574045",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3985/9781398574045.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9781/3985/9781398574045.jpg",
       "vip": false,
       "listed_at": "2026-10-30T17:41:25.209052+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -9354,7 +9314,7 @@
       "price": "\u00a325.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/31-inventions-that-built-our-world/jonn-elledge/9781035448036",
-      "image": "https://cdn.waterstones.com/override/v6/medium/9781/0354/9781035448036.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0354/9781035448036.jpg",
       "vip": false,
       "listed_at": "2026-10-29T13:58:06.278570+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -9467,7 +9427,7 @@
       "price": "\u00a318.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/grenade/coco-mellors/9780008870188",
-      "image": "https://cdn.waterstones.com/override/v2/medium/9780/0088/9780008870188.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008870188.jpg",
       "vip": false,
       "listed_at": "2026-10-29T07:02:16.545950+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -10263,7 +10223,7 @@
       "price": "\u00a325.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-fire/kristin-hannah/2928377405991",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377405991.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3774/2928377405991.jpg",
       "vip": false,
       "listed_at": "2026-10-26T16:39:48.952367+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -10337,7 +10297,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/big-little-truths/liane-moriarty/2928377379704",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377379704.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3773/2928377379704.jpg",
       "vip": false,
       "listed_at": "2026-10-26T13:11:54.086057+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
@@ -11850,18 +11810,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/LifeOutofOrder_9781787336766.png?v=1790851343",
       "vip": false,
       "listed_at": "2026-10-13T10:49:49+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
-      "id": "Perkology Books::the-place-of-tides",
-      "title": "The Place of Tides",
-      "author": "James Rebanks",
-      "price": "\u00a39.70",
-      "shop": "Perkology Books",
-      "url": "https://www.perkology.co.uk/products/the-place-of-tides",
-      "image": "https://cdn.shopify.com/s/files/1/0551/2278/8426/files/file_ee456aa7-4673-45bc-bea6-756c5211fe28.jpg?v=1791798898",
-      "vip": false,
-      "listed_at": "2026-10-13T08:34:18+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
@@ -13961,7 +13909,7 @@
       "price": "\u00a316.99",
       "shop": "Little Apple Bookshop",
       "url": "https://www.littleapplebookshop.co.uk/product-page/brian-bilston-how-to-lay-an-egg-with-a-horse-inside-signed-copy-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_57aa26cc3bc64730a761cd51c756612d~mv2.jpg",
+      "image": "https://static.wixstatic.com/media/01f334_a6553ff4baa84dbea22a79ba8ba380d0~mv2.jpg",
       "vip": false,
       "listed_at": "2026-09-23T05:33:07.923767+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00",
@@ -14062,6 +14010,18 @@
       "vip": false,
       "listed_at": "2026-09-22T15:05:43+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-worst-thing-that-could-possibly-happen-by-guy-bass-and-david-roberts-signed",
+      "title": "The Worst Thing That Could Possibly Happen by Guy Bass and David Roberts (Signed)",
+      "author": "Guy Bass and David Roberts",
+      "price": "\u00a316.99",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/the-worst-thing-that-could-possibly-happen-by-guy-bass-and-david-roberts-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/21cee43f-23b4-4583-9832-4c7ef39aaa04/We+are+hiring%21+%2831%29.jpg",
+      "vip": false,
+      "listed_at": "2026-09-22T13:44:51.493000+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00"
     },
     {
       "id": "British Library Shop::cold-sunset-signed-edition",
@@ -15398,6 +15358,18 @@
       "vip": false,
       "listed_at": "2026-09-08T12:12:25.555000+00:00",
       "discovered_at": "2026-10-18T15:33:34.246579+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/how-to-begin-by-edmund-de-waal-signed",
+      "title": "How to Begin by Edmund de Waal (Signed)",
+      "author": "Edmund de Waal",
+      "price": "\u00a318.99",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/how-to-begin-by-edmund-de-waal-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/8ce320a0-bb6f-4562-a769-9a3297f77c8a/Website+Listing+Template+-+Book+-+2026-09-08T130447.615.jpg",
+      "vip": false,
+      "listed_at": "2026-09-08T12:09:23.903000+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-taper-man-by-nick-harkaway-signed",
@@ -16837,18 +16809,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780349022673.jpg?v=1786451458",
       "vip": false,
       "listed_at": "2026-08-11T12:30:51+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
-      "id": "Cleeve Bookshop::9781399826112",
-      "title": "Black Bag : LONGLISTED FOR THE BOOKER PRIZE 2026 - Signed Hardback Edition",
-      "author": "",
-      "price": "\u00a314.99",
-      "shop": "Cleeve Bookshop",
-      "url": "https://thecleevebookshop.co.uk/products/9781399826112",
-      "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/black-bag-longlisted-for-the-booker-prize-2026-signed-hardback-edition-9923690.jpg?v=1787101911",
-      "vip": false,
-      "listed_at": "2026-08-11T12:16:05+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
@@ -18484,6 +18444,18 @@
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
+      "id": "Ivybridge Bookshop::9780008745035",
+      "title": "Royal Witch - Independent Edition with sprayed edge - Philippa Gregory (Hardback) 20-10-2026",
+      "author": "Philippa Gregory",
+      "price": "\u00a325.00",
+      "shop": "Ivybridge Bookshop",
+      "url": "https://www.ivybridgebookshop.com/products/9780008745035",
+      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780008858872.jpg?v=1784900534",
+      "vip": false,
+      "listed_at": "2026-07-24T13:30:46+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00"
+    },
+    {
       "id": "Ivybridge Bookshop::9781806173341",
       "title": "First Born Daughter - Signed First Edition - Katherine Ryan (Hardback) 22-10-2026",
       "author": "Katherine Ryan",
@@ -19934,6 +19906,18 @@
       "vip": false,
       "listed_at": "2026-06-26T16:12:43.485000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/project-hail-mary-by-andy-weir-signed",
+      "title": "Project Hail Mary by Andy Weir (Signed)",
+      "author": "Andy Weir",
+      "price": "\u00a329.99",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/project-hail-mary-by-andy-weir-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/bc5a24b7-540a-4d2d-8653-aa7ec966c8bb/Copy+of+Product+Template+-+Square+Promotional+Image+-+Updated+%2865%29.jpg",
+      "vip": false,
+      "listed_at": "2026-06-26T12:47:30.851000+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/all-the-wrong-moves-anthony-scaramuccihow-three-catastrophic-decisions-and-years-of-shtshow-politics-led-to-trump-and-how-we-find-a-way-out-signed-copy/",
@@ -23548,6 +23532,18 @@
       "discovered_at": "2026-10-19T02:24:08.500074+00:00"
     },
     {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/fz8l54qquw8fv81zuusulqx23i8qao",
+      "title": "The State of This! A Thicky Thicky Dumb Dumb's Guide to British Politics by Cody Dahler",
+      "author": "Cody Dahler",
+      "price": "\u00a316.99",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/fz8l54qquw8fv81zuusulqx23i8qao",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/204a2d5a-3094-411b-9291-9a18c07ffc71/Website+Listing+Template+-+Book+%2827%29.jpg",
+      "vip": false,
+      "listed_at": "2026-05-15T16:11:48.184000+00:00",
+      "discovered_at": "2026-12-05T17:09:08.081524+00:00"
+    },
+    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/taipei-story-by-rebecca-f-kuang-signed",
       "title": "Taipei Story by Rebecca F Kuang (Signed)",
       "author": "Rebecca F Kuang",
@@ -26596,18 +26592,6 @@
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/people-in-love-by-claire-daverley-signed",
-      "title": "People in Love by Claire Daverley (Signed)",
-      "author": "Claire Daverley",
-      "price": "\u00a316.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/people-in-love-by-claire-daverley-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/5543a580-63f9-4f53-b95e-a84df6ed931e/Website+Listing+Template+-+Book+-+2026-03-20T125907.794.jpg",
-      "vip": false,
-      "listed_at": "2026-03-20T13:02:05.937000+00:00",
-      "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/experts-in-a-dying-field-by-patrick-freyne-signed",
       "title": "Experts in a Dying Field by Patrick Freyne (Signed)",
       "author": "Patrick Freyne",
@@ -27578,18 +27562,6 @@
       "vip": false,
       "listed_at": "2026-03-06T12:36:58+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
-      "id": "Cleeve Bookshop::red-dwarf-titan",
-      "title": "Red Dwarf: Titan - Signed First Edition",
-      "author": "",
-      "price": "\u00a323.00",
-      "shop": "Cleeve Bookshop",
-      "url": "https://thecleevebookshop.co.uk/products/red-dwarf-titan",
-      "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/red-dwarf-titan-signed-first-edition-9660937.jpg?v=1787534855",
-      "vip": false,
-      "listed_at": "2026-03-06T11:18:32+00:00",
-      "discovered_at": "2026-11-28T17:48:17.297218+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/brawler-signed-copy/",
