@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T00:23:25.435051+00:00",
-  "total_available": 2676,
+  "last_updated": "2026-12-05T08:10:03.952651+00:00",
+  "total_available": 2662,
   "shop_status": {
     "Goldsboro Books": "10 items",
     "Rare Mags": "1 items",
@@ -9,7 +9,7 @@
     "Backstory London (Exclusives)": "0 items",
     "British Library Shop": "267 items",
     "Cleeve Bookshop": "120 items",
-    "Ivybridge Bookshop": "168 items",
+    "Ivybridge Bookshop": "167 items",
     "Perkology Books": "34 items",
     "Bookstation (Ireland)": "5 items",
     "Biggles Stones": "2 items",
@@ -22,8 +22,8 @@
     "West End Lane Books": "1027 items",
     "Foyles": "91 items via feed (as of 2026-12-04T19:22:37.197725+00:00)",
     "Hatchards": "103 items via feed (as of 2026-12-04T23:21:03.048301+00:00)",
-    "Waterstones": "149 items via feed (as of 2026-12-04T15:23:52.206783+00:00)",
-    "Linghams": "224 items via feed (as of 2026-12-04T03:20:08.963302+00:00)"
+    "Waterstones": "136 items via feed (as of 2026-12-05T07:20:29.575905+00:00)",
+    "Linghams": "224 items via feed (as of 2026-12-05T07:20:29.575905+00:00)"
   },
   "books": [
     {
@@ -1963,19 +1963,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/blue/rachel-schneider/9781399650854",
-      "title": "Blue",
-      "author": "Rachel Schneider",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/blue/rachel-schneider/9781399650854",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3996/9781399650854.jpg",
-      "vip": false,
-      "listed_at": "2026-11-20T16:09:00.824025+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Waterstones::https://www.waterstones.com/book/the-blood-plagues/anavrin-jay/9781399648837",
       "title": "The Blood Plagues",
       "author": "Anavrin Jay",
@@ -2460,19 +2447,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/redwood/ben-macintyre/2928377374747",
-      "title": "Redwood",
-      "author": "Ben Macintyre",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/redwood/ben-macintyre/2928377374747",
-      "image": "https://cdn.waterstones.com/override/v3/medium/2928/3773/2928377374747.jpg",
-      "vip": false,
-      "listed_at": "2026-11-19T14:07:09.232957+00:00",
-      "discovered_at": "2026-12-01T17:22:02.466040+00:00",
-      "est": "pos"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-unordinary-book-of-ideas-everywhen-projects-for-rainy-days-by-half-asleep-chris-signed",
       "title": "The Unordinary Book of Ideas : Everywhen Projects For Rainy Days by Half-Asleep Chris (Signed)",
       "author": "Half-Asleep Chris",
@@ -2947,19 +2921,6 @@
       "image": "https://cdn.foyles.co.uk/override/v2/large/9780/0088/9780008858681_3.jpg",
       "vip": false,
       "listed_at": "2026-11-17T23:48:10.751813+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/starfall/jamie-cass/9781399772853",
-      "title": "Starfall",
-      "author": "Jamie Cass",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/starfall/jamie-cass/9781399772853",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3997/9781399772853.jpg",
-      "vip": false,
-      "listed_at": "2026-11-17T22:18:38.364132+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
       "est": "pos"
     },
@@ -3824,19 +3785,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/drive/christian-horner/2928377396831",
-      "title": "Drive",
-      "author": "Christian Horner",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/drive/christian-horner/2928377396831",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377396831.jpg",
-      "vip": false,
-      "listed_at": "2026-11-16T01:15:45.102100+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Hatchards::https://www.hatchards.co.uk/book/the-earth-transformed-illustrated-edition/peter-frankopan/9781037212970",
       "title": "The Earth Transformed - Illustrated Edition",
       "author": "Peter Frankopan",
@@ -3901,19 +3849,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/yesteryear/caro-claire-burke/9780008866310",
-      "title": "Yesteryear",
-      "author": "Caro Claire Burke",
-      "price": "\u00a316.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/yesteryear/caro-claire-burke/9780008866310",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008866310.jpg",
-      "vip": false,
-      "listed_at": "2026-11-15T18:19:55.369480+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/ottolenghi-simple-too-signed-including-jar-of-harissa/",
       "title": "Ottolenghi Simple Too *SIGNED INCLUDING JAR OF HARISSA*",
       "author": "Yotam Ottolenghi",
@@ -3936,19 +3871,6 @@
       "image": "https://linghams.co.uk/wp-content/uploads/9781399629140-350x525.jpg.webp",
       "vip": false,
       "listed_at": "2026-11-15T15:11:30.021886+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/journey-across-japan/chris-broad/2928377380410",
-      "title": "Journey Across Japan",
-      "author": "Chris Broad",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/journey-across-japan/chris-broad/2928377380410",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377380410.jpg",
-      "vip": false,
-      "listed_at": "2026-11-15T14:52:00.503169+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
       "est": "pos"
     },
@@ -4312,19 +4234,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/the-words-that-weave-the-dark/tessonja-odette/9781806178926",
-      "title": "The Words That Weave the Dark",
-      "author": "Tessonja Odette",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-words-that-weave-the-dark/tessonja-odette/9781806178926",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8061/9781806178926.jpg",
-      "vip": false,
-      "listed_at": "2026-11-13T21:17:02.107447+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Foyles::https://www.foyles.co.uk/book/one-helluva-ride/michael-douglas/9781035451159",
       "title": "One Helluva Ride",
       "author": "Michael Douglas",
@@ -4490,19 +4399,6 @@
       "image": "https://linghams.co.uk/wp-content/uploads/9781529526271-199x300.jpg.webp",
       "vip": false,
       "listed_at": "2026-11-13T05:20:04.307600+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/the-heretics/joe-abercrombie/9781399646994",
-      "title": "The Heretics",
-      "author": "Joe Abercrombie",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-heretics/joe-abercrombie/9781399646994",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3996/9781399646994.jpg",
-      "vip": false,
-      "listed_at": "2026-11-13T03:57:27.775897+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
       "est": "pos"
     },
@@ -5263,19 +5159,6 @@
       "discovered_at": "2026-11-11T10:38:55.159298+00:00"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/the-last-testimony/veronica-roth/9780008863234",
-      "title": "The Last Testimony",
-      "author": "Veronica Roth",
-      "price": "\u00a318.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-last-testimony/veronica-roth/9780008863234",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008863234.jpg",
-      "vip": false,
-      "listed_at": "2026-11-11T10:22:29.380175+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/the-wizard-of-prog-signed-pre-order/",
       "title": "The Wizard of Prog *SIGNED* (pre-order)",
       "author": "Rick Wakeman",
@@ -5328,19 +5211,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/timeless/a-f-steadman/9781398537422",
-      "title": "TimeLess",
-      "author": "A F Steadman",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/timeless/a-f-steadman/9781398537422",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3985/9781398537422.jpg",
-      "vip": false,
-      "listed_at": "2026-11-11T06:54:34.513865+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/galinda-signed-book-gregory-maguire-pre-order-for-29th-september/",
       "title": "Galinda signed book Gregory Maguire pre order for 29th September",
       "author": "",
@@ -5350,19 +5220,6 @@
       "image": "https://linghams.co.uk/wp-content/uploads/galinda-195x300.png.webp",
       "vip": false,
       "listed_at": "2026-11-11T04:09:21.450457+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/gutterwitch/esmie-jikiemi-pearson/9781037221378",
-      "title": "Gutterwitch",
-      "author": "Esmie Jikiemi Pearson",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/gutterwitch/esmie-jikiemi-pearson/9781037221378",
-      "image": "https://cdn.waterstones.com/override/v2/medium/9781/0372/9781037221378.jpg",
-      "vip": false,
-      "listed_at": "2026-11-11T03:26:39.647554+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
       "est": "pos"
     },
@@ -5580,19 +5437,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/modern-classic/emily-henry/2928377407346",
-      "title": "Modern Classic",
-      "author": "Emily Henry",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/modern-classic/emily-henry/2928377407346",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377407346.jpg",
-      "vip": false,
-      "listed_at": "2026-11-10T13:35:00.182314+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Hatchards::https://www.hatchards.co.uk/book/adam-and-eve/jeffrey-archer/9780008853099",
       "title": "Adam and Eve",
       "author": "Jeffrey Archer",
@@ -5692,19 +5536,6 @@
       "image": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
       "vip": false,
       "listed_at": "2026-11-10T05:00:47.164743+00:00",
-      "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/cardinal-rule/liz-tomforde/9781399764025",
-      "title": "Cardinal Rule",
-      "author": "Liz Tomforde",
-      "price": "\u00a39.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/cardinal-rule/liz-tomforde/9781399764025",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3997/9781399764025.jpg",
-      "vip": false,
-      "listed_at": "2026-11-10T03:11:15.583383+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
       "est": "pos"
     },
@@ -21171,18 +21002,6 @@
       "vip": false,
       "listed_at": "2026-06-11T15:16:54+00:00",
       "discovered_at": "2026-10-19T02:24:08.500074+00:00"
-    },
-    {
-      "id": "Ivybridge Bookshop::9780008694821",
-      "title": "Murder at the Grand Alpine Hotel - Signed Independent Edition with sprayed edge - Lucy Foley; Agatha Christie (Hardback) 22-09-2026",
-      "author": "",
-      "price": "\u00a322.00",
-      "shop": "Ivybridge Bookshop",
-      "url": "https://www.ivybridgebookshop.com/products/9780008694821",
-      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9780008842093.png?v=1781181684",
-      "vip": false,
-      "listed_at": "2026-06-11T12:37:09+00:00",
-      "discovered_at": "2026-10-30T17:47:49.402219+00:00"
     },
     {
       "id": "Backstory London (Signed & Dedicated)::pre-order-now-timeless-by-a-f-steadman-signed-indie-edition-publishes-march-2027",
