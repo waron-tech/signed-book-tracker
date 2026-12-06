@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T23:13:03.962085+00:00",
-  "total_available": 2660,
+  "last_updated": "2026-12-06T03:56:24.071331+00:00",
+  "total_available": 2657,
   "shop_status": {
     "Goldsboro Books": "10 items",
     "Rare Mags": "1 items",
@@ -14,15 +14,15 @@
     "Bookstation (Ireland)": "5 items",
     "Biggles Stones": "2 items",
     "London Review Bookshop": "37 items",
-    "Little Apple Bookshop": "34 items",
+    "Little Apple Bookshop": "33 items",
     "Hewson Books": "46 items",
     "Station Books": "0 items",
     "Booka Bookshop": "282 items",
     "Coles Books": "ERROR: 403 Client Error: Forbidden for url: https://coles-books.co.uk/signed/books?product_list_order=created_at",
     "West End Lane Books": "1031 items",
     "Foyles": "91 items via feed (as of 2026-12-05T15:23:54.477681+00:00)",
-    "Hatchards": "103 items via feed (as of 2026-12-04T23:21:03.048301+00:00)",
-    "Waterstones": "132 items via feed (as of 2026-12-05T19:20:47.827654+00:00)",
+    "Hatchards": "102 items via feed (as of 2026-12-05T23:21:50.839593+00:00)",
+    "Waterstones": "131 items via feed (as of 2026-12-05T23:21:50.839593+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-05T07:20:29.575905+00:00)"
   },
   "books": [
@@ -1410,19 +1410,6 @@
       "discovered_at": "2026-11-25T15:32:29.617049+00:00"
     },
     {
-      "id": "Hatchards::https://www.hatchards.co.uk/book/how-to-begin/edmund-de-waal/2928377395599",
-      "title": "How to Begin by Edmund de Waal",
-      "author": "Edmund de Waal",
-      "price": "\u00a318.99",
-      "shop": "Hatchards",
-      "url": "https://www.hatchards.co.uk/book/how-to-begin/edmund-de-waal/2928377395599",
-      "image": "https://cdn.hatchards.co.uk/override/v1/large/2928/3773/2928377395599_2.jpg",
-      "vip": false,
-      "listed_at": "2026-11-25T06:01:20.011533+00:00",
-      "discovered_at": "2026-12-03T16:52:06.165379+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Waterstones::https://www.waterstones.com/book/heartstopper-the-mini-comics/alice-oseman/9781786543820",
       "title": "Heartstopper: The Mini-Comics",
       "author": "Alice Oseman",
@@ -2049,19 +2036,6 @@
       "vip": false,
       "listed_at": "2026-11-20T16:41:30.021886+00:00",
       "discovered_at": "2026-11-24T12:56:30.021886+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/the-two-body-problem/ali-hazelwood/9781408739976",
-      "title": "The Two Body Problem",
-      "author": "Ali Hazelwood",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-two-body-problem/ali-hazelwood/9781408739976",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/4087/9781408739976.jpg",
-      "vip": false,
-      "listed_at": "2026-11-20T16:40:20.325721+00:00",
-      "discovered_at": "2026-12-05T23:13:03.962085+00:00",
       "est": "pos"
     },
     {
@@ -11798,19 +11772,6 @@
       "vip": false,
       "listed_at": "2026-10-13T13:35:10.083000+00:00",
       "discovered_at": "2026-10-18T15:33:34.246579+00:00"
-    },
-    {
-      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/stewart-lee-pea-green-boat-signed-copy-hardback",
-      "title": "Stewart Lee - Pea Green Boat (SIGNED COPY) (HARDBACK)",
-      "author": "Stewart Lee",
-      "price": "\u00a316.99",
-      "shop": "Little Apple Bookshop",
-      "url": "https://www.littleapplebookshop.co.uk/product-page/stewart-lee-pea-green-boat-signed-copy-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_daa98cd2d96b492691467e4476d4bf24~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-10-13T11:33:07.923767+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00",
-      "est": "pos"
     },
     {
       "id": "British Library Shop::life-out-of-order",
