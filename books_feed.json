@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T22:49:32.861009+00:00",
-  "total_available": 2666,
+  "last_updated": "2026-12-09T07:22:06.700631+00:00",
+  "total_available": 2667,
   "shop_status": {
     "Goldsboro Books": "10 items",
     "Rare Mags": "1 items",
@@ -18,11 +18,11 @@
     "Hewson Books": "46 items",
     "Station Books": "0 items",
     "Booka Bookshop": "285 items",
-    "Coles Books": "11 items",
+    "Coles Books": "ERROR: 403 Client Error: Forbidden for url: https://coles-books.co.uk/signed/books?product_list_order=created_at",
     "West End Lane Books": "1035 items",
     "Foyles": "104 items via feed (as of 2026-12-08T15:26:53.919368+00:00)",
     "Waterstones": "129 items via feed (as of 2026-12-08T15:26:53.919368+00:00)",
-    "Hatchards": "98 items via feed (as of 2026-12-08T11:32:50.798666+00:00)",
+    "Hatchards": "99 items via feed (as of 2026-12-09T03:30:29.521034+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-08T07:25:49.955733+00:00)"
   },
   "books": [
@@ -952,6 +952,19 @@
       "vip": false,
       "listed_at": "2026-12-03T20:35:35.651707+00:00",
       "discovered_at": "2026-12-08T22:49:32.861009+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/raising-hare-childrens-edition/chloe-dalton/9781837268078",
+      "title": "Raising Hare (Children's Edition) by Chloe Dalton",
+      "author": "Chloe Dalton",
+      "price": "\u00a314.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/raising-hare-childrens-edition/chloe-dalton/9781837268078",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-03T20:27:33.973358+00:00",
+      "discovered_at": "2026-12-09T07:22:06.700631+00:00",
       "est": "pos"
     },
     {
