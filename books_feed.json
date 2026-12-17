@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T01:06:04.941949+00:00",
-  "total_available": 2542,
+  "last_updated": "2026-12-17T07:13:05.084664+00:00",
+  "total_available": 2543,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "2 items",
@@ -18,10 +18,10 @@
     "Hewson Books": "34 items",
     "Station Books": "0 items",
     "Booka Bookshop": "281 items",
-    "Coles Books": "ERROR: HTTPSConnectionPool(host='coles-books.co.uk', port=443): Read timed out. (read timeout=15)",
+    "Coles Books": "10 items",
     "West End Lane Books": "981 items",
     "Waterstones": "134 items via feed (as of 2026-12-16T20:00:30.430257+00:00)",
-    "Hatchards": "97 items via feed (as of 2026-12-17T00:02:39.412809+00:00)",
+    "Hatchards": "98 items via feed (as of 2026-12-17T04:02:10.152585+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-16T08:01:17.630164+00:00)",
     "Foyles": "93 items via feed (as of 2026-12-16T16:01:53.782032+00:00)"
   },
@@ -66,19 +66,6 @@
       "est": "seen"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/duskborn/callum-broadway-bennett/9781037223853",
-      "title": "Duskborn",
-      "author": "Callum Broadway Bennett",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/duskborn/callum-broadway-bennett/9781037223853",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0372/9781037223853.jpg",
-      "vip": false,
-      "listed_at": "2026-12-16T19:43:51.221174+00:00",
-      "discovered_at": "2026-12-16T19:43:51.221174+00:00",
-      "est": "seen"
-    },
-    {
       "id": "Coles Books::https://coles-books.co.uk/modern-classic-by-emily-henry-signed-edition",
       "title": "Modern Classic by Emily Henry - Signed Edition",
       "author": "Emily Henry",
@@ -86,6 +73,19 @@
       "shop": "Coles Books",
       "url": "https://coles-books.co.uk/modern-classic-by-emily-henry-signed-edition",
       "image": "https://cdn.coles-books.co.uk/media/catalog/product/e/m/emily_henry_modern_classic_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
+      "vip": false,
+      "listed_at": "2026-12-16T19:43:51.221174+00:00",
+      "discovered_at": "2026-12-16T19:43:51.221174+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/duskborn/callum-broadway-bennett/9781037223853",
+      "title": "Duskborn",
+      "author": "Callum Broadway Bennett",
+      "price": "\u00a320.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/duskborn/callum-broadway-bennett/9781037223853",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0372/9781037223853.jpg",
       "vip": false,
       "listed_at": "2026-12-16T19:43:51.221174+00:00",
       "discovered_at": "2026-12-16T19:43:51.221174+00:00",
@@ -574,6 +574,19 @@
       "vip": false,
       "listed_at": "2026-12-11T13:28:40.998870+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/i-am-wishing-every-minute-for-christmas/lauren-child/2928377354114",
+      "title": "I am Wishing Every Minute for Christmas by Lauren Child",
+      "author": "Lauren Child",
+      "price": "\u00a312.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/i-am-wishing-every-minute-for-christmas/lauren-child/2928377354114",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-11T13:05:44.268337+00:00",
+      "discovered_at": "2026-12-17T07:13:05.084664+00:00",
       "est": "pos"
     },
     {
