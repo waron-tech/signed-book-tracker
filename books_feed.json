@@ -1,31 +1,117 @@
 {
-  "last_updated": "2026-12-17T14:21:59.597956+00:00",
-  "total_available": 2541,
+  "last_updated": "2026-12-17T19:10:51.868610+00:00",
+  "total_available": 2546,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
     "Porty Books": "14 items",
-    "Backstory London (Signed & Dedicated)": "47 items",
+    "Backstory London (Signed & Dedicated)": "50 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "246 items",
+    "British Library Shop": "248 items",
     "Cleeve Bookshop": "115 items",
     "Ivybridge Bookshop": "162 items",
-    "Perkology Books": "33 items",
+    "Perkology Books": "32 items",
     "Bookstation (Ireland)": "4 items",
     "Biggles Stones": "2 items",
-    "London Review Bookshop": "25 items",
+    "London Review Bookshop": "24 items",
     "Little Apple Bookshop": "30 items",
     "Hewson Books": "34 items",
     "Station Books": "0 items",
     "Booka Bookshop": "278 items",
-    "Coles Books": "10 items",
+    "Coles Books": "11 items",
     "West End Lane Books": "981 items",
-    "Waterstones": "134 items via feed (as of 2026-12-17T12:02:40.405516+00:00)",
-    "Hatchards": "98 items via feed (as of 2026-12-17T04:02:10.152585+00:00)",
+    "Waterstones": "135 items via feed (as of 2026-12-17T16:03:04.457278+00:00)",
+    "Hatchards": "98 items via feed (as of 2026-12-17T16:03:04.457278+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-17T08:02:36.684946+00:00)",
-    "Foyles": "93 items via feed (as of 2026-12-16T16:01:53.782032+00:00)"
+    "Foyles": "93 items via feed (as of 2026-12-17T16:03:04.457278+00:00)"
   },
   "books": [
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/farewell-to-eden-hatchards-signed-edition/sebastian-faulks/2001797015893",
+      "title": "Farewell to Eden: Hatchards Signed Edition by Sebastian Faulks",
+      "author": "Sebastian Faulks",
+      "price": "\u00a322.00",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/farewell-to-eden-hatchards-signed-edition/sebastian-faulks/2001797015893",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-17T19:10:51.868610+00:00",
+      "discovered_at": "2026-12-17T19:10:51.868610+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/the-neverland-thieves/katie-tsang/9781398568549",
+      "title": "The Neverland Thieves by Katie Tsang",
+      "author": "Katie Tsang, Kevin Tsang",
+      "price": "\u00a314.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/the-neverland-thieves/katie-tsang/9781398568549",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-17T19:10:51.868610+00:00",
+      "discovered_at": "2026-12-17T19:10:51.868610+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Backstory London (Signed & Dedicated)::the-taper-man-2",
+      "title": "The Taper Man",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "Backstory London (Signed & Dedicated)",
+      "url": "https://backstory.london/products/the-taper-man-2",
+      "image": "https://cdn.shopify.com/s/files/1/0612/7193/3106/files/9780241795309_f40f197c-8fdf-4948-942f-11c5cae966c7.jpg?v=1797526207",
+      "vip": false,
+      "listed_at": "2026-12-17T16:51:58+00:00",
+      "discovered_at": "2026-12-17T19:10:51.868610+00:00"
+    },
+    {
+      "id": "Backstory London (Signed & Dedicated)::pre-order-now-my-pressures-by-andy-serkis-signed-publishes-november-2026",
+      "title": "My Pressures",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "Backstory London (Signed & Dedicated)",
+      "url": "https://backstory.london/products/pre-order-now-my-pressures-by-andy-serkis-signed-publishes-november-2026",
+      "image": "https://cdn.shopify.com/s/files/1/0612/7193/3106/files/SerkisCover.jpg?v=1778602563",
+      "vip": false,
+      "listed_at": "2026-12-17T16:47:00+00:00",
+      "discovered_at": "2026-12-17T19:10:51.868610+00:00"
+    },
+    {
+      "id": "Backstory London (Signed & Dedicated)::pre-order-now-things-i-took-from-the-dark-by-reece-shearsmith-signed-edition-publishes-8th-october-2026",
+      "title": "Things I Took From The Dark",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "Backstory London (Signed & Dedicated)",
+      "url": "https://backstory.london/products/pre-order-now-things-i-took-from-the-dark-by-reece-shearsmith-signed-edition-publishes-8th-october-2026",
+      "image": "https://cdn.shopify.com/s/files/1/0612/7193/3106/files/Signedcopies_indies.png?v=1778851001",
+      "vip": false,
+      "listed_at": "2026-12-17T16:43:13+00:00",
+      "discovered_at": "2026-12-17T19:10:51.868610+00:00"
+    },
+    {
+      "id": "British Library Shop::the-movie-lovers-quiz-book-a-compendium-of-over-900-questions-on-your-favourite-films-movie-stars-and-directors",
+      "title": "The Movie Lover's Quiz Book (Signed Edition)",
+      "author": "",
+      "price": "\u00a310.99",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/the-movie-lovers-quiz-book-a-compendium-of-over-900-questions-on-your-favourite-films-movie-stars-and-directors",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/signedgary.png?v=1757595403",
+      "vip": false,
+      "listed_at": "2026-12-17T16:38:02+00:00",
+      "discovered_at": "2026-12-17T19:10:51.868610+00:00"
+    },
+    {
+      "id": "British Library Shop::softly-as-i-leave-you-life-after-elvis-signed-edition",
+      "title": "Softly, As I Leave You: Life After Elvis (Signed Edition)",
+      "author": "",
+      "price": "\u00a312.99",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/softly-as-i-leave-you-life-after-elvis-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/SoftlyPB.png?v=1797523803",
+      "vip": false,
+      "listed_at": "2026-12-17T16:10:16+00:00",
+      "discovered_at": "2026-12-17T19:10:51.868610+00:00"
+    },
     {
       "id": "Rare Mags::pasta-tricolore",
       "title": "Pasta Tricolore",
@@ -624,19 +710,6 @@
       "est": "pos"
     },
     {
-      "id": "Hatchards::https://www.hatchards.co.uk/book/i-am-wishing-every-minute-for-christmas/lauren-child/2928377354114",
-      "title": "I am Wishing Every Minute for Christmas by Lauren Child",
-      "author": "Lauren Child",
-      "price": "\u00a312.99",
-      "shop": "Hatchards",
-      "url": "https://www.hatchards.co.uk/book/i-am-wishing-every-minute-for-christmas/lauren-child/2928377354114",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
-      "vip": false,
-      "listed_at": "2026-12-11T13:05:44.268337+00:00",
-      "discovered_at": "2026-12-17T07:13:05.084664+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Foyles::https://www.foyles.co.uk/book/the-ballad-of-seth-and-eliza/adrian-edmondson/9781837268498",
       "title": "The Ballad of Seth and Eliza",
       "author": "Adrian Edmondson",
@@ -875,7 +948,7 @@
       "price": "\u00a322.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/london-falling/patrick-radden-keefe/2928377401795",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "image": "https://cdn.hatchards.co.uk/override/v1/large/2928/3774/2928377401795_2.jpg",
       "vip": false,
       "listed_at": "2026-12-10T17:38:28.753972+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
@@ -1251,19 +1324,6 @@
       "vip": false,
       "listed_at": "2026-12-09T16:26:55.332000+00:00",
       "discovered_at": "2026-12-09T22:38:47.661750+00:00"
-    },
-    {
-      "id": "Hatchards::https://www.hatchards.co.uk/book/invitation-from-a-dictator-hatchards-signed-edition/rory-clements/2001797015763",
-      "title": "Invitation from a Dictator: Hatchards Signed Edition by Rory Clements",
-      "author": "Rory Clements",
-      "price": "\u00a316.99",
-      "shop": "Hatchards",
-      "url": "https://www.hatchards.co.uk/book/invitation-from-a-dictator-hatchards-signed-edition/rory-clements/2001797015763",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
-      "vip": false,
-      "listed_at": "2026-12-09T15:11:32.427441+00:00",
-      "discovered_at": "2026-12-15T02:42:09.162135+00:00",
-      "est": "pos"
     },
     {
       "id": "Waterstones::https://www.waterstones.com/book/emily-wildes-history-of-dark-faerie/heather-fawcett/9780356533292",
@@ -4911,10 +4971,23 @@
       "price": "\u00a316.99",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/record-lows/c-j-green/2928377399382",
-      "image": "",
+      "image": "https://cdn.foyles.co.uk/override/v1/large/2928/3773/2928377399382_3.jpg",
       "vip": false,
       "listed_at": "2026-11-28T11:17:31.267398+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/from-the-world-of-percy-jackson-the-rite-of-aphrodite/rick-riordan/kyle-lukoff/9780241876015",
+      "title": "From the World of Percy Jackson: The Rite of Aphrodite",
+      "author": "Rick Riordan, Kyle Lukoff",
+      "price": "\u00a316.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/from-the-world-of-percy-jackson-the-rite-of-aphrodite/rick-riordan/kyle-lukoff/9780241876015",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/2418/9780241876015.jpg",
+      "vip": false,
+      "listed_at": "2026-11-28T09:34:51.868610+00:00",
+      "discovered_at": "2026-12-17T19:10:51.868610+00:00",
       "est": "pos"
     },
     {
@@ -5204,7 +5277,7 @@
       "price": "\u00a322.00",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/eclipse-and-the-wolf/akwaeke-emezi/9780571410231",
-      "image": "https://cdn.foyles.co.uk/override/v1/large/9780/5714/9780571410231_3.jpg",
+      "image": "",
       "vip": false,
       "listed_at": "2026-11-27T14:49:43.898977+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
@@ -6750,6 +6823,19 @@
       "est": "pos"
     },
     {
+      "id": "Coles Books::https://coles-books.co.uk/heartstopper-volume-4-by-alice-osman-signed-edition",
+      "title": "Heartstopper Volume 4 by Alice Osman - Signed Edition",
+      "author": "Alice Osman",
+      "price": "\u00a314.99",
+      "shop": "Coles Books",
+      "url": "https://coles-books.co.uk/heartstopper-volume-4-by-alice-osman-signed-edition",
+      "image": "https://cdn.coles-books.co.uk/media/catalog/product/h/e/heartstopper_volume4_alice_osman_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
+      "vip": false,
+      "listed_at": "2026-11-22T16:59:57.323155+00:00",
+      "discovered_at": "2026-12-17T19:10:51.868610+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Linghams::https://linghams.co.uk/product/she-seems-fine-to-me/",
       "title": "*Signed* She Seems Fine to Me | Kimberley Nixon",
       "author": "Kimberley Nixon",
@@ -7637,19 +7723,6 @@
       "listed_at": "2026-11-19T19:06:38.549890+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
       "est": "pos"
-    },
-    {
-      "id": "London Review Bookshop::https://www.londonreviewbookshop.co.uk/stock/alone-with-a-book-on-reading-writing-and-looking-tessa-hadley",
-      "title": "Alone With a Book - Tessa Hadley",
-      "author": "Tessa Hadley",
-      "price": "\u00a322.00",
-      "shop": "London Review Bookshop",
-      "url": "https://www.londonreviewbookshop.co.uk/stock/alone-with-a-book-on-reading-writing-and-looking-tessa-hadley",
-      "image": "https://lrb-bookshop-production.s3.eu-west-2.amazonaws.com/lrb_bookshop/images/0/1/7/1/4771710-1-eng-GB/9781787336797.jpg",
-      "vip": false,
-      "listed_at": "2026-11-19T17:59:45.998739+00:00",
-      "discovered_at": "2026-11-19T17:59:45.998739+00:00",
-      "est": "seen"
     },
     {
       "id": "Waterstones::https://www.waterstones.com/book/the-wizard/chris-woakes/2928377383077",
@@ -14321,18 +14394,6 @@
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
-      "id": "Perkology Books::two-strangers-carry-a-cake-across-new-york-souvenir-brochure-signed",
-      "title": "Two Strangers Carry A Cake Across New York Souvenir Brochure SIGNED",
-      "author": "Jim Barne & Kit Buchanon",
-      "price": "\u00a333.95",
-      "shop": "Perkology Books",
-      "url": "https://www.perkology.co.uk/products/two-strangers-carry-a-cake-across-new-york-souvenir-brochure-signed",
-      "image": "https://cdn.shopify.com/s/files/1/0551/2278/8426/files/cover_9b8ee1f3-ccd2-45c0-9d55-eeb3fc84140d.jpg?v=1789735159",
-      "vip": false,
-      "listed_at": "2026-09-18T16:51:50+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/turncloak-signed-independent-bookshop-exclusive-edition/",
       "title": "Turncloak \u2013 Signed Independent Bookshop Exclusive Edition",
       "author": "",
@@ -17643,6 +17704,18 @@
       "vip": false,
       "listed_at": "2026-07-30T08:04:52+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/ridiculous-questions-to-ask-your-partner-by-emma-plowright-signed",
+      "title": "Ridiculous Questions to Ask Your Partner  by Emma Plowright (Signed)",
+      "author": "Emma Plowright",
+      "price": "\u00a39.99",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/ridiculous-questions-to-ask-your-partner-by-emma-plowright-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/f12bc107-97f2-45db-b402-411e7bb325ca/Website+Listing+Template+-+Book+%2843%29.jpg",
+      "vip": false,
+      "listed_at": "2026-07-29T16:07:15.586000+00:00",
+      "discovered_at": "2026-12-17T19:10:51.868610+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/sell-the-truth-by-bryan-adams",
@@ -31167,18 +31240,6 @@
       "vip": false,
       "listed_at": "2025-12-19T15:13:15+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/beth-is-dead-by-katie-bernet-signed",
-      "title": "Beth is Dead by Katie Bernet (Signed)",
-      "author": "Katie Bernet",
-      "price": "\u00a38.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/beth-is-dead-by-katie-bernet-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/caecde48-0a4a-434e-a085-a9ff9f672ce9/Copy+of+Product+Template+-+Book+-+2025-12-17T163204.679.jpg",
-      "vip": false,
-      "listed_at": "2025-12-17T16:35:21.507000+00:00",
-      "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     }
   ]
 }
