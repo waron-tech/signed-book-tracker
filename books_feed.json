@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T01:52:24.361408+00:00",
-  "total_available": 2543,
+  "last_updated": "2026-12-18T07:32:05.114821+00:00",
+  "total_available": 2542,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
@@ -14,7 +14,7 @@
     "Bookstation (Ireland)": "4 items",
     "Biggles Stones": "2 items",
     "London Review Bookshop": "24 items",
-    "Little Apple Bookshop": "31 items",
+    "Little Apple Bookshop": "30 items",
     "Hewson Books": "34 items",
     "Station Books": "0 items",
     "Booka Bookshop": "278 items",
@@ -103,7 +103,7 @@
       "id": "Rare Mags::pasta-tricolore",
       "title": "Pasta Tricolore",
       "author": "Jacob Kenedy",
-      "price": "\u00a336.00",
+      "price": "\u00a325.00",
       "shop": "Rare Mags",
       "url": "https://raremags.co.uk/products/pasta-tricolore",
       "image": "https://cdn.shopify.com/s/files/1/0003/6778/8068/files/IMG_2736.jpg?v=1797514310",
@@ -451,32 +451,6 @@
       "vip": false,
       "listed_at": "2026-12-14T09:35:25.845000+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00"
-    },
-    {
-      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/clint-boon-the-manchester-chronicles-signed-copy-hardback",
-      "title": "Clint Boon - The Manchester Chronicles (SIGNED COPY) (HARDBACK)",
-      "author": "Clint Boon",
-      "price": "\u00a325.00",
-      "shop": "Little Apple Bookshop",
-      "url": "https://www.littleapplebookshop.co.uk/product-page/clint-boon-the-manchester-chronicles-signed-copy-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_c67a793db74640589d47e641fd736522~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-12-14T04:58:12.748505+00:00",
-      "discovered_at": "2026-12-18T01:52:24.361408+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/nick-heyward-fantastic-days-signed-bookplate-edition-hardback",
-      "title": "Nick Heyward - Fantastic Days (SIGNED BOOKPLATE EDITION) (HARDBACK)",
-      "author": "Fantastic Days",
-      "price": "\u00a325.00",
-      "shop": "Little Apple Bookshop",
-      "url": "https://www.littleapplebookshop.co.uk/product-page/nick-heyward-fantastic-days-signed-bookplate-edition-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_81382796f05849d8b5392428742475bc~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-12-13T08:04:01.135602+00:00",
-      "discovered_at": "2026-12-18T01:52:24.361408+00:00",
-      "est": "pos"
     },
     {
       "id": "Coles Books::https://coles-books.co.uk/the-state-of-this-by-cody-dahler-signed-bookplate-edition",
@@ -3572,6 +3546,19 @@
       "est": "pos"
     },
     {
+      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/meera-syal-vigilauntie-a-memoir-innit-signed-copy-hardback",
+      "title": "Meera Syal - Vigilauntie : A Memoir, Innit (SIGNED COPY) (HARDBACK)",
+      "author": "Meera Syal",
+      "price": "\u00a322.00",
+      "shop": "Little Apple Bookshop",
+      "url": "https://www.littleapplebookshop.co.uk/product-page/meera-syal-vigilauntie-a-memoir-innit-signed-copy-hardback",
+      "image": "https://static.wixstatic.com/media/01f334_fba0aeae45674c89a8546fb3a52af193~mv2.jpg",
+      "vip": false,
+      "listed_at": "2026-12-02T17:08:05.114821+00:00",
+      "discovered_at": "2026-12-18T07:32:05.114821+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Linghams::https://linghams.co.uk/product/pre-order-signed-copy-rick-stein-cookery-course-pub-date-november-2026/",
       "title": "Pre order signed copy Rick Stein Cookery Course pub date November 2026",
       "author": "",
@@ -5840,7 +5827,7 @@
       "id": "Rare Mags::a-plane-a-crane-a-train",
       "title": "A Plane, A Crane, A Train",
       "author": "Maia Judith",
-      "price": "\u00a316.00",
+      "price": "\u00a311.00",
       "shop": "Rare Mags",
       "url": "https://raremags.co.uk/products/a-plane-a-crane-a-train",
       "image": "https://cdn.shopify.com/s/files/1/0003/6778/8068/files/IMG_1911.jpg?v=1795627399",
@@ -7398,7 +7385,7 @@
       "id": "Rare Mags::a-christmas-story",
       "title": "A Christmas Story (Signed Copies)",
       "author": "Alejandro Zambra",
-      "price": "\u00a321.00",
+      "price": "\u00a315.00",
       "shop": "Rare Mags",
       "url": "https://raremags.co.uk/products/a-christmas-story",
       "image": "https://cdn.shopify.com/s/files/1/0003/6778/8068/files/IMG_1760.jpg?v=1795185662",
