@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T19:07:23.860679+00:00",
-  "total_available": 2546,
+  "last_updated": "2026-12-18T22:44:05.506378+00:00",
+  "total_available": 2544,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
@@ -18,25 +18,25 @@
     "Hewson Books": "34 items",
     "Station Books": "0 items",
     "Booka Bookshop": "278 items",
-    "Coles Books": "ERROR: 403 Client Error: Forbidden for url: https://coles-books.co.uk/signed/books?product_list_order=created_at",
-    "West End Lane Books": "981 items",
+    "Coles Books": "11 items",
+    "West End Lane Books": "980 items",
     "Linghams": "224 items via feed (as of 2026-12-18T08:02:58.241475+00:00)",
     "Foyles": "93 items via feed (as of 2026-12-18T16:05:32.714728+00:00)",
-    "Waterstones": "133 items via feed (as of 2026-12-18T12:03:09.936239+00:00)",
-    "Hatchards": "98 items via feed (as of 2026-12-18T16:05:32.714728+00:00)"
+    "Waterstones": "133 items via feed (as of 2026-12-18T20:04:26.221851+00:00)",
+    "Hatchards": "97 items via feed (as of 2026-12-18T20:04:26.221851+00:00)"
   },
   "books": [
     {
-      "id": "Waterstones::https://www.waterstones.com/book/what-do-i-know/rob-lowe/2928377419530",
-      "title": "What Do I Know",
-      "author": "Rob Lowe",
-      "price": "\u00a325.00",
+      "id": "Waterstones::https://www.waterstones.com/book/more-ups-than-downs/georgie-jones/2928377420079",
+      "title": "More Ups than Downs",
+      "author": "Georgie Jones",
+      "price": "\u00a312.99",
       "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/what-do-i-know/rob-lowe/2928377419530",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377419530.jpg",
+      "url": "https://www.waterstones.com/book/more-ups-than-downs/georgie-jones/2928377420079",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377420079.jpg",
       "vip": false,
-      "listed_at": "2026-12-18T14:23:27.929397+00:00",
-      "discovered_at": "2026-12-18T14:23:27.929397+00:00",
+      "listed_at": "2026-12-18T22:44:05.506378+00:00",
+      "discovered_at": "2026-12-18T22:44:05.506378+00:00",
       "est": "seen"
     },
     {
@@ -47,6 +47,19 @@
       "shop": "Coles Books",
       "url": "https://coles-books.co.uk/hometown-by-shaun-tan-the-deluxe-gift-edition-signed-edition",
       "image": "https://cdn.coles-books.co.uk/media/catalog/product/s/h/shaun_tan_hometown_special_edition_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
+      "vip": false,
+      "listed_at": "2026-12-18T14:23:27.929397+00:00",
+      "discovered_at": "2026-12-18T14:23:27.929397+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/what-do-i-know/rob-lowe/2928377419530",
+      "title": "What Do I Know",
+      "author": "Rob Lowe",
+      "price": "\u00a325.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/what-do-i-know/rob-lowe/2928377419530",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377419530.jpg",
       "vip": false,
       "listed_at": "2026-12-18T14:23:27.929397+00:00",
       "discovered_at": "2026-12-18T14:23:27.929397+00:00",
@@ -359,18 +372,6 @@
       "discovered_at": "2026-12-15T22:10:37.219341+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-christmas-tree-that-loved-to-dance-by-miranda-hart-signed",
-      "title": "The Christmas Tree that Loved to Dance by Miranda Hart (Signed)",
-      "author": "Miranda Hart",
-      "price": "\u00a316.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/the-christmas-tree-that-loved-to-dance-by-miranda-hart-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/d96cb319-93cd-4235-91de-99be0fed4a01/Copy+of+Product+Template+-+Book+-+2025-09-07T141204.750.jpg",
-      "vip": false,
-      "listed_at": "2026-12-15T15:26:37.349000+00:00",
-      "discovered_at": "2026-12-15T22:10:37.219341+00:00"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-bee-effect-by-alex-partridge-author",
       "title": "The Bee Effect by Alex Partridge (Author)",
       "author": "",
@@ -655,19 +656,6 @@
       "vip": false,
       "listed_at": "2026-12-11T23:48:34.876421+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Hatchards::https://www.hatchards.co.uk/book/south/rob-biddulph/9780008841201",
-      "title": "SOUTH by Rob Biddulph",
-      "author": "Rob Biddulph",
-      "price": "\u00a312.99",
-      "shop": "Hatchards",
-      "url": "https://www.hatchards.co.uk/book/south/rob-biddulph/9780008841201",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
-      "vip": false,
-      "listed_at": "2026-12-11T22:33:06.717822+00:00",
-      "discovered_at": "2026-12-18T19:07:23.860679+00:00",
       "est": "pos"
     },
     {
@@ -1450,19 +1438,6 @@
       "vip": false,
       "listed_at": "2026-12-09T14:25:24.510972+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/serious-music/percival-everett/2928377392697",
-      "title": "Serious Music",
-      "author": "Percival Everett",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/serious-music/percival-everett/2928377392697",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377392697.jpg",
-      "vip": false,
-      "listed_at": "2026-12-09T14:10:43.161473+00:00",
-      "discovered_at": "2026-12-16T19:43:51.221174+00:00",
       "est": "pos"
     },
     {
@@ -4149,12 +4124,12 @@
     },
     {
       "id": "Hatchards::https://www.hatchards.co.uk/book/cash-out/nick-hornby/2928377400163",
-      "title": "Cash Out",
+      "title": "Cash Out by Nick Hornby",
       "author": "Nick Hornby",
       "price": "\u00a320.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/cash-out/nick-hornby/2928377400163",
-      "image": "",
+      "image": "https://cdn.hatchards.co.uk/override/v2/large/2928/3774/2928377400163_2.jpg",
       "vip": false,
       "listed_at": "2026-12-01T02:12:45.896829+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
@@ -4825,7 +4800,7 @@
       "price": "\u00a319.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-near-witch-signed-deluxe-illustrated-edition/v-e-schwab/9781807591694",
-      "image": "https://cdn.waterstones.com/bookjackets/medium/9781/8075/9781807591694.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8075/9781807591694.jpg",
       "vip": false,
       "listed_at": "2026-11-29T08:17:02.185391+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
