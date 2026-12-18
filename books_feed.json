@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T14:23:27.929397+00:00",
+  "last_updated": "2026-12-18T19:07:23.860679+00:00",
   "total_available": 2546,
   "shop_status": {
     "Goldsboro Books": "8 items",
@@ -18,27 +18,14 @@
     "Hewson Books": "34 items",
     "Station Books": "0 items",
     "Booka Bookshop": "278 items",
-    "Coles Books": "11 items",
-    "West End Lane Books": "982 items",
+    "Coles Books": "ERROR: 403 Client Error: Forbidden for url: https://coles-books.co.uk/signed/books?product_list_order=created_at",
+    "West End Lane Books": "981 items",
     "Linghams": "224 items via feed (as of 2026-12-18T08:02:58.241475+00:00)",
-    "Foyles": "93 items via feed (as of 2026-12-17T16:03:04.457278+00:00)",
+    "Foyles": "93 items via feed (as of 2026-12-18T16:05:32.714728+00:00)",
     "Waterstones": "133 items via feed (as of 2026-12-18T12:03:09.936239+00:00)",
-    "Hatchards": "97 items via feed (as of 2026-12-18T00:02:58.992275+00:00)"
+    "Hatchards": "98 items via feed (as of 2026-12-18T16:05:32.714728+00:00)"
   },
   "books": [
-    {
-      "id": "Coles Books::https://coles-books.co.uk/hometown-by-shaun-tan-the-deluxe-gift-edition-signed-edition",
-      "title": "Hometown by Shaun Tan: The Deluxe Gift Edition - Signed Edition",
-      "author": "",
-      "price": "\u00a3100.00",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/hometown-by-shaun-tan-the-deluxe-gift-edition-signed-edition",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/s/h/shaun_tan_hometown_special_edition_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
-      "vip": false,
-      "listed_at": "2026-12-18T14:23:27.929397+00:00",
-      "discovered_at": "2026-12-18T14:23:27.929397+00:00",
-      "est": "seen"
-    },
     {
       "id": "Waterstones::https://www.waterstones.com/book/what-do-i-know/rob-lowe/2928377419530",
       "title": "What Do I Know",
@@ -47,6 +34,19 @@
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/what-do-i-know/rob-lowe/2928377419530",
       "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377419530.jpg",
+      "vip": false,
+      "listed_at": "2026-12-18T14:23:27.929397+00:00",
+      "discovered_at": "2026-12-18T14:23:27.929397+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Coles Books::https://coles-books.co.uk/hometown-by-shaun-tan-the-deluxe-gift-edition-signed-edition",
+      "title": "Hometown by Shaun Tan: The Deluxe Gift Edition - Signed Edition",
+      "author": "",
+      "price": "\u00a3100.00",
+      "shop": "Coles Books",
+      "url": "https://coles-books.co.uk/hometown-by-shaun-tan-the-deluxe-gift-edition-signed-edition",
+      "image": "https://cdn.coles-books.co.uk/media/catalog/product/s/h/shaun_tan_hometown_special_edition_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
       "vip": false,
       "listed_at": "2026-12-18T14:23:27.929397+00:00",
       "discovered_at": "2026-12-18T14:23:27.929397+00:00",
@@ -655,6 +655,19 @@
       "vip": false,
       "listed_at": "2026-12-11T23:48:34.876421+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/south/rob-biddulph/9780008841201",
+      "title": "SOUTH by Rob Biddulph",
+      "author": "Rob Biddulph",
+      "price": "\u00a312.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/south/rob-biddulph/9780008841201",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-11T22:33:06.717822+00:00",
+      "discovered_at": "2026-12-18T19:07:23.860679+00:00",
       "est": "pos"
     },
     {
@@ -2690,7 +2703,7 @@
       "price": "\u00a320.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/lessons-in-harmony/jonathan-coe/2928377380021",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "image": "https://cdn.hatchards.co.uk/override/v1/large/2928/3773/2928377380021_2.jpg",
       "vip": false,
       "listed_at": "2026-12-05T18:37:15.284584+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
@@ -4136,12 +4149,12 @@
     },
     {
       "id": "Hatchards::https://www.hatchards.co.uk/book/cash-out/nick-hornby/2928377400163",
-      "title": "Cash Out by Nick Hornby",
+      "title": "Cash Out",
       "author": "Nick Hornby",
       "price": "\u00a320.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/cash-out/nick-hornby/2928377400163",
-      "image": "https://cdn.hatchards.co.uk/override/v2/large/2928/3774/2928377400163_2.jpg",
+      "image": "",
       "vip": false,
       "listed_at": "2026-12-01T02:12:45.896829+00:00",
       "discovered_at": "2026-12-15T02:42:09.162135+00:00",
@@ -29764,18 +29777,6 @@
       "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/83a8175b-a2dd-4d9b-9ab1-39c2b03e0b60/Copy+of+Product+Template+-+Book+-+2026-01-22T164038.210.jpg",
       "vip": false,
       "listed_at": "2026-01-22T16:43:48.091000+00:00",
-      "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/london-falling-by-patrick-radden-keefe-signed",
-      "title": "London Falling by Patrick Radden Keefe (Signed)",
-      "author": "Patrick Radden Keefe",
-      "price": "\u00a322.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/london-falling-by-patrick-radden-keefe-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/a9f86188-9f2e-4a77-87a5-40fb6aeb8829/Copy+of+Product+Template+-+Book+-+2026-01-13T111649.563.jpg",
-      "vip": false,
-      "listed_at": "2026-01-22T15:29:10.026000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
