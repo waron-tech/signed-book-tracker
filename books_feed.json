@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-19T12:56:50.060919+00:00",
-  "total_available": 2541,
+  "last_updated": "2026-12-19T17:25:53.111996+00:00",
+  "total_available": 2539,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
     "Porty Books": "14 items",
     "Backstory London (Signed & Dedicated)": "50 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "245 items",
-    "Cleeve Bookshop": "114 items",
+    "British Library Shop": "244 items",
+    "Cleeve Bookshop": "113 items",
     "Ivybridge Bookshop": "162 items",
     "Perkology Books": "32 items",
     "Bookstation (Ireland)": "4 items",
@@ -19,10 +19,10 @@
     "Station Books": "0 items",
     "Booka Bookshop": "278 items",
     "Coles Books": "11 items",
-    "West End Lane Books": "979 items",
+    "West End Lane Books": "978 items",
     "Linghams": "224 items via feed (as of 2026-12-19T08:04:30.467614+00:00)",
     "Foyles": "93 items via feed (as of 2026-12-18T16:05:32.714728+00:00)",
-    "Waterstones": "133 items via feed (as of 2026-12-19T12:04:44.212483+00:00)",
+    "Waterstones": "134 items via feed (as of 2026-12-19T16:05:20.673396+00:00)",
     "Hatchards": "97 items via feed (as of 2026-12-18T20:04:26.221851+00:00)"
   },
   "books": [
@@ -7278,7 +7278,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-hollow/michael-connelly/9781398731202",
-      "image": "https://cdn.waterstones.com/override/v2/medium/9781/3987/9781398731202.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3987/9781398731202.jpg",
       "vip": false,
       "listed_at": "2026-11-25T05:22:05.850393+00:00",
       "discovered_at": "2026-12-19T12:56:50.060919+00:00",
@@ -8906,6 +8906,19 @@
       "est": "pos"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/owning-it/andy-carroll/2928377397890",
+      "title": "Owning It",
+      "author": "Andy Carroll",
+      "price": "\u00a322.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/owning-it/andy-carroll/2928377397890",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377397890.jpg",
+      "vip": false,
+      "listed_at": "2026-11-19T22:16:02.067220+00:00",
+      "discovered_at": "2026-12-19T17:25:53.111996+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Linghams::https://linghams.co.uk/product/the-dark-that-hides-us-signed/",
       "title": "The dark that hides us *signed*",
       "author": "Andy Darcy Theo",
@@ -9823,18 +9836,6 @@
       "vip": false,
       "listed_at": "2026-11-11T16:30:53+00:00",
       "discovered_at": "2026-11-11T17:25:21.554566+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/frequently-happy-and-the-world-is-beautiful-still-bundle-by-david-larbi-signed",
-      "title": "Frequently Happy and The World is Beautiful, Still Bundle by David Larbi (Signed)",
-      "author": "David Larbi",
-      "price": "\u00a327.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/frequently-happy-and-the-world-is-beautiful-still-bundle-by-david-larbi-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/40e7f5ec-13a2-4976-aa0c-6a035d427794/We+are+hiring%21+%288%29.jpg",
-      "vip": false,
-      "listed_at": "2026-11-11T12:58:09.048000+00:00",
-      "discovered_at": "2026-11-11T13:52:42.837139+00:00"
     },
     {
       "id": "Backstory London (Signed & Dedicated)::cash-out-1",
@@ -13041,18 +13042,6 @@
       "vip": false,
       "listed_at": "2026-10-01T16:32:49+00:00",
       "discovered_at": "2026-10-18T16:36:05.456626+00:00"
-    },
-    {
-      "id": "British Library Shop::american-hagwon-signed-indies-edition",
-      "title": "American Hagwon (Signed, Indies Edition)",
-      "author": "",
-      "price": "\u00a325.00",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/american-hagwon-signed-indies-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/AmericanHagwon_9780008855673.png?v=1790869500",
-      "vip": false,
-      "listed_at": "2026-10-01T15:45:17+00:00",
-      "discovered_at": "2026-12-13T02:22:02.457996+00:00"
     },
     {
       "id": "British Library Shop::sleepers-in-the-snow-signed-edition",
@@ -31169,18 +31158,6 @@
       "vip": false,
       "listed_at": "2025-12-21T11:56:34.288000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
-      "id": "Cleeve Bookshop::9781398551855",
-      "title": "Just Watch Me - Signed First Edition",
-      "author": "",
-      "price": "\u00a314.99",
-      "shop": "Cleeve Bookshop",
-      "url": "https://thecleevebookshop.co.uk/products/9781398551855",
-      "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/just-watch-me-signed-first-edition-1574605.jpg?v=1786974788",
-      "vip": false,
-      "listed_at": "2025-12-19T15:13:15+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     }
   ]
 }
