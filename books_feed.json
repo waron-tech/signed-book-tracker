@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T17:25:53.111996+00:00",
-  "total_available": 2539,
+  "last_updated": "2026-12-19T20:24:13.486024+00:00",
+  "total_available": 2540,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
@@ -19,11 +19,11 @@
     "Station Books": "0 items",
     "Booka Bookshop": "278 items",
     "Coles Books": "11 items",
-    "West End Lane Books": "978 items",
+    "West End Lane Books": "979 items",
     "Linghams": "224 items via feed (as of 2026-12-19T08:04:30.467614+00:00)",
-    "Foyles": "93 items via feed (as of 2026-12-18T16:05:32.714728+00:00)",
+    "Foyles": "93 items via feed (as of 2026-12-19T20:04:40.680816+00:00)",
     "Waterstones": "134 items via feed (as of 2026-12-19T16:05:20.673396+00:00)",
-    "Hatchards": "97 items via feed (as of 2026-12-18T20:04:26.221851+00:00)"
+    "Hatchards": "97 items via feed (as of 2026-12-19T20:04:40.680816+00:00)"
   },
   "books": [
     {
@@ -2328,12 +2328,12 @@
     },
     {
       "id": "Hatchards::https://www.hatchards.co.uk/book/cash-out/nick-hornby/2928377400163",
-      "title": "Cash Out by Nick Hornby",
+      "title": "Cash Out",
       "author": "Nick Hornby",
       "price": "\u00a320.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/cash-out/nick-hornby/2928377400163",
-      "image": "https://cdn.hatchards.co.uk/override/v2/large/2928/3774/2928377400163_2.jpg",
+      "image": "",
       "vip": false,
       "listed_at": "2026-12-10T09:58:41.401125+00:00",
       "discovered_at": "2026-12-19T12:56:50.060919+00:00",
@@ -12374,6 +12374,18 @@
       "listed_at": "2026-10-09T17:33:07.923767+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00",
       "est": "pos"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-ramblers-curse-by-mikey-please-signed",
+      "title": "The Rambler\u2019s Curse by Mikey Please (Signed)",
+      "author": "Mikey Please",
+      "price": "\u00a314.99",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/the-ramblers-curse-by-mikey-please-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/a426a92f-4001-4fbe-8825-b267ef53764c/Website+Listing+Template+-+Book+%2816%29.jpg",
+      "vip": false,
+      "listed_at": "2026-10-09T15:28:36.961000+00:00",
+      "discovered_at": "2026-12-19T20:24:13.486024+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-thieves-beneath-the-floorboards-by-mikey-please",
