@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T20:24:13.486024+00:00",
-  "total_available": 2540,
+  "last_updated": "2026-12-19T23:14:44.879244+00:00",
+  "total_available": 2539,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
@@ -10,9 +10,9 @@
     "British Library Shop": "244 items",
     "Cleeve Bookshop": "113 items",
     "Ivybridge Bookshop": "162 items",
-    "Perkology Books": "32 items",
+    "Perkology Books": "31 items",
     "Bookstation (Ireland)": "4 items",
-    "Biggles Stones": "2 items",
+    "Biggles Stones": "ERROR: HTTPSConnectionPool(host='www.bigglestones.com', port=443): Read timed out. (read timeout=25)",
     "London Review Bookshop": "24 items",
     "Little Apple Bookshop": "34 items",
     "Hewson Books": "34 items",
@@ -14394,18 +14394,6 @@
       "listed_at": "2026-09-19T11:33:07.923767+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00",
       "est": "pos"
-    },
-    {
-      "id": "Perkology Books::hackney-trees-first-edition-artist-book-limited-edition-signed-numbered-warren-drawing-trees",
-      "title": "Hackney Trees \u2014 First Edition Artist Book \u2014 Limited Edition, Signed & Numbered \u2014 Warren Drawing Trees",
-      "author": "Warren Garland",
-      "price": "\u00a324.25",
-      "shop": "Perkology Books",
-      "url": "https://www.perkology.co.uk/products/hackney-trees-first-edition-artist-book-limited-edition-signed-numbered-warren-drawing-trees",
-      "image": "https://cdn.shopify.com/s/files/1/0551/2278/8426/files/cover_7ea4a4a1-24fb-4c07-901f-0ac2a0517ba6.jpg?v=1789749584",
-      "vip": false,
-      "listed_at": "2026-09-18T16:52:00+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/turncloak-signed-independent-bookshop-exclusive-edition/",
