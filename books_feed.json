@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-21T15:54:25.791712+00:00",
-  "total_available": 2515,
+  "last_updated": "2026-12-21T22:47:27.249603+00:00",
+  "total_available": 2511,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
     "Porty Books": "13 items",
     "Backstory London (Signed & Dedicated)": "50 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "240 items",
+    "British Library Shop": "237 items",
     "Cleeve Bookshop": "111 items",
-    "Ivybridge Bookshop": "161 items",
+    "Ivybridge Bookshop": "160 items",
     "Perkology Books": "31 items",
     "Bookstation (Ireland)": "3 items",
     "Biggles Stones": "2 items",
@@ -23,9 +23,21 @@
     "Linghams": "224 items via feed (as of 2026-12-21T08:07:18.808907+00:00)",
     "Foyles": "93 items via feed (as of 2026-12-21T12:07:57.417221+00:00)",
     "Waterstones": "134 items via feed (as of 2026-12-21T12:07:57.417221+00:00)",
-    "Hatchards": "97 items via feed (as of 2026-12-21T04:08:21.987341+00:00)"
+    "Hatchards": "97 items via feed (as of 2026-12-21T20:07:57.758761+00:00)"
   },
   "books": [
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/more-days-at-the-torunka-cafe-by-satoshi-yagisawa-signed",
+      "title": "More Days at the Torunka Cafe by Satoshi Yagisawa  (Signed)",
+      "author": "Satoshi Yagisawa",
+      "price": "\u00a310.99",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/more-days-at-the-torunka-cafe-by-satoshi-yagisawa-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/e34d88c6-36e8-4af0-880b-50312b3e6449/Copy+of+Product+Template+-+Square+Promotional+Image+-+Updated+%2819%29.jpg",
+      "vip": false,
+      "listed_at": "2026-12-21T17:02:47.857000+00:00",
+      "discovered_at": "2026-12-21T22:47:27.249603+00:00"
+    },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/baby-brain-by-amy-williams-signed",
       "title": "Baby Brain by Amy Williams (Signed)",
@@ -585,6 +597,19 @@
       "est": "pos"
     },
     {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/invitation-from-a-dictator-hatchards-signed-edition/rory-clements/2001797015763",
+      "title": "Invitation from a Dictator: Hatchards Signed Edition by Rory Clements",
+      "author": "Rory Clements",
+      "price": "\u00a316.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/invitation-from-a-dictator-hatchards-signed-edition/rory-clements/2001797015763",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-16T17:20:51.373314+00:00",
+      "discovered_at": "2026-12-21T22:47:27.249603+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Linghams::https://linghams.co.uk/product/the-book-of-panto-signed/",
       "title": "The Book of Panto *SIGNED*",
       "author": "Craig Revel Horwood",
@@ -697,6 +722,19 @@
       "est": "pos"
     },
     {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/the-man-who-was-private-widdle-hatchards-signed-edition/roger-lewis/2001797015800",
+      "title": "The Man Who Was Private Widdle: Hatchards Signed Edition by Roger Lewis",
+      "author": "Roger Lewis",
+      "price": "\u00a314.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/the-man-who-was-private-widdle-hatchards-signed-edition/roger-lewis/2001797015800",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-16T10:40:01.888778+00:00",
+      "discovered_at": "2026-12-21T22:47:27.249603+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Linghams::https://linghams.co.uk/product/switzy-signed/",
       "title": "Switzy *SIGNED*",
       "author": "Emma Cline",
@@ -784,19 +822,6 @@
       "image": "https://cdn.waterstones.com/override/v1/medium/9781/7865/9781786543820.jpg",
       "vip": false,
       "listed_at": "2026-12-16T03:23:25.013101+00:00",
-      "discovered_at": "2026-12-20T18:04:36.654892+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Hatchards::https://www.hatchards.co.uk/book/murder-on-the-royal-crescent-hatchards-signed-edition/harriet-f-townson/2001797015732",
-      "title": "Murder on the Royal Crescent: Hatchards Signed Edition by Harriet F. Townson",
-      "author": "Harriet F. Townson",
-      "price": "\u00a316.99",
-      "shop": "Hatchards",
-      "url": "https://www.hatchards.co.uk/book/murder-on-the-royal-crescent-hatchards-signed-edition/harriet-f-townson/2001797015732",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
-      "vip": false,
-      "listed_at": "2026-12-16T02:24:12.165096+00:00",
       "discovered_at": "2026-12-20T18:04:36.654892+00:00",
       "est": "pos"
     },
@@ -1090,19 +1115,6 @@
       "image": "https://cdn.waterstones.com/override/v1/medium/9781/4087/9781408740316.jpg",
       "vip": false,
       "listed_at": "2026-12-15T08:02:49.192205+00:00",
-      "discovered_at": "2026-12-20T18:04:36.654892+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Hatchards::https://www.hatchards.co.uk/book/peck-and-peck-hatchards-signed-edition/bonnie-garmus/2001797015596",
-      "title": "Peck & Peck: Hatchards Signed Edition by Bonnie Garmus",
-      "author": "Bonnie Garmus",
-      "price": "\u00a322.00",
-      "shop": "Hatchards",
-      "url": "https://www.hatchards.co.uk/book/peck-and-peck-hatchards-signed-edition/bonnie-garmus/2001797015596",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
-      "vip": false,
-      "listed_at": "2026-12-15T06:33:59.920198+00:00",
       "discovered_at": "2026-12-20T18:04:36.654892+00:00",
       "est": "pos"
     },
@@ -1714,7 +1726,7 @@
       "id": "Hatchards::https://www.hatchards.co.uk/book/grenade/coco-mellors/9780008870188",
       "title": "Grenade by Coco Mellors",
       "author": "Coco Mellors",
-      "price": "\u00a318.99",
+      "price": "\u00a320.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/grenade/coco-mellors/9780008870188",
       "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
@@ -7254,12 +7266,12 @@
     },
     {
       "id": "Hatchards::https://www.hatchards.co.uk/book/the-castle/jon-ronson/2928377365059",
-      "title": "The Castle",
+      "title": "The Castle by Jon Ronson",
       "author": "Jon Ronson",
       "price": "\u00a320.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/the-castle/jon-ronson/2928377365059",
-      "image": "",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
       "vip": false,
       "listed_at": "2026-11-26T06:19:18.287545+00:00",
       "discovered_at": "2026-12-20T18:04:36.654892+00:00",
@@ -9480,18 +9492,6 @@
       "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/cecb6a38-a35e-43b2-8388-45b9ebfa0c03/Copy+of+Product+Template+-+Square+Promotional+Image+-+Updated+%2831%29.jpg",
       "vip": false,
       "listed_at": "2026-11-14T11:45:47.221000+00:00",
-      "discovered_at": "2026-11-14T12:01:57.608211+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-secret-of-secrets-by-dan-brown-signed",
-      "title": "The Secret of Secrets by Dan Brown (Signed)",
-      "author": "Dan Brown",
-      "price": "\u00a325.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/the-secret-of-secrets-by-dan-brown-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/03e9c2e2-ed7c-4b7b-87c0-76092cd98080/Copy+of+Product+Template+-+Book+-+2025-09-07T143937.747.jpg",
-      "vip": false,
-      "listed_at": "2026-11-14T11:28:07.861000+00:00",
       "discovered_at": "2026-11-14T12:01:57.608211+00:00"
     },
     {
@@ -11894,18 +11894,6 @@
       "discovered_at": "2026-12-13T02:22:02.457996+00:00"
     },
     {
-      "id": "British Library Shop::castles-a-fortified-history-of-the-world-signed-edition",
-      "title": "Castles: A Fortified History of the World (Signed Edition)",
-      "author": "",
-      "price": "\u00a330.00",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/castles-a-fortified-history-of-the-world-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/Castles9781035911974.png?v=1791987311",
-      "vip": false,
-      "listed_at": "2026-10-14T14:15:29+00:00",
-      "discovered_at": "2026-12-13T02:22:02.457996+00:00"
-    },
-    {
       "id": "British Library Shop::what-a-time-to-be-alive-scenes-from-a-strange-age-signed-edition",
       "title": "What a Time to Be Alive!: Scenes from a Strange Age (Signed Edition)",
       "author": "",
@@ -14038,18 +14026,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/TheKingofTigers_9780008768539.png?v=1790082682",
       "vip": false,
       "listed_at": "2026-09-22T13:11:45+00:00",
-      "discovered_at": "2026-12-13T02:22:02.457996+00:00"
-    },
-    {
-      "id": "British Library Shop::domesday-1-000-miles-on-foot-through-the-england-of-the-norman-conquest-signed-edition",
-      "title": "Domesday: 1,000 miles on foot through the England of the Norman Conquest (Signed Edition)",
-      "author": "",
-      "price": "\u00a325.00",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/domesday-1-000-miles-on-foot-through-the-england-of-the-norman-conquest-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/Domesday_9781803284989.png?v=1790081834",
-      "vip": false,
-      "listed_at": "2026-09-22T12:57:27+00:00",
       "discovered_at": "2026-12-13T02:22:02.457996+00:00"
     },
     {
@@ -17237,18 +17213,6 @@
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
-      "id": "Ivybridge Bookshop::9781398532243",
-      "title": "The Christmas Cracker Killer - Independent Edition with sprayed edge - Alexandra Benedict (Paperback) 08-10-2026",
-      "author": "Alexandra Benedict",
-      "price": "\u00a39.99",
-      "shop": "Ivybridge Bookshop",
-      "url": "https://www.ivybridgebookshop.com/products/9781398532243",
-      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781398532243.png?v=1785760069",
-      "vip": false,
-      "listed_at": "2026-08-01T14:48:47+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
       "id": "Ivybridge Bookshop::9781398514188",
       "title": "The Future Starts With Us - Signed First Edition - Gordon Brown (Hardback) 01-09-2026",
       "author": "Gordon Brown",
@@ -18881,18 +18845,6 @@
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
-      "id": "Cleeve Bookshop::9781803512730",
-      "title": "Doom Painting - Signed First Indie Edition with Sprayed Edge",
-      "author": "",
-      "price": "\u00a318.00",
-      "shop": "Cleeve Bookshop",
-      "url": "https://thecleevebookshop.co.uk/products/9781803512730",
-      "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/doom-painting-signed-first-indie-edition-with-sprayed-edge-5940688.jpg?v=1787188834",
-      "vip": false,
-      "listed_at": "2026-07-07T09:07:02+00:00",
-      "discovered_at": "2026-11-10T14:31:34.774946+00:00"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-rolling-year-by-dr-hannah-french-signed",
       "title": "The Rolling Year by Dr Hannah French (Signed)",
       "author": "Dr Hannah French",
@@ -19875,18 +19827,6 @@
       "vip": false,
       "listed_at": "2026-06-18T16:34:21.669000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
-      "id": "British Library Shop::dogs-on-dates-signed-edition",
-      "title": "Dogs on Dates (Signed Edition)",
-      "author": "",
-      "price": "\u00a316.99",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/dogs-on-dates-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/Dogs_on_Dates_by_Luke_Healy.png?v=1782207423",
-      "vip": false,
-      "listed_at": "2026-06-18T15:55:49+00:00",
-      "discovered_at": "2026-12-13T02:22:02.457996+00:00"
     },
     {
       "id": "British Library Shop::minor-black-figures-signed-edition",
@@ -21188,7 +21128,7 @@
       "id": "Cleeve Bookshop::9781529963809",
       "title": "The Recovery House - Signed First Edition",
       "author": "",
-      "price": "\u00a316.99",
+      "price": "\u00a313.99",
       "shop": "Cleeve Bookshop",
       "url": "https://thecleevebookshop.co.uk/products/9781529963809",
       "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/the-recovery-house-signed-first-edition-5796746.jpg?v=1787190088",
@@ -21644,7 +21584,7 @@
       "id": "Cleeve Bookshop::9780008545581",
       "title": "Claws Out! - Signed First Edition",
       "author": "",
-      "price": "\u00a318.00",
+      "price": "\u00a316.00",
       "shop": "Cleeve Bookshop",
       "url": "https://thecleevebookshop.co.uk/products/9780008545581",
       "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/claws-out-signed-first-edition-5122111.jpg?v=1787190580",
@@ -26703,6 +26643,18 @@
       "vip": false,
       "listed_at": "2026-03-06T12:36:58+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
+    },
+    {
+      "id": "Cleeve Bookshop::red-dwarf-titan",
+      "title": "Red Dwarf: Titan - Signed First Edition",
+      "author": "",
+      "price": "\u00a321.00",
+      "shop": "Cleeve Bookshop",
+      "url": "https://thecleevebookshop.co.uk/products/red-dwarf-titan",
+      "image": "https://cdn.shopify.com/s/files/1/0758/0729/3737/files/red-dwarf-titan-signed-first-edition-9660937.jpg?v=1787534855",
+      "vip": false,
+      "listed_at": "2026-03-06T11:18:32+00:00",
+      "discovered_at": "2026-12-21T22:47:27.249603+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/brawler-signed-copy/",
