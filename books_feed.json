@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-22T22:38:30.635750+00:00",
-  "total_available": 2496,
+  "last_updated": "2026-12-23T02:55:06.685170+00:00",
+  "total_available": 2495,
   "shop_status": {
     "Goldsboro Books": "9 items",
     "Rare Mags": "3 items",
     "Porty Books": "13 items",
     "Backstory London (Signed & Dedicated)": "51 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "234 items",
+    "British Library Shop": "233 items",
     "Cleeve Bookshop": "109 items",
     "Ivybridge Bookshop": "160 items",
     "Perkology Books": "31 items",
     "Bookstation (Ireland)": "3 items",
     "Biggles Stones": "2 items",
     "London Review Bookshop": "22 items",
-    "Little Apple Bookshop": "34 items",
+    "Little Apple Bookshop": "33 items",
     "Hewson Books": "34 items",
     "Station Books": "0 items",
     "Booka Bookshop": "281 items",
@@ -22,7 +22,7 @@
     "West End Lane Books": "950 items",
     "Linghams": "224 items via feed (as of 2026-12-22T08:11:22.980229+00:00)",
     "Foyles": "93 items via feed (as of 2026-12-22T12:13:16.297914+00:00)",
-    "Waterstones": "133 items via feed (as of 2026-12-22T12:13:16.297914+00:00)",
+    "Waterstones": "134 items via feed (as of 2026-12-23T00:13:26.869965+00:00)",
     "Hatchards": "98 items via feed (as of 2026-12-22T16:14:18.833306+00:00)"
   },
   "books": [
@@ -7099,6 +7099,19 @@
       "est": "pos"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/the-sixth-faction/veronica-roth/9780008848859",
+      "title": "The Sixth Faction",
+      "author": "Veronica Roth",
+      "price": "\u00a318.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/the-sixth-faction/veronica-roth/9780008848859",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9780/0088/9780008848859.jpg",
+      "vip": false,
+      "listed_at": "2026-11-28T23:09:26.386663+00:00",
+      "discovered_at": "2026-12-23T02:55:06.685170+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Linghams::https://linghams.co.uk/product/esther-is-now-following-you-signed-with-a-free-tote/",
       "title": "Esther Is Now Following You *Signed with a free tote*",
       "author": "Tanya Sweeney",
@@ -11943,18 +11956,6 @@
       "discovered_at": "2026-12-13T02:22:02.457996+00:00"
     },
     {
-      "id": "British Library Shop::all-aboard-tales-from-a-yorkshire-steam-railway-signed-edition",
-      "title": "ALL ABOARD!: Tales from a Yorkshire Steam Railway (Signed Edition)",
-      "author": "",
-      "price": "\u00a325.00",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/all-aboard-tales-from-a-yorkshire-steam-railway-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/AllAboard.png?v=1791990090",
-      "vip": false,
-      "listed_at": "2026-10-14T15:01:57+00:00",
-      "discovered_at": "2026-12-13T02:22:02.457996+00:00"
-    },
-    {
       "id": "British Library Shop::velvet-knife-signed-edition",
       "title": "Velvet Knife (Signed Edition)",
       "author": "",
@@ -14138,19 +14139,6 @@
       "discovered_at": "2026-10-18T16:36:05.456626+00:00"
     },
     {
-      "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/rupi-kaur-love-poems-signed-bookplate-edition-hardback",
-      "title": "Rupi Kaur - Love Poems (SIGNED BOOKPLATE EDITION) (HARDBACK)",
-      "author": "Love Poems",
-      "price": "\u00a315.99",
-      "shop": "Little Apple Bookshop",
-      "url": "https://www.littleapplebookshop.co.uk/product-page/rupi-kaur-love-poems-signed-bookplate-edition-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_012e46fe7ac046a9b17820a19ae56d98~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-09-22T11:33:07.923767+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/birth-of-a-culture-signed-copy/",
       "title": "Birth of a Culture \u2013 Signed Copy",
       "author": "",
@@ -14349,7 +14337,7 @@
       "price": "\u00a325.00",
       "shop": "Little Apple Bookshop",
       "url": "https://www.littleapplebookshop.co.uk/product-page/edward-tudor-pole-the-pen-is-mightier-signed-copy-hardback",
-      "image": "https://static.wixstatic.com/media/01f334_d341085216b0403b8e7a5dfb7028a06f~mv2.jpg",
+      "image": "https://static.wixstatic.com/media/01f334_012e46fe7ac046a9b17820a19ae56d98~mv2.jpg",
       "vip": false,
       "listed_at": "2026-09-20T23:33:07.923767+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00",
