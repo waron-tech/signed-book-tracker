@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-23T16:46:41.143572+00:00",
-  "total_available": 2590,
+  "last_updated": "2026-12-23T21:43:20.177428+00:00",
+  "total_available": 2594,
   "shop_status": {
     "Goldsboro Books": "9 items",
     "Rare Mags": "3 items",
     "Porty Books": "13 items",
     "Backstory London (Signed & Dedicated)": "50 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "230 items",
+    "British Library Shop": "229 items",
     "Cleeve Bookshop": "108 items",
     "Ivybridge Bookshop": "160 items",
     "Perkology Books": "31 items",
@@ -19,13 +19,26 @@
     "Station Books": "0 items",
     "Booka Bookshop": "280 items",
     "Coles Books": "12 items",
-    "West End Lane Books": "957 items",
+    "West End Lane Books": "961 items",
     "Linghams": "224 items via feed (as of 2026-12-23T08:14:51.049202+00:00)",
-    "Foyles": "116 items via feed (as of 2026-12-23T16:18:00.970187+00:00)",
+    "Foyles": "117 items via feed (as of 2026-12-23T20:15:38.524664+00:00)",
     "Waterstones": "205 items via feed (as of 2026-12-23T16:18:00.970187+00:00)",
     "Hatchards": "98 items via feed (as of 2026-12-23T16:18:00.970187+00:00)"
   },
   "books": [
+    {
+      "id": "Foyles::https://www.foyles.co.uk/book/only-children/ottessa-moshfegh/2928377417185",
+      "title": "Only Children",
+      "author": "Ottessa Moshfegh",
+      "price": "\u00a318.99",
+      "shop": "Foyles",
+      "url": "https://www.foyles.co.uk/book/only-children/ottessa-moshfegh/2928377417185",
+      "image": "",
+      "vip": true,
+      "listed_at": "2026-12-23T21:43:20.177428+00:00",
+      "discovered_at": "2026-12-23T21:43:20.177428+00:00",
+      "est": "seen"
+    },
     {
       "id": "Foyles::https://www.foyles.co.uk/book/the-protector/james-patterson/2928377408282",
       "title": "The Protector",
@@ -10610,7 +10623,7 @@
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-house-of-dust-by-russell-franklin-signed",
-      "title": "The House of Dust by Russell Franklin (Signed)",
+      "title": "The House of Dusk by Russell Franklin (Signed)",
       "author": "Russell Franklin",
       "price": "\u00a314.99",
       "shop": "West End Lane Books",
@@ -15250,18 +15263,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/ColdSunset_9780241761090.png?v=1787753725",
       "vip": false,
       "listed_at": "2026-09-22T13:30:25+00:00",
-      "discovered_at": "2026-12-13T02:22:02.457996+00:00"
-    },
-    {
-      "id": "British Library Shop::the-bridge",
-      "title": "The Bridge (Signed Edition)",
-      "author": "",
-      "price": "\u00a312.99",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/the-bridge",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/TheBridgeSigned_9781037418525.png?v=1790247594",
-      "vip": false,
-      "listed_at": "2026-09-22T13:30:14+00:00",
       "discovered_at": "2026-12-13T02:22:02.457996+00:00"
     },
     {
@@ -23884,6 +23885,18 @@
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-wizard-of-prog-by-rick-wakeman-signed",
+      "title": "The Wizard of Prog by Rick Wakeman (Signed)",
+      "author": "Rick Wakeman",
+      "price": "\u00a322.00",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/the-wizard-of-prog-by-rick-wakeman-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/075d473a-74ef-4dd3-8dcc-cac302067ba2/Copy+of+Product+Template+-+Square+Promotional+Image+-+Updated+%2817%29.jpg",
+      "vip": false,
+      "listed_at": "2026-05-18T08:00:49.308000+00:00",
+      "discovered_at": "2026-12-23T21:43:20.177428+00:00"
+    },
+    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/dean-atta-ya-book-bundle-signed",
       "title": "Dean Atta YA Book Bundle (Signed)",
       "author": "",
@@ -26402,6 +26415,18 @@
       "vip": false,
       "listed_at": "2026-03-28T12:32:11+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/transcription-by-ben-lerner-signed",
+      "title": "Transcription by Ben Lerner (Signed)",
+      "author": "Ben Lerner",
+      "price": "\u00a314.99",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/transcription-by-ben-lerner-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/afad9692-16e0-43f1-a20f-567b6853a37e/Website+Listing+Template+-+Book+%2833%29.jpg",
+      "vip": true,
+      "listed_at": "2026-03-27T16:00:55.173000+00:00",
+      "discovered_at": "2026-12-23T21:43:20.177428+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/flora-culture-how-flowers-shape-our-world-by-christin-geall-signed",
@@ -30364,6 +30389,18 @@
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-savage-landscape-by-cal-flyn-signed",
+      "title": "The Savage Landscape by Cal Flyn (Signed)",
+      "author": "Cal Flyn",
+      "price": "\u00a322.00",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/the-savage-landscape-by-cal-flyn-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/178439c5-f81b-4c46-888b-f25f675b9e79/Copy+of+Product+Template+-+Book+-+2026-01-23T173333.950.jpg",
+      "vip": false,
+      "listed_at": "2026-01-23T17:35:10.580000+00:00",
+      "discovered_at": "2026-12-23T21:43:20.177428+00:00"
+    },
+    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/an-unlikely-visitor-by-joanna-cannon-signed",
       "title": "An Unlikely Visitor by Joanna Cannon (Signed)",
       "author": "Joanna Cannon",
@@ -31106,6 +31143,18 @@
       "vip": false,
       "listed_at": "2026-01-16T19:15:38.396000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/suckerfish-by-ashani-lewis-signed",
+      "title": "Suckerfish by Ashani Lewis (Signed)",
+      "author": "Ashani Lewis",
+      "price": "\u00a320.00",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/suckerfish-by-ashani-lewis-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/c042ab61-604d-45ef-b99d-adc60e0382fd/Copy+of+Product+Template+-+Book+-+2026-01-16T122712.599.jpg",
+      "vip": false,
+      "listed_at": "2026-01-16T12:34:29.164000+00:00",
+      "discovered_at": "2026-12-23T21:43:20.177428+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/a-heist-before-bedtime-by-richard-coles-signed",
