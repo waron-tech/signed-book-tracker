@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T01:56:00.991076+00:00",
-  "total_available": 2595,
+  "last_updated": "2026-12-24T08:05:34.163926+00:00",
+  "total_available": 2593,
   "shop_status": {
     "Goldsboro Books": "9 items",
     "Rare Mags": "3 items",
@@ -19,7 +19,7 @@
     "Station Books": "0 items",
     "Booka Bookshop": "280 items",
     "Coles Books": "12 items",
-    "West End Lane Books": "961 items",
+    "West End Lane Books": "959 items",
     "Linghams": "224 items via feed (as of 2026-12-23T08:14:51.049202+00:00)",
     "Foyles": "117 items via feed (as of 2026-12-23T20:15:38.524664+00:00)",
     "Waterstones": "206 items via feed (as of 2026-12-24T00:17:13.990149+00:00)",
@@ -6551,18 +6551,6 @@
       "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/cdb2580b-2c32-43fa-973e-a8b39aa758fc/Untitled+design+%2855%29.jpg",
       "vip": false,
       "listed_at": "2026-12-03T12:41:18.620000+00:00",
-      "discovered_at": "2026-12-03T16:52:06.165379+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/john-of-john-by-douglas-stuart-signed",
-      "title": "John of John by Douglas Stuart (Signed)",
-      "author": "Douglas Stuart",
-      "price": "\u00a320.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/john-of-john-by-douglas-stuart-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/623d58f3-914b-4d50-8cee-bf97312f1921/Copy+of+Product+Template+-+Book+-+2025-11-18T144312.389.jpg",
-      "vip": true,
-      "listed_at": "2026-12-03T12:27:10.425000+00:00",
       "discovered_at": "2026-12-03T16:52:06.165379+00:00"
     },
     {
@@ -16431,18 +16419,6 @@
       "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/f70c45c4-b59e-42d5-8e6c-83be3284adde/Website+Listing+Template+-+Book+-+2026-09-08T131030.521.jpg",
       "vip": false,
       "listed_at": "2026-09-08T12:12:25.555000+00:00",
-      "discovered_at": "2026-10-18T15:33:34.246579+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/solace-in-winter-by-mary-lawson-signed",
-      "title": "Solace in Winter by Mary Lawson (Signed)",
-      "author": "Mary Lawson",
-      "price": "\u00a318.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/solace-in-winter-by-mary-lawson-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/a2b7e248-fdea-4cef-8a6d-fd71ddcc1425/Website+Listing+Template+-+Book+%2898%29.jpg",
-      "vip": false,
-      "listed_at": "2026-09-08T11:50:54.315000+00:00",
       "discovered_at": "2026-10-18T15:33:34.246579+00:00"
     },
     {
