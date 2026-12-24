@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T15:39:42.518899+00:00",
+  "last_updated": "2026-12-24T20:51:16.152913+00:00",
   "total_available": 2591,
   "shop_status": {
     "Goldsboro Books": "9 items",
@@ -17,13 +17,13 @@
     "Little Apple Bookshop": "33 items",
     "Hewson Books": "34 items",
     "Station Books": "0 items",
-    "Booka Bookshop": "279 items",
+    "Booka Bookshop": "278 items",
     "Coles Books": "12 items",
-    "West End Lane Books": "959 items",
+    "West End Lane Books": "960 items",
     "Waterstones": "205 items via feed (as of 2026-12-24T12:16:11.919713+00:00)",
-    "Linghams": "224 items via feed (as of 2026-12-23T08:14:51.049202+00:00)",
-    "Foyles": "117 items via feed (as of 2026-12-23T20:15:38.524664+00:00)",
-    "Hatchards": "98 items via feed (as of 2026-12-23T16:18:00.970187+00:00)"
+    "Linghams": "224 items via feed (as of 2026-12-24T20:16:35.169725+00:00)",
+    "Foyles": "117 items via feed (as of 2026-12-24T20:16:35.169725+00:00)",
+    "Hatchards": "98 items via feed (as of 2026-12-24T20:16:35.169725+00:00)"
   },
   "books": [
     {
@@ -775,19 +775,6 @@
       "est": "seen"
     },
     {
-      "id": "Foyles::https://www.foyles.co.uk/book/baby-grandpa/julia-donaldson/2928377410025",
-      "title": "Baby Grandpa",
-      "author": "Julia Donaldson",
-      "price": "\u00a314.99",
-      "shop": "Foyles",
-      "url": "https://www.foyles.co.uk/book/baby-grandpa/julia-donaldson/2928377410025",
-      "image": "",
-      "vip": false,
-      "listed_at": "2026-12-23T16:46:41.143572+00:00",
-      "discovered_at": "2026-12-23T16:46:41.143572+00:00",
-      "est": "seen"
-    },
-    {
       "id": "Foyles::https://www.foyles.co.uk/book/happy-life/ois-n-mckenna/9780008874049",
       "title": "Happy Life",
       "author": "Ois N Mckenna",
@@ -801,13 +788,26 @@
       "est": "seen"
     },
     {
+      "id": "Foyles::https://www.foyles.co.uk/book/baby-grandpa/julia-donaldson/2928377410025",
+      "title": "Baby Grandpa",
+      "author": "Julia Donaldson",
+      "price": "\u00a314.99",
+      "shop": "Foyles",
+      "url": "https://www.foyles.co.uk/book/baby-grandpa/julia-donaldson/2928377410025",
+      "image": "",
+      "vip": false,
+      "listed_at": "2026-12-23T16:46:41.143572+00:00",
+      "discovered_at": "2026-12-23T16:46:41.143572+00:00",
+      "est": "seen"
+    },
+    {
       "id": "Foyles::https://www.foyles.co.uk/book/conspiracy/robert-harris/2928377420093",
       "title": "Conspiracy",
       "author": "Robert Harris",
       "price": "\u00a325.00",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/conspiracy/robert-harris/2928377420093",
-      "image": "https://cdn.foyles.co.uk/override/v1/large/2928/3774/2928377420093_3.jpg",
+      "image": "",
       "vip": false,
       "listed_at": "2026-12-23T16:46:41.143572+00:00",
       "discovered_at": "2026-12-23T16:46:41.143572+00:00",
@@ -840,12 +840,12 @@
       "est": "seen"
     },
     {
-      "id": "Foyles::https://www.foyles.co.uk/book/brothers-and-sisters/tara-westover/9780008885953",
-      "title": "Brothers and Sisters",
-      "author": "Tara Westover",
-      "price": "\u00a320.00",
+      "id": "Foyles::https://www.foyles.co.uk/book/the-perfect-lie/lisa-jewell/2928377414511",
+      "title": "The Perfect Lie",
+      "author": "Lisa Jewell",
+      "price": "\u00a322.00",
       "shop": "Foyles",
-      "url": "https://www.foyles.co.uk/book/brothers-and-sisters/tara-westover/9780008885953",
+      "url": "https://www.foyles.co.uk/book/the-perfect-lie/lisa-jewell/2928377414511",
       "image": "",
       "vip": false,
       "listed_at": "2026-12-23T16:46:41.143572+00:00",
@@ -853,12 +853,12 @@
       "est": "seen"
     },
     {
-      "id": "Foyles::https://www.foyles.co.uk/book/the-perfect-lie/lisa-jewell/2928377414511",
-      "title": "The Perfect Lie",
-      "author": "Lisa Jewell",
-      "price": "\u00a322.00",
+      "id": "Foyles::https://www.foyles.co.uk/book/brothers-and-sisters/tara-westover/9780008885953",
+      "title": "Brothers and Sisters",
+      "author": "Tara Westover",
+      "price": "\u00a320.00",
       "shop": "Foyles",
-      "url": "https://www.foyles.co.uk/book/the-perfect-lie/lisa-jewell/2928377414511",
+      "url": "https://www.foyles.co.uk/book/brothers-and-sisters/tara-westover/9780008885953",
       "image": "",
       "vip": false,
       "listed_at": "2026-12-23T16:46:41.143572+00:00",
@@ -2296,7 +2296,7 @@
       "price": "\u00a325.00",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/hello-again/gabor-mat/2928377418199",
-      "image": "",
+      "image": "https://cdn.foyles.co.uk/override/v1/large/2928/3774/2928377418199_3.jpg",
       "vip": false,
       "listed_at": "2026-12-15T08:17:43.212538+00:00",
       "discovered_at": "2026-12-23T16:46:41.143572+00:00",
@@ -3373,18 +3373,6 @@
       "listed_at": "2026-12-12T09:10:15.429286+00:00",
       "discovered_at": "2026-12-23T16:46:41.143572+00:00",
       "est": "pos"
-    },
-    {
-      "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/michael-signed-independent-bookshop-edition/",
-      "title": "Michael \u2013 Signed Copy",
-      "author": "",
-      "price": "\u00a322.00",
-      "shop": "Booka Bookshop",
-      "url": "https://www.bookabookshop.co.uk/shop/michael-signed-independent-bookshop-edition/",
-      "image": "https://www.bookabookshop.co.uk/wp-content/uploads/2026/09/MICHAEL-scaled.png",
-      "vip": false,
-      "listed_at": "2026-12-12T09:00:13+00:00",
-      "discovered_at": "2026-12-23T16:46:41.143572+00:00"
     },
     {
       "id": "Foyles::https://www.foyles.co.uk/book/my-story/valentino-rossi/9781408740316",
@@ -6709,7 +6697,7 @@
       "price": "\u00a316.99",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/finding-my-way/malala-yousafzai/9781526369468",
-      "image": "https://cdn.foyles.co.uk/override/v1/large/9781/5263/9781526369468_3.jpg",
+      "image": "",
       "vip": false,
       "listed_at": "2026-12-03T05:48:45.281503+00:00",
       "discovered_at": "2026-12-23T16:46:41.143572+00:00",
@@ -7248,7 +7236,7 @@
     {
       "id": "Linghams::https://linghams.co.uk/product/signed-a-far-flung-life-m-l-stedman/",
       "title": "SIGNED | A Far-Flung Life | M L Stedman",
-      "author": "",
+      "author": "M L Stedman",
       "price": "\u00a320.00",
       "shop": "Linghams",
       "url": "https://linghams.co.uk/product/signed-a-far-flung-life-m-l-stedman/",
@@ -9696,7 +9684,7 @@
       "price": "\u00a316.99",
       "shop": "Foyles",
       "url": "https://www.foyles.co.uk/book/each-leaf-each-curve-of-stem/victoria-mackenzie/9781037218019",
-      "image": "",
+      "image": "https://cdn.foyles.co.uk/override/v1/large/9781/0372/9781037218019_3.jpg",
       "vip": false,
       "listed_at": "2026-11-25T07:52:53.557365+00:00",
       "discovered_at": "2026-12-23T16:46:41.143572+00:00",
@@ -18615,6 +18603,18 @@
       "vip": false,
       "listed_at": "2026-07-30T13:23:46.529000+00:00",
       "discovered_at": "2026-10-18T15:33:34.246579+00:00"
+    },
+    {
+      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/rituals-by-tim-downie-signed",
+      "title": "Rituals: A Folk Journey Through The British Isles by Tim Downie (Signed)",
+      "author": "Tim Downie",
+      "price": "\u00a322.00",
+      "shop": "West End Lane Books",
+      "url": "https://www.welbooks.co.uk/shop/p/rituals-by-tim-downie-signed",
+      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/f8f7285f-3fc4-445b-8a86-7810234b89f4/Website+Listing+Template+-+Book+%2824%29.jpg",
+      "vip": false,
+      "listed_at": "2026-07-30T12:57:00.831000+00:00",
+      "discovered_at": "2026-12-24T20:51:16.152913+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/lumi-and-the-wolf-by-lottie-saahko-signed",
