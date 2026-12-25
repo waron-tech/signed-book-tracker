@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T00:58:29.188684+00:00",
-  "total_available": 2592,
+  "last_updated": "2026-12-25T07:25:23.526688+00:00",
+  "total_available": 2596,
   "shop_status": {
     "Goldsboro Books": "9 items",
     "Rare Mags": "3 items",
@@ -23,9 +23,61 @@
     "Waterstones": "205 items via feed (as of 2026-12-24T12:16:11.919713+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-24T20:16:35.169725+00:00)",
     "Foyles": "117 items via feed (as of 2026-12-24T20:16:35.169725+00:00)",
-    "Hatchards": "99 items via feed (as of 2026-12-25T00:21:09.108829+00:00)"
+    "Hatchards": "103 items via feed (as of 2026-12-25T04:18:06.450440+00:00)"
   },
   "books": [
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/redwood-hatchards-signed-edition/ben-macintyre/2001797015923",
+      "title": "Redwood: Hatchards Signed Edition by Ben Macintyre",
+      "author": "Ben Macintyre",
+      "price": "\u00a325.00",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/redwood-hatchards-signed-edition/ben-macintyre/2001797015923",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-25T07:25:23.526688+00:00",
+      "discovered_at": "2026-12-25T07:25:23.526688+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/private-eye-annual-2026-hatchards-signed-edition/ian-hislop/2001797015961",
+      "title": "Private Eye Annual 2026: Hatchards Signed Edition by Ian Hislop",
+      "author": "Ian Hislop",
+      "price": "\u00a312.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/private-eye-annual-2026-hatchards-signed-edition/ian-hislop/2001797015961",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-25T07:25:23.526688+00:00",
+      "discovered_at": "2026-12-25T07:25:23.526688+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/1967-the-world-of-brian-epstein-and-the-beatles-hatchards-signed-edition/gary-kemp/2001797016029",
+      "title": "1967 \u2013 The World of Brian Epstein and The Beatles: Hatchards Signed Edition by Gary Kemp",
+      "author": "Gary Kemp, Simon Halfon",
+      "price": "\u00a325.00",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/1967-the-world-of-brian-epstein-and-the-beatles-hatchards-signed-edition/gary-kemp/2001797016029",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-25T07:25:23.526688+00:00",
+      "discovered_at": "2026-12-25T07:25:23.526688+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/strangers-hatchards-signed-edition/belle-burden/2001797015855",
+      "title": "Strangers: Hatchards Signed Edition by Belle Burden",
+      "author": "Belle Burden",
+      "price": "\u00a318.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/strangers-hatchards-signed-edition/belle-burden/2001797015855",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-25T07:25:23.526688+00:00",
+      "discovered_at": "2026-12-25T07:25:23.526688+00:00",
+      "est": "seen"
+    },
     {
       "id": "Hatchards::https://www.hatchards.co.uk/book/nights-out-in-the-kitchen-hatchards-signed-edition/jay-rayner/2001797015282",
       "title": "Nights Out in the Kitchen: Hatchards Signed Edition by Jay Rayner",
