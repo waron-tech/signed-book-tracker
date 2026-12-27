@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T22:12:43.776843+00:00",
-  "total_available": 2589,
+  "last_updated": "2026-12-27T01:29:30.896551+00:00",
+  "total_available": 2590,
   "shop_status": {
     "Goldsboro Books": "9 items",
     "Rare Mags": "3 items",
@@ -23,7 +23,7 @@
     "Waterstones": "206 items via feed (as of 2026-12-26T12:22:53.272569+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-26T20:21:25.040460+00:00)",
     "Foyles": "117 items via feed (as of 2026-12-26T20:21:25.040460+00:00)",
-    "Hatchards": "103 items via feed (as of 2026-12-26T04:18:47.701673+00:00)"
+    "Hatchards": "104 items via feed (as of 2026-12-27T00:20:27.019073+00:00)"
   },
   "books": [
     {
@@ -1166,6 +1166,19 @@
       "vip": false,
       "listed_at": "2026-12-20T10:59:32.572143+00:00",
       "discovered_at": "2026-12-23T16:46:41.143572+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/i-am-wishing-every-minute-for-christmas/lauren-child/2928377354114",
+      "title": "I am Wishing Every Minute for Christmas by Lauren Child",
+      "author": "Lauren Child",
+      "price": "\u00a312.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/i-am-wishing-every-minute-for-christmas/lauren-child/2928377354114",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-20T10:15:40.127320+00:00",
+      "discovered_at": "2026-12-27T01:29:30.896551+00:00",
       "est": "pos"
     },
     {
