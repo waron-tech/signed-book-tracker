@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-27T23:03:31.067325+00:00",
-  "total_available": 2586,
+  "last_updated": "2026-12-28T02:49:44.881858+00:00",
+  "total_available": 2584,
   "shop_status": {
     "Goldsboro Books": "9 items",
     "Rare Mags": "3 items",
     "Porty Books": "13 items",
     "Backstory London (Signed & Dedicated)": "50 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "229 items",
+    "British Library Shop": "228 items",
     "Cleeve Bookshop": "108 items",
     "Ivybridge Bookshop": "159 items",
     "Perkology Books": "30 items",
@@ -20,7 +20,7 @@
     "Booka Bookshop": "273 items",
     "Coles Books": "12 items",
     "West End Lane Books": "955 items",
-    "Waterstones": "206 items via feed (as of 2026-12-27T20:22:18.703707+00:00)",
+    "Waterstones": "205 items via feed (as of 2026-12-28T00:21:20.875011+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-27T20:22:18.703707+00:00)",
     "Foyles": "117 items via feed (as of 2026-12-27T20:22:18.703707+00:00)",
     "Hatchards": "103 items via feed (as of 2026-12-27T04:19:30.311747+00:00)"
@@ -3502,19 +3502,6 @@
       "vip": false,
       "listed_at": "2026-12-12T06:16:41.143572+00:00",
       "discovered_at": "2026-12-23T16:46:41.143572+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/once-there-were-heroes/philip-c-quaintrell/9781836980452",
-      "title": "Once There Were Heroes",
-      "author": "Philip C Quaintrell",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/once-there-were-heroes/philip-c-quaintrell/9781836980452",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8369/9781836980452.jpg",
-      "vip": false,
-      "listed_at": "2026-12-12T05:55:56.698393+00:00",
-      "discovered_at": "2026-12-27T23:03:31.067325+00:00",
       "est": "pos"
     },
     {
@@ -13435,18 +13422,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/AHistoryoftheWorldin10wars_9780857509383.png?v=1791980553",
       "vip": false,
       "listed_at": "2026-10-14T12:22:51+00:00",
-      "discovered_at": "2026-12-13T02:22:02.457996+00:00"
-    },
-    {
-      "id": "British Library Shop::o-now-signed-edition",
-      "title": "O Now! (Signed Edition)",
-      "author": "",
-      "price": "\u00a39.99",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/o-now-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/onow_9781037203534.png?v=1791980204",
-      "vip": false,
-      "listed_at": "2026-10-14T12:17:14+00:00",
       "discovered_at": "2026-12-13T02:22:02.457996+00:00"
     },
     {
