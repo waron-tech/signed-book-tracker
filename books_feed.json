@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T21:08:47.214552+00:00",
-  "total_available": 2582,
+  "last_updated": "2026-12-29T03:40:37.584737+00:00",
+  "total_available": 2583,
   "shop_status": {
     "Goldsboro Books": "9 items",
     "Rare Mags": "3 items",
@@ -18,14 +18,27 @@
     "Hewson Books": "35 items",
     "Station Books": "0 items",
     "Booka Bookshop": "271 items",
-    "Coles Books": "12 items",
+    "Coles Books": "ERROR: 403 Client Error: Forbidden for url: https://coles-books.co.uk/signed/books?product_list_order=created_at",
     "West End Lane Books": "954 items",
-    "Waterstones": "205 items via feed (as of 2026-12-28T20:23:05.973272+00:00)",
+    "Waterstones": "206 items via feed (as of 2026-12-29T00:23:23.955512+00:00)",
     "Foyles": "117 items via feed (as of 2026-12-28T20:23:05.973272+00:00)",
     "Hatchards": "104 items via feed (as of 2026-12-28T20:23:05.973272+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-28T20:23:05.973272+00:00)"
   },
   "books": [
+    {
+      "id": "Hewson Books::https://www.hewsonbooks.co.uk/product-page/henry-tudor-must-die",
+      "title": "Henry Tudor Must Die",
+      "author": "",
+      "price": "\u00a310.99",
+      "shop": "Hewson Books",
+      "url": "https://www.hewsonbooks.co.uk/product-page/henry-tudor-must-die",
+      "image": "https://static.wixstatic.com/media/cf7295_4087da9e5d8847769023d142d70f0fbf~mv2.jpg",
+      "vip": false,
+      "listed_at": "2026-12-29T03:40:37.584737+00:00",
+      "discovered_at": "2026-12-29T03:40:37.584737+00:00",
+      "est": "seen"
+    },
     {
       "id": "Waterstones::https://www.waterstones.com/book/impunity/kamila-shamsie/9781037218767",
       "title": "Impunity",
@@ -59,7 +72,7 @@
       "price": "\u00a320.00",
       "shop": "Hewson Books",
       "url": "https://www.hewsonbooks.co.uk/product-page/the-city-of-echoes-signed",
-      "image": "https://static.wixstatic.com/media/cf7295_f2a4b1d0e5d245508bc2604a4bdad029~mv2.jpg",
+      "image": "https://static.wixstatic.com/media/cf7295_1fb0efbcdac642a59d817747c2ecb9d2~mv2.jpg",
       "vip": false,
       "listed_at": "2026-12-27T14:47:41.425530+00:00",
       "discovered_at": "2026-12-27T14:47:41.425530+00:00",
@@ -4663,6 +4676,19 @@
       "est": "pos"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/once-there-were-heroes/philip-c-quaintrell/9781836980452",
+      "title": "Once There Were Heroes",
+      "author": "Philip C Quaintrell",
+      "price": "\u00a325.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/once-there-were-heroes/philip-c-quaintrell/9781836980452",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8369/9781836980452.jpg",
+      "vip": false,
+      "listed_at": "2026-12-13T07:24:18.943960+00:00",
+      "discovered_at": "2026-12-29T03:40:37.584737+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Waterstones::https://www.waterstones.com/book/the-blood-plagues/anavrin-jay/9781399648837",
       "title": "The Blood Plagues",
       "author": "Anavrin Jay",
@@ -6900,19 +6926,6 @@
       "vip": false,
       "listed_at": "2026-12-07T07:26:55.995040+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Hewson Books::https://www.hewsonbooks.co.uk/product-page/grand-the-autobiography-of-gromit-by-nick-park",
-      "title": "Grand: The Autobiography of Gromit ***signed*** by Nick Park",
-      "author": "Nick Park",
-      "price": "\u00a322.00",
-      "shop": "Hewson Books",
-      "url": "https://www.hewsonbooks.co.uk/product-page/grand-the-autobiography-of-gromit-by-nick-park",
-      "image": "https://static.wixstatic.com/media/cf7295_176197f53fe442818ce494ff4d22f573~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-12-07T06:06:33.383336+00:00",
-      "discovered_at": "2026-12-16T19:43:51.221174+00:00",
       "est": "pos"
     },
     {
@@ -13081,7 +13094,7 @@
       "price": "\u00a325.00",
       "shop": "Hewson Books",
       "url": "https://www.hewsonbooks.co.uk/product-page/a-court-of-splintered-harmony-by-sarah-j-maas",
-      "image": "https://static.wixstatic.com/media/cf7295_a609d3ac2d324283aff5e70c16bdbde6~mv2.jpg",
+      "image": "https://static.wixstatic.com/media/cf7295_176197f53fe442818ce494ff4d22f573~mv2.jpg",
       "vip": false,
       "listed_at": "2026-10-15T17:33:07.923767+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00",
@@ -26943,7 +26956,7 @@
       "id": "Bookstation (Ireland)::where-are-the-kings",
       "title": "Where Are the Kings | Donal Ryan | 2026",
       "author": "Donal Ryan",
-      "price": "\u00a314.99",
+      "price": "\u00a312.99",
       "shop": "Bookstation (Ireland)",
       "url": "https://bookstation.ie/products/where-are-the-kings",
       "image": "https://cdn.shopify.com/s/files/1/0939/6181/4281/files/WherearetheKings.jpg?v=1773835259",
