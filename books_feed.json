@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T03:40:37.584737+00:00",
-  "total_available": 2583,
+  "last_updated": "2026-12-29T11:38:55.187998+00:00",
+  "total_available": 2580,
   "shop_status": {
     "Goldsboro Books": "9 items",
     "Rare Mags": "3 items",
@@ -18,11 +18,11 @@
     "Hewson Books": "35 items",
     "Station Books": "0 items",
     "Booka Bookshop": "271 items",
-    "Coles Books": "ERROR: 403 Client Error: Forbidden for url: https://coles-books.co.uk/signed/books?product_list_order=created_at",
-    "West End Lane Books": "954 items",
-    "Waterstones": "206 items via feed (as of 2026-12-29T00:23:23.955512+00:00)",
+    "Coles Books": "12 items",
+    "West End Lane Books": "950 items",
+    "Waterstones": "206 items via feed (as of 2026-12-29T08:23:51.379987+00:00)",
     "Foyles": "117 items via feed (as of 2026-12-28T20:23:05.973272+00:00)",
-    "Hatchards": "104 items via feed (as of 2026-12-28T20:23:05.973272+00:00)",
+    "Hatchards": "105 items via feed (as of 2026-12-29T04:22:49.684913+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-28T20:23:05.973272+00:00)"
   },
   "books": [
@@ -669,6 +669,19 @@
       "vip": false,
       "listed_at": "2026-12-24T04:38:47.214552+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/the-frozen-king/pari-thomson/2928377394196",
+      "title": "The Frozen King by Pari Thomson",
+      "author": "Pari Thomson",
+      "price": "\u00a314.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/the-frozen-king/pari-thomson/2928377394196",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-24T04:06:20.902284+00:00",
+      "discovered_at": "2026-12-29T11:38:55.187998+00:00",
       "est": "pos"
     },
     {
@@ -22273,18 +22286,6 @@
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/laura-clark-is-away-from-her-desk-by-helen-russell-signed",
-      "title": "Laura Clark Is Away from Her Desk by Helen Russell (Signed)",
-      "author": "Helen Russell",
-      "price": "\u00a320.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/laura-clark-is-away-from-her-desk-by-helen-russell-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/57e38e3b-83e2-45df-ac60-ac61e6209634/Website+Listing+Template+-+Book.jpg",
-      "vip": false,
-      "listed_at": "2026-06-05T14:07:30.346000+00:00",
-      "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
       "id": "Cleeve Bookshop::9781784745936",
       "title": "The Housekeeper - Signed First Edition",
       "author": "",
@@ -25945,18 +25946,6 @@
       "discovered_at": "2026-12-27T23:03:31.067325+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/into-the-wreck-by-susannah-dickey-signed",
-      "title": "into the wreck by Susannah Dickey (Signed)",
-      "author": "Susannah Dickey",
-      "price": "\u00a316.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/into-the-wreck-by-susannah-dickey-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/a81dac18-3417-4573-9275-fc2e858db05c/Website+Listing+Template+-+Book+%2834%29.jpg",
-      "vip": false,
-      "listed_at": "2026-04-07T11:55:47.986000+00:00",
-      "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/boyhood-signed-copy/",
       "title": "Boyhood \u2013 Signed Copy",
       "author": "",
@@ -27827,18 +27816,6 @@
       "vip": false,
       "listed_at": "2026-03-05T11:44:38.183000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/how-to-enter-the-art-world-by-hettie-judah-signed",
-      "title": "How to Enter the Art World by Hettie Judah (Signed)",
-      "author": "Hettie Judah",
-      "price": "\u00a314.95",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/how-to-enter-the-art-world-by-hettie-judah-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/009366f7-949f-4133-9717-fd2f24808283/Website+Listing+Template+-+Book+%287%29.jpg",
-      "vip": false,
-      "listed_at": "2026-03-05T11:01:48.416000+00:00",
-      "discovered_at": "2026-11-18T11:16:15.912853+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/little-red-riding-hood-blows-her-trust-fund-by-daniel-foxx-signed",
@@ -31618,18 +31595,6 @@
       "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/4b1d3c9c-c231-4172-afb1-a17e5474ba1f/Copy+of+Product+Template+-+Book+-+2026-01-08T173609.390.jpg",
       "vip": false,
       "listed_at": "2026-01-08T17:38:27.795000+00:00",
-      "discovered_at": "2026-10-18T15:43:39.248158+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/starside-by-alex-aster",
-      "title": "Starside by Alex Aster (Signed)",
-      "author": "Alex Aster",
-      "price": "\u00a322.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/starside-by-alex-aster",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/3f5e1946-4a98-4a20-9afb-bcef03f4244a/Copy+of+Product+Template+-+Book+-+2026-01-08T162604.547.jpg",
-      "vip": false,
-      "listed_at": "2026-01-08T16:35:11.047000+00:00",
       "discovered_at": "2026-10-18T15:43:39.248158+00:00"
     },
     {
