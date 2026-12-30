@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T15:23:03.202646+00:00",
-  "total_available": 2573,
+  "last_updated": "2026-12-30T21:31:21.931415+00:00",
+  "total_available": 2572,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
@@ -19,10 +19,10 @@
     "Station Books": "0 items",
     "Booka Bookshop": "267 items",
     "Coles Books": "12 items",
-    "West End Lane Books": "951 items",
-    "Waterstones": "207 items via feed (as of 2026-12-30T12:24:43.411973+00:00)",
+    "West End Lane Books": "949 items",
+    "Waterstones": "208 items via feed (as of 2026-12-30T20:24:33.019043+00:00)",
     "Foyles": "117 items via feed (as of 2026-12-29T20:26:29.535013+00:00)",
-    "Hatchards": "104 items via feed (as of 2026-12-29T12:24:40.174941+00:00)",
+    "Hatchards": "104 items via feed (as of 2026-12-30T16:24:11.231818+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-29T20:26:29.535013+00:00)"
   },
   "books": [
@@ -970,19 +970,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/ill-count-to-seven/holly-bourne/peta-cornish/9781399769655",
-      "title": "I'll Count to Seven",
-      "author": "Holly Bourne, Peta Cornish",
-      "price": "\u00a316.99",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/ill-count-to-seven/holly-bourne/peta-cornish/9781399769655",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3997/9781399769655.jpg",
-      "vip": false,
-      "listed_at": "2026-12-23T09:05:16.482845+00:00",
-      "discovered_at": "2026-12-28T21:08:47.214552+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/proper-home-cooking/",
       "title": "Proper Home Cooking SIGNED",
       "author": "Si King",
@@ -1599,6 +1586,19 @@
       "vip": false,
       "listed_at": "2026-12-21T15:59:42.824308+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/ill-count-to-seven/holly-bourne/9781399769655",
+      "title": "I'll Count to Seven",
+      "author": "Holly Bourne",
+      "price": "\u00a316.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/ill-count-to-seven/holly-bourne/9781399769655",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3997/9781399769655.jpg",
+      "vip": false,
+      "listed_at": "2026-12-21T15:59:03.469877+00:00",
+      "discovered_at": "2026-12-30T21:31:21.931415+00:00",
       "est": "pos"
     },
     {
@@ -3714,6 +3714,19 @@
       "est": "pos"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/miss-lambert-steps-aboard-danger/kazuo-ishiguro/9780571409778",
+      "title": "Miss Lambert Steps Aboard Danger",
+      "author": "Kazuo Ishiguro",
+      "price": "\u00a318.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/miss-lambert-steps-aboard-danger/kazuo-ishiguro/9780571409778",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/5714/9780571409778.jpg",
+      "vip": true,
+      "listed_at": "2026-12-15T22:54:26.546800+00:00",
+      "discovered_at": "2026-12-30T21:31:21.931415+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Coles Books::https://coles-books.co.uk/journey-across-japan-by-chris-broad-signed-edition",
       "title": "Journey Across Japan by Chris Broad - Signed Edition",
       "author": "Chris Broad",
@@ -4185,6 +4198,19 @@
       "vip": false,
       "listed_at": "2026-12-14T19:00:12.928838+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/once-there-were-heroes/philip-c-quaintrell/9781836980452",
+      "title": "Once There Were Heroes",
+      "author": "Philip C Quaintrell",
+      "price": "\u00a325.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/once-there-were-heroes/philip-c-quaintrell/9781836980452",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8369/9781836980452.jpg",
+      "vip": false,
+      "listed_at": "2026-12-14T18:52:08.085261+00:00",
+      "discovered_at": "2026-12-30T21:31:21.931415+00:00",
       "est": "pos"
     },
     {
@@ -4776,19 +4802,6 @@
       "vip": false,
       "listed_at": "2026-12-13T04:31:51.829937+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/the-two-body-problem/ali-hazelwood/9781408739976",
-      "title": "The Two Body Problem",
-      "author": "Ali Hazelwood",
-      "price": "\u00a320.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-two-body-problem/ali-hazelwood/9781408739976",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/4087/9781408739976.jpg",
-      "vip": false,
-      "listed_at": "2026-12-13T03:54:21.463516+00:00",
-      "discovered_at": "2026-12-30T15:23:03.202646+00:00",
       "est": "pos"
     },
     {
@@ -16274,18 +16287,6 @@
       "discovered_at": "2026-12-30T00:32:21.068386+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-pen-a-human-history-by-simon-garfield-signed",
-      "title": "The Pen : A Human History by Simon Garfield (Signed)",
-      "author": "Simon Garfield",
-      "price": "\u00a320.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/the-pen-a-human-history-by-simon-garfield-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/14129318-6f44-49a2-93b4-955fccba2668/Website+Listing+Template+-+Book+-+2026-09-10T103011.194.jpg",
-      "vip": false,
-      "listed_at": "2026-09-10T09:31:13.940000+00:00",
-      "discovered_at": "2026-12-23T16:46:41.143572+00:00"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/a-thousand-moons-by-sebastian-barry-signed",
       "title": "A Thousand Moons by Sebastian Barry (Signed)",
       "author": "Sebastian Barry",
@@ -18588,18 +18589,6 @@
       "vip": false,
       "listed_at": "2026-07-30T13:23:46.529000+00:00",
       "discovered_at": "2026-12-30T00:32:21.068386+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/rituals-by-tim-downie-signed",
-      "title": "Rituals: A Folk Journey Through The British Isles by Tim Downie (Signed)",
-      "author": "Tim Downie",
-      "price": "\u00a322.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/rituals-by-tim-downie-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/f8f7285f-3fc4-445b-8a86-7810234b89f4/Website+Listing+Template+-+Book+%2824%29.jpg",
-      "vip": false,
-      "listed_at": "2026-07-30T12:57:00.831000+00:00",
-      "discovered_at": "2026-12-30T15:23:03.202646+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/lumi-and-the-wolf-by-lottie-saahko-signed",
