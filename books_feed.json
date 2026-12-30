@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T00:32:21.068386+00:00",
-  "total_available": 2574,
+  "last_updated": "2026-12-30T07:16:04.916615+00:00",
+  "total_available": 2572,
   "shop_status": {
     "Goldsboro Books": "9 items",
     "Rare Mags": "3 items",
@@ -15,11 +15,11 @@
     "Biggles Stones": "2 items",
     "London Review Bookshop": "22 items",
     "Little Apple Bookshop": "33 items",
-    "Hewson Books": "36 items",
+    "Hewson Books": "35 items",
     "Station Books": "0 items",
     "Booka Bookshop": "268 items",
     "Coles Books": "12 items",
-    "West End Lane Books": "948 items",
+    "West End Lane Books": "947 items",
     "Waterstones": "207 items via feed (as of 2026-12-30T00:27:08.530666+00:00)",
     "Foyles": "117 items via feed (as of 2026-12-29T20:26:29.535013+00:00)",
     "Hatchards": "104 items via feed (as of 2026-12-29T12:24:40.174941+00:00)",
@@ -5167,19 +5167,6 @@
       "vip": false,
       "listed_at": "2026-12-12T00:50:19.522244+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Hewson Books::https://www.hewsonbooks.co.uk/product-page/grand-the-autobiography-of-gromit-by-nick-park",
-      "title": "Grand: The Autobiography of Gromit ***signed*** by Nick Park",
-      "author": "Nick Park",
-      "price": "\u00a322.00",
-      "shop": "Hewson Books",
-      "url": "https://www.hewsonbooks.co.uk/product-page/grand-the-autobiography-of-gromit-by-nick-park",
-      "image": "https://static.wixstatic.com/media/cf7295_176197f53fe442818ce494ff4d22f573~mv2.jpg",
-      "vip": false,
-      "listed_at": "2026-12-12T00:32:21.068386+00:00",
-      "discovered_at": "2026-12-30T00:32:21.068386+00:00",
       "est": "pos"
     },
     {
@@ -23989,18 +23976,6 @@
       "vip": false,
       "listed_at": "2026-05-14T15:08:41.894000+00:00",
       "discovered_at": "2026-12-30T00:32:21.068386+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/fishbone-cinderella-by-elizabeth-lim-signed",
-      "title": "Fishbone Cinderella by Elizabeth Lim (Signed)",
-      "author": "Elizabeth Lim",
-      "price": "\u00a322.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/fishbone-cinderella-by-elizabeth-lim-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/ebf03a50-a553-427f-8688-b1801a564a3c/Copy+of+Product+Template+-+Square+Promotional+Image+-+Updated+%2827%29.jpg",
-      "vip": false,
-      "listed_at": "2026-05-14T15:02:24.245000+00:00",
-      "discovered_at": "2026-12-01T01:11:47.614289+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-enchanted-life-by-sharon-blackie-signed",
