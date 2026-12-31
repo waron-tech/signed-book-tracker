@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-31T16:53:52.866254+00:00",
-  "total_available": 2552,
+  "last_updated": "2026-12-31T22:25:46.340272+00:00",
+  "total_available": 2568,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
     "Porty Books": "13 items",
-    "Backstory London (Signed & Dedicated)": "50 items",
+    "Backstory London (Signed & Dedicated)": "49 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "ERROR: 403 Client Error: Forbidden for url: https://shop.bl.uk/collections/signed-copies/products.json?limit=250&page=1",
+    "British Library Shop": "226 items",
     "Cleeve Bookshop": "106 items",
     "Ivybridge Bookshop": "158 items",
     "Perkology Books": "30 items",
@@ -19,10 +19,10 @@
     "Station Books": "0 items",
     "Booka Bookshop": "267 items",
     "Coles Books": "12 items",
-    "West End Lane Books": "949 items",
-    "Waterstones": "206 items via feed (as of 2026-12-31T12:32:05.530771+00:00)",
+    "West End Lane Books": "948 items",
+    "Waterstones": "207 items via feed (as of 2026-12-31T20:25:29.232389+00:00)",
     "Foyles": "117 items via feed (as of 2026-12-31T12:34:09.097214+00:00)",
-    "Hatchards": "104 items via feed (as of 2026-12-31T04:26:00.252240+00:00)",
+    "Hatchards": "105 items via feed (as of 2026-12-31T20:25:29.232389+00:00)",
     "Linghams": "224 items via feed (as of 2026-12-31T00:25:11.221144+00:00)"
   },
   "books": [
@@ -440,6 +440,19 @@
       "vip": false,
       "listed_at": "2026-12-25T02:10:50.141381+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Hatchards::https://www.hatchards.co.uk/book/i-am-wishing-every-minute-for-christmas/lauren-child/2928377354114",
+      "title": "I am Wishing Every Minute for Christmas by Lauren Child",
+      "author": "Lauren Child",
+      "price": "\u00a312.99",
+      "shop": "Hatchards",
+      "url": "https://www.hatchards.co.uk/book/i-am-wishing-every-minute-for-christmas/lauren-child/2928377354114",
+      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "vip": false,
+      "listed_at": "2026-12-25T01:51:29.197415+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00",
       "est": "pos"
     },
     {
@@ -3792,6 +3805,19 @@
       "est": "pos"
     },
     {
+      "id": "Waterstones::https://www.waterstones.com/book/once-there-were-heroes/philip-c-quaintrell/9781836980452",
+      "title": "Once There Were Heroes",
+      "author": "Philip C Quaintrell",
+      "price": "\u00a325.00",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/once-there-were-heroes/philip-c-quaintrell/9781836980452",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/8369/9781836980452.jpg",
+      "vip": false,
+      "listed_at": "2026-12-15T18:15:20.253315+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00",
+      "est": "pos"
+    },
+    {
       "id": "Hatchards::https://www.hatchards.co.uk/book/a-rebel-and-a-traitor/rory-carroll/2001797014490",
       "title": "A Rebel and a Traitor",
       "author": "Rory Carroll",
@@ -4650,12 +4676,12 @@
     },
     {
       "id": "Hatchards::https://www.hatchards.co.uk/book/cash-out/nick-hornby/2928377400163",
-      "title": "Cash Out by Nick Hornby",
+      "title": "Cash Out",
       "author": "Nick Hornby",
       "price": "\u00a320.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/cash-out/nick-hornby/2928377400163",
-      "image": "https://cdn.hatchards.co.uk/override/v2/large/2928/3774/2928377400163_2.jpg",
+      "image": "",
       "vip": false,
       "listed_at": "2026-12-13T16:18:01.060706+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
@@ -10131,6 +10157,30 @@
       "discovered_at": "2026-11-27T19:05:55.630974+00:00"
     },
     {
+      "id": "British Library Shop::a-history-of-britain-in-21-paintings-signed-edition",
+      "title": "A History of Britain in 21 Paintings",
+      "author": "",
+      "price": "\u00a325.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/a-history-of-britain-in-21-paintings-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/Historyof21paintings_9780241836378.png?v=1794489538",
+      "vip": false,
+      "listed_at": "2026-11-27T11:11:34+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
+      "id": "British Library Shop::the-discworld-bestiary-signed-edition",
+      "title": "The Discworld Bestiary (Signed Edition)",
+      "author": "",
+      "price": "\u00a330.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/the-discworld-bestiary-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/PratchettBeastiary_9780857529497.png?v=1791981095",
+      "vip": false,
+      "listed_at": "2026-11-27T11:11:00+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
       "id": "Little Apple Bookshop::https://www.littleapplebookshop.co.uk/product-page/tim-pope-i-shoot-rock-stars-signed-copy-hardback",
       "title": "Tim Pope - I Shoot Rock Stars (SIGNED COPY) (HARDBACK)",
       "author": "Tim Pope",
@@ -10192,6 +10242,18 @@
       "discovered_at": "2026-11-25T15:32:29.617049+00:00"
     },
     {
+      "id": "British Library Shop::michael-palin-in-the-philippines-signed-edition",
+      "title": "Michael Palin in the Philippines (Signed Edition)",
+      "author": "",
+      "price": "\u00a320.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/michael-palin-in-the-philippines-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/phillipinespalin_9781529995923.png?v=1795608781",
+      "vip": false,
+      "listed_at": "2026-11-25T12:13:28+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
       "id": "Backstory London (Signed & Dedicated)::the-fire",
       "title": "The Fire",
       "author": "",
@@ -10202,6 +10264,18 @@
       "vip": false,
       "listed_at": "2026-11-25T11:50:52+00:00",
       "discovered_at": "2026-11-25T15:32:29.617049+00:00"
+    },
+    {
+      "id": "British Library Shop::vianne",
+      "title": "Vianne (Signed Edition)",
+      "author": "",
+      "price": "\u00a39.99",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/vianne",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/9781398710894.png?v=1795604831",
+      "vip": false,
+      "listed_at": "2026-11-25T11:07:31+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
     },
     {
       "id": "Backstory London (Signed & Dedicated)::how-to-snack-well",
@@ -10238,6 +10312,18 @@
       "vip": false,
       "listed_at": "2026-11-23T16:35:11+00:00",
       "discovered_at": "2026-11-24T02:34:45.283364+00:00"
+    },
+    {
+      "id": "British Library Shop::smelling-of-rooks-signed-edition",
+      "title": "Smelling of Rooks (Signed Edition)",
+      "author": "",
+      "price": "\u00a312.99",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/smelling-of-rooks-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/smellingofrook_9781784634056.png?v=1795449770",
+      "vip": false,
+      "listed_at": "2026-11-23T16:03:08+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/and-a-partridge-in-a-pear-tree-by-fay-evans-and-jono-ganz-signed",
@@ -11020,6 +11106,42 @@
       "est": "seen"
     },
     {
+      "id": "British Library Shop::on-jokes-or-why-everything-you-know-about-comedy-is-wrong-signed-edition",
+      "title": "On Jokes (or, why everything you know about comedy is wrong) (Signed Edition)",
+      "author": "",
+      "price": "\u00a325.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/on-jokes-or-why-everything-you-know-about-comedy-is-wrong-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/OnJokes_9781529454222.png?v=1794493775",
+      "vip": false,
+      "listed_at": "2026-11-12T14:29:50+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
+      "id": "British Library Shop::chain-reaction-signed-edition",
+      "title": "Chain Reaction (Signed Edition)",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/chain-reaction-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/chainreaction_9781911754244.png?v=1794493406",
+      "vip": false,
+      "listed_at": "2026-11-12T14:23:36+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
+      "id": "British Library Shop::hometown-limited-gift-edition-with-signed-print",
+      "title": "Hometown (Limited Gift Edition with Signed Print)",
+      "author": "",
+      "price": "\u00a3100.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/hometown-limited-gift-edition-with-signed-print",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/9781529539837.png?v=1794493083",
+      "vip": false,
+      "listed_at": "2026-11-12T14:18:27+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/manifest-love-by-roxie-nafousi-signed",
       "title": "Manifest Love by Roxie Nafousi (Signed)",
       "author": "Roxie Nafousi",
@@ -11043,6 +11165,90 @@
       "listed_at": "2026-11-12T13:54:34.043905+00:00",
       "discovered_at": "2026-11-12T13:54:34.043905+00:00",
       "est": "seen"
+    },
+    {
+      "id": "British Library Shop::hagtale-a-macbeth-origin-story-signed-edition",
+      "title": "Hagtale: A Macbeth Origin Story (Signed Edition)",
+      "author": "",
+      "price": "\u00a39.99",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/hagtale-a-macbeth-origin-story-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/hagtale_9781917189699.png?v=1794491618",
+      "vip": false,
+      "listed_at": "2026-11-12T13:53:56+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
+      "id": "British Library Shop::hollow-bones-signed-edition",
+      "title": "Hollow Bones (Signed Edition)",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/hollow-bones-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/HollowBones_9780241676080.png?v=1794491431",
+      "vip": false,
+      "listed_at": "2026-11-12T13:50:52+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
+      "id": "British Library Shop::the-taper-man-signed-edition",
+      "title": "The Taper Man (Signed Edition)",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/the-taper-man-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/TheTaperMan_9780241795309.png?v=1794491285",
+      "vip": false,
+      "listed_at": "2026-11-12T13:48:46+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
+      "id": "British Library Shop::my-pressures-the-bizarrely-true-story-of-andy-serkis-signed-edition",
+      "title": "My Pressures: The Bizarrely True Story of Andy Serkis (Signed Edition)",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/my-pressures-the-bizarrely-true-story-of-andy-serkis-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/MyPressures_9781529963014.png?v=1794491160",
+      "vip": false,
+      "listed_at": "2026-11-12T13:46:21+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
+      "id": "British Library Shop::how-to-begin-signed-edition",
+      "title": "How to Begin (Signed Edition)",
+      "author": "",
+      "price": "\u00a318.99",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/how-to-begin-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/HowtoBegin_9781784746704.png?v=1794490665",
+      "vip": false,
+      "listed_at": "2026-11-12T13:37:51+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
+      "id": "British Library Shop::lessons-in-harmony-signed-edition",
+      "title": "Lessons in Harmony (Signed Edition)",
+      "author": "",
+      "price": "\u00a320.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/lessons-in-harmony-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/LessonsinHarmony_9780241796665.png?v=1794489728",
+      "vip": false,
+      "listed_at": "2026-11-12T13:22:14+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
+    },
+    {
+      "id": "British Library Shop::the-passing-of-the-dragon-and-other-stories-signed-edition",
+      "title": "The Passing of the Dragon and Other Stories (Signed Edition)",
+      "author": "",
+      "price": "\u00a320.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/the-passing-of-the-dragon-and-other-stories-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/ThePassingofDragons_9781035929283.png?v=1794489158",
+      "vip": false,
+      "listed_at": "2026-11-12T13:13:01+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
     },
     {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/how-to-begin-signed-copy/",
@@ -11347,6 +11553,18 @@
       "vip": false,
       "listed_at": "2026-11-06T14:22:02+00:00",
       "discovered_at": "2026-12-13T02:22:02.457996+00:00"
+    },
+    {
+      "id": "British Library Shop::fatal-monsters-cleopatra-her-sister-queens-and-the-downfall-of-a-dynasty",
+      "title": "Fatal Monsters: Cleopatra, Her Sister Queens and the Downfall of a Dynasty (Signed Edition)",
+      "author": "",
+      "price": "\u00a322.00",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/fatal-monsters-cleopatra-her-sister-queens-and-the-downfall-of-a-dynasty",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/Fatal_9781805465492.png?v=1794481942",
+      "vip": false,
+      "listed_at": "2026-11-06T13:34:22+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
     },
     {
       "id": "British Library Shop::famous-five-christmas-with-the-famous-five",
@@ -12214,6 +12432,18 @@
       "vip": false,
       "listed_at": "2026-10-28T11:44:42+00:00",
       "discovered_at": "2026-10-28T12:06:45.117146+00:00"
+    },
+    {
+      "id": "British Library Shop::the-bookworms-quiz-book-over-1-000-questions-on-your-favourite-books-and-authors",
+      "title": "The Bookworm's Quiz Book (Signed Edition)",
+      "author": "",
+      "price": "\u00a310.99",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/the-bookworms-quiz-book-over-1-000-questions-on-your-favourite-books-and-authors",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/Bookwormsquizbooksigned.png?v=1795523862",
+      "vip": false,
+      "listed_at": "2026-10-27T14:22:25+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
     },
     {
       "id": "Cleeve Bookshop::9780571406500",
@@ -15709,18 +15939,6 @@
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-bayeux-tapestry-collectors-edition-celebrating-the-landmark-british-museum-exhibition-by-sue-brunning-lloyd-de-beer-millie-horton-insch-and-michael-lewis-signed",
-      "title": "The Bayeux Tapestry: Collectors' Edition : celebrating the landmark British Museum exhibition by Sue Brunning, Lloyd de Beer, Millie Horton-Insch and Michael Lewis (Signed)",
-      "author": "",
-      "price": "\u00a3200.00",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/the-bayeux-tapestry-collectors-edition-celebrating-the-landmark-british-museum-exhibition-by-sue-brunning-lloyd-de-beer-millie-horton-insch-and-michael-lewis-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/8f407be0-a660-4ac0-8dd7-7a65eb88f4e4/Website+Listing+Template+-+Book+%2826%29.jpg",
-      "vip": false,
-      "listed_at": "2026-09-15T15:56:52.852000+00:00",
-      "discovered_at": "2026-12-30T00:32:21.068386+00:00"
-    },
-    {
       "id": "Booka Bookshop::https://www.bookabookshop.co.uk/shop/on-the-equality-of-all-things-physics-and-philosophy-signed-copy/",
       "title": "On the Equality of All Things: Physics and Philosophy \u2013 Signed Copy",
       "author": "",
@@ -15802,18 +16020,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/WhentheBirdsWakeUp_9781788454100.png?v=1787924805",
       "vip": false,
       "listed_at": "2026-09-14T09:46:26+00:00",
-      "discovered_at": "2026-12-13T02:22:02.457996+00:00"
-    },
-    {
-      "id": "British Library Shop::donut-squad-destiny-of-the-donuts-signed-edition",
-      "title": "Donut Squad: Destiny of the Donuts (Signed Edition)",
-      "author": "",
-      "price": "\u00a39.99",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/donut-squad-destiny-of-the-donuts-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/DestinyoftheDonuts_9781788453905.png?v=1787916996",
-      "vip": false,
-      "listed_at": "2026-09-14T09:46:13+00:00",
       "discovered_at": "2026-12-13T02:22:02.457996+00:00"
     },
     {
@@ -17135,6 +17341,18 @@
       "vip": false,
       "listed_at": "2026-08-17T09:50:32+00:00",
       "discovered_at": "2026-12-13T02:22:02.457996+00:00"
+    },
+    {
+      "id": "British Library Shop::the-beasts-of-the-black-loch-signed-edition",
+      "title": "The Beasts of the Black Loch (Signed Edition)",
+      "author": "",
+      "price": "\u00a39.99",
+      "shop": "British Library Shop",
+      "url": "https://shop.bl.uk/products/the-beasts-of-the-black-loch-signed-edition",
+      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/BeastsofBlack_9781835010143.png?v=1794481823",
+      "vip": false,
+      "listed_at": "2026-08-17T09:47:38+00:00",
+      "discovered_at": "2026-12-31T22:25:46.340272+00:00"
     },
     {
       "id": "British Library Shop::we-signed-edition",
@@ -20821,18 +21039,6 @@
       "discovered_at": "2026-12-13T02:22:02.457996+00:00"
     },
     {
-      "id": "British Library Shop::the-mysterious-affair-of-judith-potts-signed-exclusive-edition",
-      "title": "The Mysterious Affair Of Judith Potts (Signed, Exclusive Edition)",
-      "author": "",
-      "price": "\u00a39.99",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/the-mysterious-affair-of-judith-potts-signed-exclusive-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/judithpotts.png?v=1781796082",
-      "vip": false,
-      "listed_at": "2026-06-18T15:22:01+00:00",
-      "discovered_at": "2026-12-13T02:22:02.457996+00:00"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/joe-marler-vs-the-world-by-joe-marler-signed",
       "title": "Joe Marler vs The World by Joe Marler (Signed)",
       "author": "Joe Marler",
@@ -22283,18 +22489,6 @@
       "vip": false,
       "listed_at": "2026-06-03T10:20:05.820000+00:00",
       "discovered_at": "2026-12-30T00:32:21.068386+00:00"
-    },
-    {
-      "id": "Backstory London (Signed & Dedicated)::pre-order-now-the-almanac-2027-by-lia-leendertz-signed-publishes-august-2026",
-      "title": "The Almanac 2027",
-      "author": "",
-      "price": "\u00a314.99",
-      "shop": "Backstory London (Signed & Dedicated)",
-      "url": "https://backstory.london/products/pre-order-now-the-almanac-2027-by-lia-leendertz-signed-publishes-august-2026",
-      "image": "https://cdn.shopify.com/s/files/1/0612/7193/3106/files/9781856755528.jpg?v=1780481428",
-      "vip": false,
-      "listed_at": "2026-06-03T10:11:17+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-bishop-of-durham-attempts-to-surrender-the-city-by-susanna-clarke-signed",
