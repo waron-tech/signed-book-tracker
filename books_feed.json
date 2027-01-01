@@ -1,15 +1,15 @@
 {
-  "last_updated": "2027-01-01T02:59:03.554539+00:00",
-  "total_available": 2567,
+  "last_updated": "2027-01-01T10:45:24.542685+00:00",
+  "total_available": 2564,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
     "Porty Books": "13 items",
     "Backstory London (Signed & Dedicated)": "49 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "226 items",
+    "British Library Shop": "ERROR: 403 Client Error: Forbidden for url: https://shop.bl.uk/collections/signed-copies/products.json?limit=250&page=1",
     "Cleeve Bookshop": "106 items",
-    "Ivybridge Bookshop": "158 items",
+    "Ivybridge Bookshop": "157 items",
     "Perkology Books": "30 items",
     "Bookstation (Ireland)": "3 items",
     "Biggles Stones": "2 items",
@@ -20,7 +20,7 @@
     "Booka Bookshop": "267 items",
     "Coles Books": "12 items",
     "West End Lane Books": "948 items",
-    "Waterstones": "207 items via feed (as of 2026-12-31T20:25:29.232389+00:00)",
+    "Waterstones": "206 items via feed (as of 2027-01-01T08:25:53.144202+00:00)",
     "Foyles": "117 items via feed (as of 2026-12-31T12:34:09.097214+00:00)",
     "Hatchards": "104 items via feed (as of 2027-01-01T00:26:43.648773+00:00)",
     "Linghams": "224 items via feed (as of 2027-01-01T00:26:43.648773+00:00)"
@@ -6902,19 +6902,6 @@
       "est": "pos"
     },
     {
-      "id": "Waterstones::https://www.waterstones.com/book/the-cauldron/simon-sebag-montefiore/9781399640794",
-      "title": "The Cauldron",
-      "author": "Simon Sebag Montefiore",
-      "price": "\u00a325.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/the-cauldron/simon-sebag-montefiore/9781399640794",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3996/9781399640794.jpg",
-      "vip": false,
-      "listed_at": "2026-12-07T10:36:35.507235+00:00",
-      "discovered_at": "2026-12-28T21:08:47.214552+00:00",
-      "est": "pos"
-    },
-    {
       "id": "Linghams::https://linghams.co.uk/product/pre-order-a-signed-copy-alison-stankard-are-you-a-running-wnker/",
       "title": "signed copy \u2013 Alison Stankard Are You a Running W*nker?",
       "author": "",
@@ -8986,18 +8973,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781398537248.jpg?v=1796139434",
       "vip": false,
       "listed_at": "2026-12-01T15:30:23+00:00",
-      "discovered_at": "2026-12-01T17:22:02.466040+00:00"
-    },
-    {
-      "id": "British Library Shop::the-twelve-songs-of-christmas",
-      "title": "The Twelve Songs of Christmas",
-      "author": "",
-      "price": "\u00a314.99",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/the-twelve-songs-of-christmas",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/12songsofxmas_9781399643788.png?v=1793616794",
-      "vip": false,
-      "listed_at": "2026-12-01T14:40:12+00:00",
       "discovered_at": "2026-12-01T17:22:02.466040+00:00"
     },
     {
@@ -21455,18 +21430,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0612/7193/3106/files/9781398537378_088da126-3f02-4190-a8d7-083ae92948de.jpg?v=1793015699",
       "vip": false,
       "listed_at": "2026-06-11T12:24:42+00:00",
-      "discovered_at": "2026-10-18T16:05:21.722056+00:00"
-    },
-    {
-      "id": "Ivybridge Bookshop::9781398537378",
-      "title": "TimeLess - (Pre Order) Signed Independent Edition with sprayed edge - A.F. Steadman (Hardback) 11-03-2027",
-      "author": "A.F. Steadman",
-      "price": "\u00a322.00",
-      "shop": "Ivybridge Bookshop",
-      "url": "https://www.ivybridgebookshop.com/products/9781398537378",
-      "image": "https://cdn.shopify.com/s/files/1/0535/2344/8005/files/9781398537378_a7b42f9c-f556-467a-950d-906d1854b007.jpg?v=1784715530",
-      "vip": false,
-      "listed_at": "2026-06-11T12:20:51+00:00",
       "discovered_at": "2026-10-18T16:05:21.722056+00:00"
     },
     {
