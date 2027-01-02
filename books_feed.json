@@ -1,13 +1,13 @@
 {
-  "last_updated": "2027-01-02T05:58:39.541485+00:00",
-  "total_available": 2564,
+  "last_updated": "2027-01-02T13:07:19.591281+00:00",
+  "total_available": 2558,
   "shop_status": {
     "Goldsboro Books": "8 items",
-    "Rare Mags": "3 items",
+    "Rare Mags": "2 items",
     "Porty Books": "13 items",
     "Backstory London (Signed & Dedicated)": "49 items",
     "Backstory London (Exclusives)": "0 items",
-    "British Library Shop": "226 items",
+    "British Library Shop": "225 items",
     "Cleeve Bookshop": "106 items",
     "Ivybridge Bookshop": "157 items",
     "Perkology Books": "30 items",
@@ -18,25 +18,25 @@
     "Hewson Books": "35 items",
     "Station Books": "0 items",
     "Booka Bookshop": "266 items",
-    "Coles Books": "12 items",
-    "West End Lane Books": "948 items",
-    "Waterstones": "206 items via feed (as of 2027-01-01T12:26:27.550802+00:00)",
+    "Coles Books": "11 items",
+    "West End Lane Books": "944 items",
+    "Waterstones": "207 items via feed (as of 2027-01-02T12:27:44.971310+00:00)",
     "Hatchards": "104 items via feed (as of 2027-01-02T00:30:27.668846+00:00)",
     "Foyles": "117 items via feed (as of 2027-01-01T16:26:23.710263+00:00)",
     "Linghams": "224 items via feed (as of 2027-01-02T00:30:27.668846+00:00)"
   },
   "books": [
     {
-      "id": "Waterstones::https://www.waterstones.com/book/role-play/jessie-burton/9781399650892",
-      "title": "Role Play",
-      "author": "Jessie Burton",
-      "price": "\u00a322.00",
+      "id": "Waterstones::https://www.waterstones.com/book/brothers-and-sisters/tara-westover/9780008885953",
+      "title": "Brothers and Sisters",
+      "author": "Tara Westover",
+      "price": "\u00a320.00",
       "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/role-play/jessie-burton/9781399650892",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3996/9781399650892.jpg",
+      "url": "https://www.waterstones.com/book/brothers-and-sisters/tara-westover/9780008885953",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008885953.jpg",
       "vip": false,
-      "listed_at": "2027-01-01T18:39:42.238169+00:00",
-      "discovered_at": "2027-01-01T18:39:42.238169+00:00",
+      "listed_at": "2027-01-02T13:07:19.591281+00:00",
+      "discovered_at": "2027-01-02T13:07:19.591281+00:00",
       "est": "seen"
     },
     {
@@ -105,17 +105,17 @@
       "est": "seen"
     },
     {
-      "id": "Coles Books::https://coles-books.co.uk/gruffalo-grany-by-julia-donaldson-and-axel-scheffler-signed-bookplate-edition",
-      "title": "Gruffalo Grany by Julia Donaldson and Axel Scheffler - Signed Bookplate Edition",
-      "author": "Julia Donaldson and Axel Scheffler",
-      "price": "\u00a314.99",
-      "shop": "Coles Books",
-      "url": "https://coles-books.co.uk/gruffalo-grany-by-julia-donaldson-and-axel-scheffler-signed-bookplate-edition",
-      "image": "https://cdn.coles-books.co.uk/media/catalog/product/g/r/gruffalo_granny_julia_donaldson_coles_signed_edition_1.jpg?width=240&height=300&store=default&image-type=small_image",
+      "id": "Waterstones::https://www.waterstones.com/book/impunity/kamila-shamsie/9781037218767",
+      "title": "Impunity",
+      "author": "Kamila Shamsie",
+      "price": "\u00a318.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/impunity/kamila-shamsie/9781037218767",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0372/9781037218767.jpg",
       "vip": false,
-      "listed_at": "2026-12-30T00:32:21.068386+00:00",
-      "discovered_at": "2026-12-30T00:32:21.068386+00:00",
-      "est": "seen"
+      "listed_at": "2026-12-30T03:43:50.895629+00:00",
+      "discovered_at": "2027-01-02T13:07:19.591281+00:00",
+      "est": "pos"
     },
     {
       "id": "Coles Books::https://coles-books.co.uk/stereoscopy-the-dawn-of-3-d-by-denis-pellerin-brian-may-signed-edition",
@@ -310,6 +310,19 @@
       "vip": false,
       "listed_at": "2026-12-25T11:39:48.677967+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
+      "est": "pos"
+    },
+    {
+      "id": "Waterstones::https://www.waterstones.com/book/happy-life/ois-n-mckenna/9780008874049",
+      "title": "Happy Life",
+      "author": "Ois N Mckenna",
+      "price": "\u00a318.99",
+      "shop": "Waterstones",
+      "url": "https://www.waterstones.com/book/happy-life/ois-n-mckenna/9780008874049",
+      "image": "https://cdn.waterstones.com/override/v1/medium/9780/0088/9780008874049.jpg",
+      "vip": false,
+      "listed_at": "2026-12-25T11:02:06.547803+00:00",
+      "discovered_at": "2027-01-02T13:07:19.591281+00:00",
       "est": "pos"
     },
     {
@@ -531,19 +544,6 @@
       "vip": false,
       "listed_at": "2026-12-24T19:51:31.116991+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
-      "est": "pos"
-    },
-    {
-      "id": "Waterstones::https://www.waterstones.com/book/garden-diaries/will-young/2928377416911",
-      "title": "Garden Diaries",
-      "author": "Will Young",
-      "price": "\u00a322.00",
-      "shop": "Waterstones",
-      "url": "https://www.waterstones.com/book/garden-diaries/will-young/2928377416911",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377416911.jpg",
-      "vip": false,
-      "listed_at": "2026-12-24T19:07:39.908072+00:00",
-      "discovered_at": "2027-01-01T18:39:42.238169+00:00",
       "est": "pos"
     },
     {
@@ -1388,7 +1388,7 @@
       "price": "\u00a320.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/something-like-happiness/tom-newlands/9781399644440",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3996/9781399644440.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9781/3996/9781399644440.jpg",
       "vip": false,
       "listed_at": "2026-12-22T10:57:39.897479+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
@@ -3088,18 +3088,6 @@
       "est": "pos"
     },
     {
-      "id": "Rare Mags::pasta-tricolore",
-      "title": "Pasta Tricolore",
-      "author": "Jacob Kenedy",
-      "price": "\u00a325.00",
-      "shop": "Rare Mags",
-      "url": "https://raremags.co.uk/products/pasta-tricolore",
-      "image": "https://cdn.shopify.com/s/files/1/0003/6778/8068/files/IMG_2736.jpg?v=1797514310",
-      "vip": false,
-      "listed_at": "2026-12-17T13:32:07+00:00",
-      "discovered_at": "2026-12-17T14:21:59.597956+00:00"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/the-mubbles-fizz-and-freds-excellent-adventure-by-liz-pichon-signed",
       "title": "The Mubbles: Fizz and Fred's Excellent Adventure by Liz Pichon (Signed)",
       "author": "Liz Pichon",
@@ -3284,7 +3272,7 @@
       "price": "\u00a325.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-necromancers-house/christopher-buehlman/9781399650274",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/3996/9781399650274.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9781/3996/9781399650274.jpg",
       "vip": false,
       "listed_at": "2026-12-17T01:21:39.897479+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
@@ -7347,7 +7335,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/the-vanishing-jury/anthony-horowitz/2928377406301",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3774/2928377406301.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3774/2928377406301.jpg",
       "vip": false,
       "listed_at": "2026-12-06T03:00:00.385284+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
@@ -7579,7 +7567,7 @@
       "price": "\u00a322.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/big-little-truths/liane-moriarty/2928377379704",
-      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377379704.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3773/2928377379704.jpg",
       "vip": false,
       "listed_at": "2026-12-05T11:11:42.824308+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
@@ -8337,7 +8325,7 @@
       "price": "\u00a325.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/31-inventions-that-built-our-world/jonn-elledge/9781035448036",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/0354/9781035448036.jpg",
+      "image": "https://cdn.waterstones.com/override/v6/medium/9781/0354/9781035448036.jpg",
       "vip": false,
       "listed_at": "2026-12-03T08:37:10.629186+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
@@ -8428,7 +8416,7 @@
       "price": "\u00a318.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/a-planet-called-happy/riley-august/2928377355562",
-      "image": "https://cdn.waterstones.com/override/v2/medium/2928/3773/2928377355562.jpg",
+      "image": "https://cdn.waterstones.com/override/v1/medium/2928/3773/2928377355562.jpg",
       "vip": false,
       "listed_at": "2026-12-03T02:17:51.604796+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
@@ -8712,7 +8700,7 @@
       "price": "\u00a325.00",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/how-to-hero/ross-edgley/9781408738207",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9781/4087/9781408738207.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9781/4087/9781408738207.jpg",
       "vip": false,
       "listed_at": "2026-12-02T07:19:54.531625+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
@@ -9290,7 +9278,7 @@
       "price": "\u00a314.99",
       "shop": "Waterstones",
       "url": "https://www.waterstones.com/book/rowley-jefferson-s-awesome-friendly-spooky-stories-2/jeff-kinney/9780241824788",
-      "image": "https://cdn.waterstones.com/override/v1/medium/9780/2418/9780241824788.jpg",
+      "image": "https://cdn.waterstones.com/override/v2/medium/9780/2418/9780241824788.jpg",
       "vip": false,
       "listed_at": "2026-11-30T17:24:00.385284+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
@@ -10917,18 +10905,6 @@
       "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/0b31ccab-1ad9-467d-98a2-fb67da623834/Copy+of+Product+Template+-+Square+Promotional+Image+-+Updated+%2837%29.jpg",
       "vip": false,
       "listed_at": "2026-11-14T18:11:43.200000+00:00",
-      "discovered_at": "2026-12-30T00:32:21.068386+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/hilda-the-trolberg-stories-by-luke-pearson",
-      "title": "Hilda: The Trolberg Stories by Luke Pearson (Signed)",
-      "author": "Luke Pearson",
-      "price": "\u00a322.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/hilda-the-trolberg-stories-by-luke-pearson",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/69c9cf80-88d6-45fc-87a6-280f42a693d6/Copy+of+Product+Template+-+Square+Promotional+Image+-+Updated+%2838%29.jpg",
-      "vip": false,
-      "listed_at": "2026-11-14T17:59:51.772000+00:00",
       "discovered_at": "2026-12-30T00:32:21.068386+00:00"
     },
     {
@@ -13295,18 +13271,6 @@
       "discovered_at": "2026-12-13T02:22:02.457996+00:00"
     },
     {
-      "id": "British Library Shop::london-station-signed-edition",
-      "title": "London Station (Signed Edition)",
-      "author": "",
-      "price": "\u00a320.00",
-      "shop": "British Library Shop",
-      "url": "https://shop.bl.uk/products/london-station-signed-edition",
-      "image": "https://cdn.shopify.com/s/files/1/0244/8444/6286/files/LondonStation_9781800755765.png?v=1791989246",
-      "vip": false,
-      "listed_at": "2026-10-14T14:47:49+00:00",
-      "discovered_at": "2026-12-13T02:22:02.457996+00:00"
-    },
-    {
       "id": "British Library Shop::broken-rival-signed-edition",
       "title": "Broken Rival (Signed Edition)",
       "author": "",
@@ -14881,18 +14845,6 @@
       "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/fc0504b5-4aec-4a52-8b16-e0f15187b651/We+are+hiring%21+%2848%29.jpg",
       "vip": false,
       "listed_at": "2026-09-27T11:42:19.803000+00:00",
-      "discovered_at": "2026-12-30T00:32:21.068386+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/a-body-in-the-pyramid-by-tom-hindle-signed",
-      "title": "A Body in the Pyramid by Tom Hindle (Signed)",
-      "author": "Tom Hindle",
-      "price": "\u00a318.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/a-body-in-the-pyramid-by-tom-hindle-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/acc964a7-207c-4684-ad51-de9731f99902/We+are+hiring%21+%2847%29.jpg",
-      "vip": false,
-      "listed_at": "2026-09-27T11:32:09.085000+00:00",
       "discovered_at": "2026-12-30T00:32:21.068386+00:00"
     },
     {
@@ -25273,18 +25225,6 @@
       "discovered_at": "2026-12-30T00:32:21.068386+00:00"
     },
     {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/loki-a-bad-gods-guide-to-causing-chaos-by-louie-stowell-signed-1",
-      "title": "Loki: A Bad God's Guide to Causing Chaos by Louie Stowell (Signed)",
-      "author": "Louie Stowell",
-      "price": "\u00a37.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/loki-a-bad-gods-guide-to-causing-chaos-by-louie-stowell-signed-1",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/c7b0edb2-c587-4872-a626-3eac0a5975f2/Website+Listing+Template+-+Book+%2850%29.jpg",
-      "vip": false,
-      "listed_at": "2026-04-15T10:01:12.587000+00:00",
-      "discovered_at": "2026-12-30T00:32:21.068386+00:00"
-    },
-    {
       "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/loki-a-bad-gods-guide-to-taking-the-blame-by-louie-stowell-signed",
       "title": "Loki: A Bad God's Guide to Taking the Blame by Louie Stowell (Signed)",
       "author": "Louie Stowell",
@@ -26338,18 +26278,6 @@
       "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/68735373-67ee-40cd-ac33-d66a73be6b18/Website+Listing+Template+-+Book+%2824%29.jpg",
       "vip": false,
       "listed_at": "2026-03-26T13:51:18.587000+00:00",
-      "discovered_at": "2026-12-30T00:32:21.068386+00:00"
-    },
-    {
-      "id": "West End Lane Books::https://www.welbooks.co.uk/shop/p/save-like-a-keeper-by-ben-lyttleton-signed",
-      "title": "Save Like a Keeper by Ben Lyttleton (Signed)",
-      "author": "Ben Lyttleton",
-      "price": "\u00a38.99",
-      "shop": "West End Lane Books",
-      "url": "https://www.welbooks.co.uk/shop/p/save-like-a-keeper-by-ben-lyttleton-signed",
-      "image": "https://images.squarespace-cdn.com/content/v1/5eef48074fae902f27d8deb4/60a23e40-1351-461c-af55-0b1bb3bbe1d9/Untitled+design+%286%29.jpg",
-      "vip": false,
-      "listed_at": "2026-03-26T11:37:16.597000+00:00",
       "discovered_at": "2026-12-30T00:32:21.068386+00:00"
     },
     {
