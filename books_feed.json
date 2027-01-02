@@ -1,10 +1,10 @@
 {
-  "last_updated": "2027-01-02T00:10:06.376481+00:00",
+  "last_updated": "2027-01-02T05:58:39.541485+00:00",
   "total_available": 2564,
   "shop_status": {
     "Goldsboro Books": "8 items",
     "Rare Mags": "3 items",
-    "Porty Books": "13 items via feed (as of 2027-01-01T00:26:43.648773+00:00)",
+    "Porty Books": "13 items",
     "Backstory London (Signed & Dedicated)": "49 items",
     "Backstory London (Exclusives)": "0 items",
     "British Library Shop": "226 items",
@@ -21,9 +21,9 @@
     "Coles Books": "12 items",
     "West End Lane Books": "948 items",
     "Waterstones": "206 items via feed (as of 2027-01-01T12:26:27.550802+00:00)",
-    "Hatchards": "104 items via feed (as of 2027-01-01T00:26:43.648773+00:00)",
+    "Hatchards": "104 items via feed (as of 2027-01-02T00:30:27.668846+00:00)",
     "Foyles": "117 items via feed (as of 2027-01-01T16:26:23.710263+00:00)",
-    "Linghams": "224 items via feed (as of 2027-01-01T00:26:43.648773+00:00)"
+    "Linghams": "224 items via feed (as of 2027-01-02T00:30:27.668846+00:00)"
   },
   "books": [
     {
@@ -2929,7 +2929,7 @@
       "price": "\u00a320.00",
       "shop": "Hatchards",
       "url": "https://www.hatchards.co.uk/book/serious-music/percival-everett/2928377392697",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==",
+      "image": "https://cdn.hatchards.co.uk/override/v1/large/2928/3773/2928377392697_2.jpg",
       "vip": false,
       "listed_at": "2026-12-17T19:59:33.368398+00:00",
       "discovered_at": "2026-12-28T21:08:47.214552+00:00",
@@ -9971,7 +9971,7 @@
     },
     {
       "id": "Hatchards::https://www.hatchards.co.uk/book/worship/alice-winn/2928377396046",
-      "title": "Worship",
+      "title": "Worship by Alice Winn",
       "author": "Alice Winn",
       "price": "\u00a318.99",
       "shop": "Hatchards",
@@ -10542,32 +10542,6 @@
       "discovered_at": "2026-12-30T00:32:21.068386+00:00"
     },
     {
-      "id": "London Review Bookshop::https://www.londonreviewbookshop.co.uk/stock/life-out-of-order-audrey-niffenegger",
-      "title": "Life Out of Order - Audrey Niffenegger",
-      "author": "Audrey Niffenegger",
-      "price": "\u00a322.00",
-      "shop": "London Review Bookshop",
-      "url": "https://www.londonreviewbookshop.co.uk/stock/life-out-of-order-audrey-niffenegger",
-      "image": "https://lrb-bookshop-production.s3.eu-west-2.amazonaws.com/lrb_bookshop/images/1/6/3/4/4784361-4-eng-GB/86a61ad11ce9-9781787336766.jpg",
-      "vip": false,
-      "listed_at": "2026-11-17T21:20:06.006626+00:00",
-      "discovered_at": "2026-11-17T21:20:06.006626+00:00",
-      "est": "seen"
-    },
-    {
-      "id": "London Review Bookshop::https://www.londonreviewbookshop.co.uk/stock/redwood-ben-macintyre",
-      "title": "Redwood - Ben Macintyre",
-      "author": "Ben Macintyre",
-      "price": "\u00a325.00",
-      "shop": "London Review Bookshop",
-      "url": "https://www.londonreviewbookshop.co.uk/stock/redwood-ben-macintyre",
-      "image": "https://lrb-bookshop-production.s3.eu-west-2.amazonaws.com/lrb_bookshop/images/5/6/8/7/4747865-1-eng-GB/9780241754801.jpg",
-      "vip": false,
-      "listed_at": "2026-11-17T21:20:06.006626+00:00",
-      "discovered_at": "2026-11-17T21:20:06.006626+00:00",
-      "est": "seen"
-    },
-    {
       "id": "Porty Books::https://www.theportobellobookshop.com/9780571400010-sib",
       "title": "Astralabe",
       "author": "Daisy Lafarge",
@@ -10588,6 +10562,32 @@
       "shop": "Porty Books",
       "url": "https://www.theportobellobookshop.com/9780349449388-s",
       "image": "https://cdn.theportobellobookshop.com/img/supplementary--10893698--main.jpg?p=search",
+      "vip": false,
+      "listed_at": "2026-11-17T21:20:06.006626+00:00",
+      "discovered_at": "2026-11-17T21:20:06.006626+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "London Review Bookshop::https://www.londonreviewbookshop.co.uk/stock/life-out-of-order-audrey-niffenegger",
+      "title": "Life Out of Order - Audrey Niffenegger",
+      "author": "Audrey Niffenegger",
+      "price": "\u00a322.00",
+      "shop": "London Review Bookshop",
+      "url": "https://www.londonreviewbookshop.co.uk/stock/life-out-of-order-audrey-niffenegger",
+      "image": "https://lrb-bookshop-production.s3.eu-west-2.amazonaws.com/lrb_bookshop/images/1/6/3/4/4784361-4-eng-GB/86a61ad11ce9-9781787336766.jpg",
+      "vip": false,
+      "listed_at": "2026-11-17T21:20:06.006626+00:00",
+      "discovered_at": "2026-11-17T21:20:06.006626+00:00",
+      "est": "seen"
+    },
+    {
+      "id": "London Review Bookshop::https://www.londonreviewbookshop.co.uk/stock/redwood-ben-macintyre",
+      "title": "Redwood - Ben Macintyre",
+      "author": "Ben Macintyre",
+      "price": "\u00a325.00",
+      "shop": "London Review Bookshop",
+      "url": "https://www.londonreviewbookshop.co.uk/stock/redwood-ben-macintyre",
+      "image": "https://lrb-bookshop-production.s3.eu-west-2.amazonaws.com/lrb_bookshop/images/5/6/8/7/4747865-1-eng-GB/9780241754801.jpg",
       "vip": false,
       "listed_at": "2026-11-17T21:20:06.006626+00:00",
       "discovered_at": "2026-11-17T21:20:06.006626+00:00",
